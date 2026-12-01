@@ -7,7 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 12;
-export const WEATHER_UPDATED = "2026-11-30T16:46Z";
+export const WEATHER_UPDATED = "2026-12-01T01:10Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7", "game": "CAR @ TB", "home": "TB", "away": "CAR", "commence": "2026-12-01T01:15:00+00:00", "neutral": false, "venue": "Raymond James Stadium", "city": "Tampa", "state": "FL", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 70, "windMph": 5, "gustMph": 9, "precipPct": 10, "conditions": "Overcast", "windFlag": false},
+  {"eventId": "2cdaecba7c0bff9b58a48a82e6ee17a7", "game": "CAR @ TB", "home": "TB", "away": "CAR", "commence": "2026-12-01T01:15:00+00:00", "neutral": false, "venue": "Raymond James Stadium", "city": "Tampa", "state": "FL", "roof": "outdoor", "indoor": false, "status": "pending", "tempF": null, "windMph": null, "gustMph": null, "precipPct": null, "conditions": null, "windFlag": false},
 ];
