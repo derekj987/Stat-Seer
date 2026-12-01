@@ -1473,7 +1473,7 @@ export const NCAAF_MODEL = {
           "fav": "North Dakota",
           "num": -8.5
         },
-        "marketTotal": 57.5,
+        "marketTotal": 56.5,
         "projSpread": {
           "fav": "North Dakota",
           "num": -6.8
@@ -1485,10 +1485,7 @@ export const NCAAF_MODEL = {
           "side": "Mercer",
           "num": 8.5
         },
-        "totalLean": {
-          "dir": "UNDER",
-          "num": 57.5
-        },
+        "totalLean": null,
         "off": false,
         "rated": true,
         "crossDiv": true,
@@ -1572,7 +1569,7 @@ export const NCAAF_MODEL = {
           "fav": "Austin Peay",
           "num": -1.5
         },
-        "marketTotal": 54.5,
+        "marketTotal": 55.5,
         "projSpread": {
           "fav": "Austin Peay",
           "num": -4.9
@@ -1795,7 +1792,7 @@ export const NCAAF_MODEL = {
         "conf": "American Athletic",
         "marketSpread": {
           "fav": "UTSA",
-          "num": -7.5
+          "num": -6.5
         },
         "marketTotal": 54.5,
         "projSpread": {
@@ -1807,7 +1804,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "North Texas",
-          "num": 7.5
+          "num": 6.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -26472,7 +26469,7 @@ export const NCAAF_MODEL = {
             "conf": "American Athletic",
             "marketSpread": {
               "fav": "UTSA",
-              "num": -7.5
+              "num": -6.5
             },
             "marketTotal": 54.5,
             "projSpread": {
@@ -26484,7 +26481,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "North Texas",
-              "num": 7.5
+              "num": 6.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -26744,9 +26741,9 @@ export const NCAAF_MODEL = {
           {
             "dog": "North Texas",
             "matchup": "at UTSA",
-            "spread": "+7.5",
+            "spread": "+6.5",
             "modelPct": 51,
-            "marketPct": 34,
+            "marketPct": 36,
             "byPoints": 0.5
           },
           {
@@ -31649,7 +31646,7 @@ export const NCAAF_MODEL = {
               "fav": "North Dakota",
               "num": -8.5
             },
-            "marketTotal": 57.5,
+            "marketTotal": 56.5,
             "projSpread": {
               "fav": "North Dakota",
               "num": -6.8
@@ -31661,10 +31658,7 @@ export const NCAAF_MODEL = {
               "side": "Mercer",
               "num": 8.5
             },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 57.5
-            },
+            "totalLean": null,
             "off": false,
             "rated": true,
             "crossDiv": true,
@@ -31748,7 +31742,7 @@ export const NCAAF_MODEL = {
               "fav": "Austin Peay",
               "num": -1.5
             },
-            "marketTotal": 54.5,
+            "marketTotal": 55.5,
             "projSpread": {
               "fav": "Austin Peay",
               "num": -4.9
@@ -31971,7 +31965,7 @@ export const NCAAF_MODEL = {
             "conf": "American Athletic",
             "marketSpread": {
               "fav": "UTSA",
-              "num": -7.5
+              "num": -6.5
             },
             "marketTotal": 54.5,
             "projSpread": {
@@ -31983,7 +31977,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "North Texas",
-              "num": 7.5
+              "num": 6.5
             },
             "totalLean": {
               "dir": "OVER",
