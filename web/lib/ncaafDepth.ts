@@ -44,7 +44,7 @@ export const NCAAF_DEPTH: Record<string, CfbDepthEntry> = {
   "aj hill": {"team": "Arkansas", "pos": "QB", "rank": 2},
   "aj ia": {"team": "Arizona State", "pos": "TE", "rank": 1},
   "aj johnson": {"team": "Florida Atlantic", "pos": "TE", "rank": 1},
-  "aj jones": {"team": "Boise State", "pos": "WR", "rank": 8},
+  "aj jones": {"team": "Middle Tennessee", "pos": "WR", "rank": 5},
   "aj little": {"team": "Southern Miss", "pos": "WR", "rank": 2},
   "aj maddox": {"team": "Ole Miss", "pos": "QB", "rank": 4},
   "aj miller": {"team": "Ohio", "pos": "TE", "rank": 1},
