@@ -1471,7 +1471,7 @@ export const NCAAF_MODEL = {
         "conf": "Other",
         "marketSpread": {
           "fav": "North Dakota",
-          "num": -8.5
+          "num": -7.5
         },
         "marketTotal": 56.5,
         "projSpread": {
@@ -1483,7 +1483,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Mercer",
-          "num": 8.5
+          "num": 7.5
         },
         "totalLean": null,
         "off": false,
@@ -1750,32 +1750,32 @@ export const NCAAF_MODEL = {
         "featured": false
       },
       {
-        "away": "Indiana",
-        "home": "UCLA",
+        "away": "UCLA",
+        "home": "Indiana",
         "neutral": 1,
         "commence": "2026-12-06T01:00:00.000Z",
-        "apAway": 10,
-        "apHome": 15,
+        "apAway": 15,
+        "apHome": 10,
         "conf": "Big Ten",
         "marketSpread": {
           "fav": "Indiana",
-          "num": -14.0
+          "num": -13.5
         },
-        "marketTotal": 38.2,
+        "marketTotal": 38.5,
         "projSpread": {
           "fav": "Indiana",
           "num": -6.3
         },
         "projTotal": 55.0,
-        "homeRiser": 52,
-        "awayRiser": 0,
+        "homeRiser": 0,
+        "awayRiser": 52,
         "pick": {
           "side": "UCLA",
-          "num": 14.0
+          "num": 13.5
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 38.2
+          "num": 38.5
         },
         "off": false,
         "rated": true,
@@ -31644,7 +31644,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "North Dakota",
-              "num": -8.5
+              "num": -7.5
             },
             "marketTotal": 56.5,
             "projSpread": {
@@ -31656,7 +31656,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Mercer",
-              "num": 8.5
+              "num": 7.5
             },
             "totalLean": null,
             "off": false,
@@ -31923,32 +31923,32 @@ export const NCAAF_MODEL = {
             "featured": false
           },
           {
-            "away": "Indiana",
-            "home": "UCLA",
+            "away": "UCLA",
+            "home": "Indiana",
             "neutral": 1,
             "commence": "2026-12-06T01:00:00.000Z",
-            "apAway": 10,
-            "apHome": 15,
+            "apAway": 15,
+            "apHome": 10,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
-              "num": -14.0
+              "num": -13.5
             },
-            "marketTotal": 38.2,
+            "marketTotal": 38.5,
             "projSpread": {
               "fav": "Indiana",
               "num": -6.3
             },
             "projTotal": 55.0,
-            "homeRiser": 52,
-            "awayRiser": 0,
+            "homeRiser": 0,
+            "awayRiser": 52,
             "pick": {
               "side": "UCLA",
-              "num": 14.0
+              "num": 13.5
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 38.2
+              "num": 38.5
             },
             "off": false,
             "rated": true,
