@@ -1342,7 +1342,7 @@ export const NCAAF_MODEL = {
         "conf": "Mountain West",
         "marketSpread": {
           "fav": "Boise State",
-          "num": -16.5
+          "num": -17.5
         },
         "marketTotal": 57.5,
         "projSpread": {
@@ -1354,7 +1354,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Boise State",
-          "num": -16.5
+          "num": -17.5
         },
         "totalLean": {
           "dir": "UNDER",
@@ -28977,7 +28977,7 @@ export const NCAAF_MODEL = {
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
-              "num": -16.5
+              "num": -17.5
             },
             "marketTotal": 57.5,
             "projSpread": {
@@ -28989,7 +28989,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Boise State",
-              "num": -16.5
+              "num": -17.5
             },
             "totalLean": {
               "dir": "UNDER",
@@ -31515,7 +31515,7 @@ export const NCAAF_MODEL = {
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
-              "num": -16.5
+              "num": -17.5
             },
             "marketTotal": 57.5,
             "projSpread": {
@@ -31527,7 +31527,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Boise State",
-              "num": -16.5
+              "num": -17.5
             },
             "totalLean": {
               "dir": "UNDER",
