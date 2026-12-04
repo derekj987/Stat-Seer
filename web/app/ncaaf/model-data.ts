@@ -1224,7 +1224,7 @@ export const NCAAF_MODEL = {
     ],
     "bookShop": {
       "games": 5756,
-      "avgRange": 0.72,
+      "avgRange": 0.71,
       "pctGap1": 28
     }
   },
@@ -1792,9 +1792,9 @@ export const NCAAF_MODEL = {
         "conf": "American Athletic",
         "marketSpread": {
           "fav": "UTSA",
-          "num": -6.5
+          "num": -4.5
         },
-        "marketTotal": 54.5,
+        "marketTotal": 56.5,
         "projSpread": {
           "fav": "UTSA",
           "num": -1.7
@@ -1804,11 +1804,11 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "North Texas",
-          "num": 6.5
+          "num": 4.5
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 54.5
+          "num": 56.5
         },
         "off": false,
         "rated": true,
@@ -26469,9 +26469,9 @@ export const NCAAF_MODEL = {
             "conf": "American Athletic",
             "marketSpread": {
               "fav": "UTSA",
-              "num": -6.5
+              "num": -4.5
             },
-            "marketTotal": 54.5,
+            "marketTotal": 56.5,
             "projSpread": {
               "fav": "North Texas",
               "num": -0.5
@@ -26481,11 +26481,11 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "North Texas",
-              "num": 6.5
+              "num": 4.5
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 54.5
+              "num": 56.5
             },
             "off": true,
             "rated": true,
@@ -26739,14 +26739,6 @@ export const NCAAF_MODEL = {
             "byPoints": 4.1
           },
           {
-            "dog": "North Texas",
-            "matchup": "at UTSA",
-            "spread": "+6.5",
-            "modelPct": 51,
-            "marketPct": 36,
-            "byPoints": 0.5
-          },
-          {
             "dog": "Arkansas",
             "matchup": "vs South Carolina",
             "spread": "+6.5",
@@ -26769,6 +26761,14 @@ export const NCAAF_MODEL = {
             "modelPct": 53,
             "marketPct": 41,
             "byPoints": 1.4
+          },
+          {
+            "dog": "North Texas",
+            "matchup": "at UTSA",
+            "spread": "+4.5",
+            "modelPct": 51,
+            "marketPct": 40,
+            "byPoints": 0.5
           },
           {
             "dog": "Ole Miss",
@@ -31965,9 +31965,9 @@ export const NCAAF_MODEL = {
             "conf": "American Athletic",
             "marketSpread": {
               "fav": "UTSA",
-              "num": -6.5
+              "num": -4.5
             },
-            "marketTotal": 54.5,
+            "marketTotal": 56.5,
             "projSpread": {
               "fav": "UTSA",
               "num": -1.7
@@ -31977,11 +31977,11 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "North Texas",
-              "num": 6.5
+              "num": 4.5
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 54.5
+              "num": 56.5
             },
             "off": false,
             "rated": true,
