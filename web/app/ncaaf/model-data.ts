@@ -1243,7 +1243,7 @@ export const NCAAF_MODEL = {
         "conf": "Conference USA",
         "marketSpread": {
           "fav": "Liberty",
-          "num": -12.5
+          "num": -11.5
         },
         "marketTotal": 51.5,
         "projSpread": {
@@ -1255,7 +1255,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 30,
         "pick": {
           "side": "Liberty",
-          "num": -12.5
+          "num": -11.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -1278,7 +1278,7 @@ export const NCAAF_MODEL = {
           "fav": "Georgia Southern",
           "num": -3.5
         },
-        "marketTotal": 52.5,
+        "marketTotal": 50.5,
         "projSpread": {
           "fav": "Georgia Southern",
           "num": -5.8
@@ -1292,7 +1292,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 52.5
+          "num": 50.5
         },
         "off": false,
         "rated": true,
@@ -29787,7 +29787,7 @@ export const NCAAF_MODEL = {
               "fav": "Georgia Southern",
               "num": -3.5
             },
-            "marketTotal": 52.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "Georgia Southern",
               "num": -3.2
@@ -29799,7 +29799,10 @@ export const NCAAF_MODEL = {
               "side": "Louisiana Tech",
               "num": 3.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 50.5
+            },
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -31416,7 +31419,7 @@ export const NCAAF_MODEL = {
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
-              "num": -12.5
+              "num": -11.5
             },
             "marketTotal": 51.5,
             "projSpread": {
@@ -31428,7 +31431,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 30,
             "pick": {
               "side": "Liberty",
-              "num": -12.5
+              "num": -11.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -31451,7 +31454,7 @@ export const NCAAF_MODEL = {
               "fav": "Georgia Southern",
               "num": -3.5
             },
-            "marketTotal": 52.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "Georgia Southern",
               "num": -5.8
@@ -31465,7 +31468,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 52.5
+              "num": 50.5
             },
             "off": false,
             "rated": true,
