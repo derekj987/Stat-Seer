@@ -9,7 +9,7 @@
 // the ACTUAL MARGIN, which is a different and weaker claim: beating a naive baseline
 // says the rating carries information, beating the market says it carries information
 // the market has not already priced. /nba/model says so on its face.
-// Generated 2026-12-04T07:38:42+00:00
+// Generated 2026-12-05T07:38:04+00:00
 
 export interface NbaModelGame {
   commence: string; away: string; home: string; awayName: string; homeName: string;
@@ -20,30 +20,28 @@ export interface NbaModelGame {
 export const NBA_MODEL_VALIDATION = {
   marginMae: 12.08,
   gainVsHomeCourtBaseline: 3.02,
-  homeCourt: 1.45,
-  priorGames: 1235, currentGames: 325,
+  homeCourt: 1.44,
+  priorGames: 1235, currentGames: 327,
   gradedAgainstClosingLine: false,
 } as const;
 
 export const NBA_MODEL: NbaModelGame[] = [
-  {"commence": "2026-12-05T00:00Z", "away": "PHI", "home": "ATL", "awayName": "Philadelphia 76ers", "homeName": "Atlanta Hawks", "margin": 3.3, "favored": "ATL", "spread": "ATL -3.3", "total": 230.4},
-  {"commence": "2026-12-05T02:30Z", "away": "SA", "home": "DAL", "awayName": "San Antonio Spurs", "homeName": "Dallas Mavericks", "margin": -9.9, "favored": "SA", "spread": "SA -9.9", "total": 226.7},
   {"commence": "2026-12-06T00:30Z", "away": "BOS", "home": "DET", "awayName": "Boston Celtics", "homeName": "Detroit Pistons", "margin": 0.9, "favored": "DET", "spread": "DET -0.9", "total": 210.5},
   {"commence": "2026-12-06T03:00Z", "away": "MEM", "home": "POR", "awayName": "Memphis Grizzlies", "homeName": "Portland Trail Blazers", "margin": 5.1, "favored": "POR", "spread": "POR -5.1", "total": 229.6},
   {"commence": "2026-12-06T20:30Z", "away": "PHX", "home": "HOU", "awayName": "Phoenix Suns", "homeName": "Houston Rockets", "margin": 8.1, "favored": "HOU", "spread": "HOU -8.1", "total": 224.6},
-  {"commence": "2026-12-06T22:00Z", "away": "MIL", "home": "UTAH", "awayName": "Milwaukee Bucks", "homeName": "Utah Jazz", "margin": 1.4, "favored": "UTAH", "spread": "UTAH -1.4", "total": 231.9},
-  {"commence": "2026-12-06T23:00Z", "away": "ORL", "home": "CLE", "awayName": "Orlando Magic", "homeName": "Cleveland Cavaliers", "margin": 3.8, "favored": "CLE", "spread": "CLE -3.8", "total": 229.7},
-  {"commence": "2026-12-06T23:00Z", "away": "WSH", "home": "NY", "awayName": "Washington Wizards", "homeName": "New York Knicks", "margin": 15.2, "favored": "NY", "spread": "NY -15.2", "total": 222.7},
-  {"commence": "2026-12-07T00:00Z", "away": "LAC", "home": "MIN", "awayName": "LA Clippers", "homeName": "Minnesota Timberwolves", "margin": 8.7, "favored": "MIN", "spread": "MIN -8.7", "total": 224.4},
+  {"commence": "2026-12-06T22:00Z", "away": "MIL", "home": "UTAH", "awayName": "Milwaukee Bucks", "homeName": "Utah Jazz", "margin": 1.4, "favored": "UTAH", "spread": "UTAH -1.4", "total": 231.8},
+  {"commence": "2026-12-06T23:00Z", "away": "ORL", "home": "CLE", "awayName": "Orlando Magic", "homeName": "Cleveland Cavaliers", "margin": 3.8, "favored": "CLE", "spread": "CLE -3.8", "total": 229.6},
+  {"commence": "2026-12-06T23:00Z", "away": "WSH", "home": "NY", "awayName": "Washington Wizards", "homeName": "New York Knicks", "margin": 15.1, "favored": "NY", "spread": "NY -15.1", "total": 222.7},
+  {"commence": "2026-12-07T00:00Z", "away": "LAC", "home": "MIN", "awayName": "LA Clippers", "homeName": "Minnesota Timberwolves", "margin": 8.6, "favored": "MIN", "spread": "MIN -8.6", "total": 224.3},
   {"commence": "2026-12-07T00:00Z", "away": "LAL", "home": "OKC", "awayName": "Los Angeles Lakers", "homeName": "Oklahoma City Thunder", "margin": 5.2, "favored": "OKC", "spread": "OKC -5.2", "total": 227.2},
   {"commence": "2026-12-07T02:00Z", "away": "SAC", "home": "DEN", "awayName": "Sacramento Kings", "homeName": "Denver Nuggets", "margin": 14.5, "favored": "DEN", "spread": "DEN -14.5", "total": 233.5},
   {"commence": "2026-12-08T00:00Z", "away": "MIA", "home": "IND", "awayName": "Miami Heat", "homeName": "Indiana Pacers", "margin": -6.2, "favored": "MIA", "spread": "MIA -6.2", "total": 239.4},
-  {"commence": "2026-12-08T00:30Z", "away": "CHA", "home": "TOR", "awayName": "Charlotte Hornets", "homeName": "Toronto Raptors", "margin": 4.7, "favored": "TOR", "spread": "TOR -4.7", "total": 215.7},
+  {"commence": "2026-12-08T00:30Z", "away": "CHA", "home": "TOR", "awayName": "Charlotte Hornets", "homeName": "Toronto Raptors", "margin": 4.7, "favored": "TOR", "spread": "TOR -4.7", "total": 215.6},
   {"commence": "2026-12-08T01:00Z", "away": "BKN", "home": "CHI", "awayName": "Brooklyn Nets", "homeName": "Chicago Bulls", "margin": 4.9, "favored": "CHI", "spread": "CHI -4.9", "total": 236.2},
   {"commence": "2026-12-08T01:00Z", "away": "GS", "home": "NO", "awayName": "Golden State Warriors", "homeName": "New Orleans Pelicans", "margin": -3.5, "favored": "GS", "spread": "GS -3.5", "total": 233.3},
   {"commence": "2026-12-08T05:00Z", "away": "TBD", "home": "TBD", "awayName": "TBD", "homeName": "TBD", "margin": 1.4, "favored": "TBD", "spread": "TBD -1.4", "total": 227.4},
   {"commence": "2026-12-11T00:00Z", "away": "NY", "home": "CHA", "awayName": "New York Knicks", "homeName": "Charlotte Hornets", "margin": -4.4, "favored": "NY", "spread": "NY -4.4", "total": 210.3},
-  {"commence": "2026-12-11T00:00Z", "away": "CHI", "home": "ORL", "awayName": "Chicago Bulls", "homeName": "Orlando Magic", "margin": 5.8, "favored": "ORL", "spread": "ORL -5.8", "total": 232.6},
+  {"commence": "2026-12-11T00:00Z", "away": "CHI", "home": "ORL", "awayName": "Chicago Bulls", "homeName": "Orlando Magic", "margin": 5.8, "favored": "ORL", "spread": "ORL -5.8", "total": 232.5},
   {"commence": "2026-12-11T00:00Z", "away": "IND", "home": "WSH", "awayName": "Indiana Pacers", "homeName": "Washington Wizards", "margin": -1.9, "favored": "IND", "spread": "IND -1.9", "total": 232.4},
   {"commence": "2026-12-11T00:30Z", "away": "NO", "home": "BKN", "awayName": "New Orleans Pelicans", "homeName": "Brooklyn Nets", "margin": -1.7, "favored": "NO", "spread": "NO -1.7", "total": 234.2},
   {"commence": "2026-12-11T00:30Z", "away": "CLE", "home": "MIA", "awayName": "Cleveland Cavaliers", "homeName": "Miami Heat", "margin": 1.7, "favored": "MIA", "spread": "MIA -1.7", "total": 244.6},
@@ -54,4 +52,12 @@ export const NBA_MODEL: NbaModelGame[] = [
   {"commence": "2026-12-11T03:00Z", "away": "MIN", "home": "SAC", "awayName": "Minnesota Timberwolves", "homeName": "Sacramento Kings", "margin": -14.6, "favored": "MIN", "spread": "MIN -14.6", "total": 226.7},
   {"commence": "2026-12-11T03:30Z", "away": "HOU", "home": "LAC", "awayName": "Houston Rockets", "homeName": "LA Clippers", "margin": -6.9, "favored": "HOU", "spread": "HOU -6.9", "total": 224.9},
   {"commence": "2026-12-12T01:00Z", "away": "TBD", "home": "TBD", "awayName": "TBD", "homeName": "TBD", "margin": 1.4, "favored": "TBD", "spread": "TBD -1.4", "total": 227.4},
+  {"commence": "2026-12-12T22:00Z", "away": "MIL", "home": "MEM", "awayName": "Milwaukee Bucks", "homeName": "Memphis Grizzlies", "margin": 7.4, "favored": "MEM", "spread": "MEM -7.4", "total": 230.6},
+  {"commence": "2026-12-13T00:00Z", "away": "CHA", "home": "WSH", "awayName": "Charlotte Hornets", "homeName": "Washington Wizards", "margin": -6.4, "favored": "CHA", "spread": "CHA -6.4", "total": 221.3},
+  {"commence": "2026-12-13T00:30Z", "away": "ORL", "home": "PHI", "awayName": "Orlando Magic", "homeName": "Philadelphia 76ers", "margin": 2.7, "favored": "PHI", "spread": "PHI -2.7", "total": 222.2},
+  {"commence": "2026-12-13T01:00Z", "away": "GS", "home": "CLE", "awayName": "Golden State Warriors", "homeName": "Cleveland Cavaliers", "margin": 3.5, "favored": "CLE", "spread": "CLE -3.5", "total": 232.4},
+  {"commence": "2026-12-13T01:30Z", "away": "NY", "home": "MIA", "awayName": "New York Knicks", "homeName": "Miami Heat", "margin": -1.2, "favored": "NY", "spread": "NY -1.2", "total": 229.7},
+  {"commence": "2026-12-13T02:00Z", "away": "MIN", "home": "PHX", "awayName": "Minnesota Timberwolves", "homeName": "Phoenix Suns", "margin": -4.1, "favored": "MIN", "spread": "MIN -4.1", "total": 224.0},
+  {"commence": "2026-12-13T02:30Z", "away": "DEN", "home": "UTAH", "awayName": "Denver Nuggets", "homeName": "Utah Jazz", "margin": -8.0, "favored": "DEN", "spread": "DEN -8.0", "total": 236.0},
+  {"commence": "2026-12-13T03:00Z", "away": "ATL", "home": "POR", "awayName": "Atlanta Hawks", "homeName": "Portland Trail Blazers", "margin": 1.9, "favored": "POR", "spread": "POR -1.9", "total": 229.9},
 ];
