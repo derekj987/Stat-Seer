@@ -1223,7 +1223,7 @@ export const NCAAF_MODEL = {
       }
     ],
     "bookShop": {
-      "games": 5756,
+      "games": 5757,
       "avgRange": 0.71,
       "pctGap1": 28
     }
@@ -1605,7 +1605,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-03T23:00:00.000Z",
             "apAway": null,
-            "apHome": 7,
+            "apHome": 4,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Wake Forest",
@@ -2111,7 +2111,7 @@ export const NCAAF_MODEL = {
             "home": "Stanford",
             "neutral": 0,
             "commence": "2026-09-05T01:00:00.000Z",
-            "apAway": 4,
+            "apAway": 6,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -2141,7 +2141,7 @@ export const NCAAF_MODEL = {
             "home": "James Madison",
             "neutral": 0,
             "commence": "2026-09-05T16:00:00.000Z",
-            "apAway": 22,
+            "apAway": null,
             "apHome": null,
             "conf": "Sun Belt",
             "marketSpread": {
@@ -2175,7 +2175,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-05T16:00:00.000Z",
             "apAway": null,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -2457,7 +2457,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-05T16:30:00.000Z",
             "apAway": null,
-            "apHome": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -2711,8 +2711,8 @@ export const NCAAF_MODEL = {
             "home": "Oregon",
             "neutral": 0,
             "commence": "2026-09-05T19:30:00.000Z",
-            "apAway": 23,
-            "apHome": 21,
+            "apAway": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -2805,7 +2805,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-05T19:30:00.000Z",
             "apAway": null,
-            "apHome": 6,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Tennessee",
@@ -2838,7 +2838,7 @@ export const NCAAF_MODEL = {
             "neutral": 1,
             "commence": "2026-09-05T19:30:00.000Z",
             "apAway": null,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Auburn",
@@ -3315,7 +3315,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-05T23:00:00.000Z",
             "apAway": null,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -3888,7 +3888,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-06T00:00:00.000Z",
             "apAway": null,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "BYU",
@@ -4113,7 +4113,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-06T02:00:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -4480,7 +4480,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-11T00:00:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -4674,7 +4674,7 @@ export const NCAAF_MODEL = {
             "home": "Oklahoma State",
             "neutral": 0,
             "commence": "2026-09-12T16:00:00.000Z",
-            "apAway": 21,
+            "apAway": 20,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -4837,7 +4837,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-12T16:00:00.000Z",
             "apAway": null,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -4902,7 +4902,7 @@ export const NCAAF_MODEL = {
             "home": "Purdue",
             "neutral": 0,
             "commence": "2026-09-12T16:00:00.000Z",
-            "apAway": 7,
+            "apAway": 4,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -5095,7 +5095,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-12T16:00:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -5287,7 +5287,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-12T19:30:00.000Z",
             "apAway": 14,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "BYU",
@@ -5896,7 +5896,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-12T20:00:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -6025,7 +6025,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-12T22:00:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -6150,7 +6150,7 @@ export const NCAAF_MODEL = {
             "home": "Georgia Tech",
             "neutral": 0,
             "commence": "2026-09-12T23:00:00.000Z",
-            "apAway": 6,
+            "apAway": 7,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -6633,7 +6633,7 @@ export const NCAAF_MODEL = {
             "home": "Texas",
             "neutral": 0,
             "commence": "2026-09-12T23:30:00.000Z",
-            "apAway": 20,
+            "apAway": 22,
             "apHome": 5,
             "conf": "SEC",
             "marketSpread": {
@@ -6666,7 +6666,7 @@ export const NCAAF_MODEL = {
             "home": "Oregon State",
             "neutral": 0,
             "commence": "2026-09-12T23:30:00.000Z",
-            "apAway": 8,
+            "apAway": 9,
             "apHome": null,
             "conf": "Pac-12",
             "marketSpread": {
@@ -6889,7 +6889,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-12T23:45:00.000Z",
             "apAway": null,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Auburn",
@@ -7322,8 +7322,8 @@ export const NCAAF_MODEL = {
             "home": "Wake Forest",
             "neutral": 0,
             "commence": "2026-09-18T23:30:00.000Z",
-            "apAway": 4,
-            "apHome": 7,
+            "apAway": 6,
+            "apHome": 4,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -7356,7 +7356,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T00:00:00.000Z",
             "apAway": 16,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -7386,7 +7386,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T02:30:00.000Z",
             "apAway": null,
-            "apHome": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -7548,7 +7548,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T16:00:00.000Z",
             "apAway": null,
-            "apHome": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -8277,7 +8277,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T20:00:00.000Z",
             "apAway": null,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -8406,7 +8406,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T20:00:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -8661,7 +8661,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T23:00:00.000Z",
             "apAway": 18,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Florida",
@@ -9113,7 +9113,7 @@ export const NCAAF_MODEL = {
             "home": "Oklahoma",
             "neutral": 0,
             "commence": "2026-09-19T23:30:00.000Z",
-            "apAway": null,
+            "apAway": 25,
             "apHome": 17,
             "conf": "SEC",
             "marketSpread": {
@@ -9176,7 +9176,7 @@ export const NCAAF_MODEL = {
             "home": "Colorado State",
             "neutral": 0,
             "commence": "2026-09-19T23:30:00.000Z",
-            "apAway": 9,
+            "apAway": 10,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -9303,7 +9303,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-19T23:45:00.000Z",
             "apAway": null,
-            "apHome": 6,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Tennessee",
@@ -9495,7 +9495,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-20T02:00:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -9762,7 +9762,7 @@ export const NCAAF_MODEL = {
             "home": "Coastal Carolina",
             "neutral": 0,
             "commence": "2026-09-24T23:30:00.000Z",
-            "apAway": 22,
+            "apAway": null,
             "apHome": null,
             "conf": "Sun Belt",
             "marketSpread": {
@@ -9892,7 +9892,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-26T00:00:00.000Z",
             "apAway": null,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -9952,7 +9952,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-26T16:00:00.000Z",
             "apAway": 5,
-            "apHome": 6,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Texas",
@@ -9984,7 +9984,7 @@ export const NCAAF_MODEL = {
             "home": "Louisville",
             "neutral": 0,
             "commence": "2026-09-26T16:00:00.000Z",
-            "apAway": 7,
+            "apAway": 4,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -10018,7 +10018,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-26T16:00:00.000Z",
             "apAway": null,
-            "apHome": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -10051,7 +10051,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-26T16:00:00.000Z",
             "apAway": null,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -10698,7 +10698,7 @@ export const NCAAF_MODEL = {
             "home": "Western Michigan",
             "neutral": 0,
             "commence": "2026-09-26T19:30:00.000Z",
-            "apAway": 23,
+            "apAway": 21,
             "apHome": null,
             "conf": "Mid-American",
             "marketSpread": {
@@ -10761,7 +10761,7 @@ export const NCAAF_MODEL = {
             "home": "New Mexico State",
             "neutral": 0,
             "commence": "2026-09-26T19:30:00.000Z",
-            "apAway": null,
+            "apAway": 25,
             "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
@@ -10987,7 +10987,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-26T20:15:00.000Z",
             "apAway": null,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Auburn",
@@ -11242,7 +11242,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-09-26T22:30:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -11529,7 +11529,7 @@ export const NCAAF_MODEL = {
             "home": "USC",
             "neutral": 0,
             "commence": "2026-09-26T23:30:00.000Z",
-            "apAway": 21,
+            "apAway": 20,
             "apHome": 12,
             "conf": "Big Ten",
             "marketSpread": {
@@ -12233,7 +12233,7 @@ export const NCAAF_MODEL = {
             "home": "Delaware",
             "neutral": 0,
             "commence": "2026-10-02T23:00:00.000Z",
-            "apAway": 22,
+            "apAway": null,
             "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
@@ -12585,7 +12585,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-03T16:00:00.000Z",
             "apAway": null,
-            "apHome": 7,
+            "apHome": 4,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Wake Forest",
@@ -12779,7 +12779,7 @@ export const NCAAF_MODEL = {
             "home": "Iowa",
             "neutral": 0,
             "commence": "2026-10-03T19:30:00.000Z",
-            "apAway": 20,
+            "apAway": 22,
             "apHome": 11,
             "conf": "Big Ten",
             "marketSpread": {
@@ -12812,8 +12812,8 @@ export const NCAAF_MODEL = {
             "home": "Tennessee",
             "neutral": 0,
             "commence": "2026-10-03T19:30:00.000Z",
-            "apAway": 25,
-            "apHome": 6,
+            "apAway": 23,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Tennessee",
@@ -13248,7 +13248,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-03T20:00:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -13412,7 +13412,7 @@ export const NCAAF_MODEL = {
             "home": "TCU",
             "neutral": 0,
             "commence": "2026-10-03T23:00:00.000Z",
-            "apAway": 9,
+            "apAway": 10,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -13607,7 +13607,7 @@ export const NCAAF_MODEL = {
             "home": "Clemson",
             "neutral": 0,
             "commence": "2026-10-03T23:30:00.000Z",
-            "apAway": 4,
+            "apAway": 6,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -13640,7 +13640,7 @@ export const NCAAF_MODEL = {
             "home": "Colorado",
             "neutral": 0,
             "commence": "2026-10-03T23:30:00.000Z",
-            "apAway": 8,
+            "apAway": 9,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -13734,7 +13734,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-03T23:30:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -13799,7 +13799,7 @@ export const NCAAF_MODEL = {
             "home": "Rutgers",
             "neutral": 0,
             "commence": "2026-10-04T00:00:00.000Z",
-            "apAway": 10,
+            "apAway": 8,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -14236,7 +14236,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-08T23:00:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -14461,7 +14461,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-10T02:15:00.000Z",
             "apAway": null,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "BYU",
@@ -14490,7 +14490,7 @@ export const NCAAF_MODEL = {
             "home": "Nebraska",
             "neutral": 0,
             "commence": "2026-10-10T16:00:00.000Z",
-            "apAway": 10,
+            "apAway": 8,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -14649,7 +14649,7 @@ export const NCAAF_MODEL = {
             "home": "NC State",
             "neutral": 0,
             "commence": "2026-10-10T16:00:00.000Z",
-            "apAway": 7,
+            "apAway": 4,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -14908,7 +14908,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-10T19:30:00.000Z",
             "apAway": 15,
-            "apHome": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -15387,7 +15387,7 @@ export const NCAAF_MODEL = {
             "home": "Arkansas",
             "neutral": 0,
             "commence": "2026-10-10T20:15:00.000Z",
-            "apAway": 6,
+            "apAway": 7,
             "apHome": null,
             "conf": "SEC",
             "marketSpread": {
@@ -15421,7 +15421,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-10T20:15:00.000Z",
             "apAway": null,
-            "apHome": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -15897,7 +15897,7 @@ export const NCAAF_MODEL = {
             "home": "Fresno State",
             "neutral": 0,
             "commence": "2026-10-11T02:30:00.000Z",
-            "apAway": 23,
+            "apAway": 21,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -16349,8 +16349,8 @@ export const NCAAF_MODEL = {
             "home": "Indiana",
             "neutral": 0,
             "commence": "2026-10-17T16:00:00.000Z",
-            "apAway": 20,
-            "apHome": 10,
+            "apAway": 22,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -16887,7 +16887,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-17T19:30:00.000Z",
             "apAway": 13,
-            "apHome": 6,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Alabama",
@@ -16952,7 +16952,7 @@ export const NCAAF_MODEL = {
             "home": "Georgia",
             "neutral": 0,
             "commence": "2026-10-17T19:30:00.000Z",
-            "apAway": 25,
+            "apAway": 23,
             "apHome": 1,
             "conf": "SEC",
             "marketSpread": {
@@ -17019,7 +17019,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-17T19:30:00.000Z",
             "apAway": null,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -17337,7 +17337,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-17T23:00:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -17535,7 +17535,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-17T23:30:00.000Z",
             "apAway": 3,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Notre Dame",
@@ -17927,7 +17927,7 @@ export const NCAAF_MODEL = {
             "home": "Hawai'i",
             "neutral": 0,
             "commence": "2026-10-18T02:30:00.000Z",
-            "apAway": null,
+            "apAway": 25,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -17960,7 +17960,7 @@ export const NCAAF_MODEL = {
             "home": "California",
             "neutral": 0,
             "commence": "2026-10-18T02:30:00.000Z",
-            "apAway": 7,
+            "apAway": 4,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -17994,7 +17994,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-18T03:00:00.000Z",
             "apAway": null,
-            "apHome": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -18264,7 +18264,7 @@ export const NCAAF_MODEL = {
             "home": "Kennesaw State",
             "neutral": 0,
             "commence": "2026-10-22T23:00:00.000Z",
-            "apAway": 22,
+            "apAway": null,
             "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
@@ -18486,7 +18486,7 @@ export const NCAAF_MODEL = {
             "home": "Michigan",
             "neutral": 0,
             "commence": "2026-10-24T16:00:00.000Z",
-            "apAway": 10,
+            "apAway": 8,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -18520,7 +18520,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-24T16:00:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -18549,7 +18549,7 @@ export const NCAAF_MODEL = {
             "home": "Cincinnati",
             "neutral": 0,
             "commence": "2026-10-24T16:00:00.000Z",
-            "apAway": 8,
+            "apAway": 9,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -18616,7 +18616,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-24T16:00:00.000Z",
             "apAway": null,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "LSU",
@@ -18876,7 +18876,7 @@ export const NCAAF_MODEL = {
             "home": "Illinois",
             "neutral": 0,
             "commence": "2026-10-24T19:00:00.000Z",
-            "apAway": 21,
+            "apAway": 20,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -18906,7 +18906,7 @@ export const NCAAF_MODEL = {
             "home": "South Carolina",
             "neutral": 0,
             "commence": "2026-10-24T19:30:00.000Z",
-            "apAway": 6,
+            "apAway": 7,
             "apHome": null,
             "conf": "SEC",
             "marketSpread": {
@@ -18969,7 +18969,7 @@ export const NCAAF_MODEL = {
             "home": "UCF",
             "neutral": 0,
             "commence": "2026-10-24T19:30:00.000Z",
-            "apAway": 9,
+            "apAway": 10,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -19440,7 +19440,7 @@ export const NCAAF_MODEL = {
             "home": "Washington State",
             "neutral": 0,
             "commence": "2026-10-24T22:00:00.000Z",
-            "apAway": 23,
+            "apAway": 21,
             "apHome": null,
             "conf": "Pac-12",
             "marketSpread": {
@@ -19834,7 +19834,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-25T02:00:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -20272,7 +20272,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-31T16:00:00.000Z",
             "apAway": 14,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -20598,7 +20598,7 @@ export const NCAAF_MODEL = {
             "home": "Ole Miss",
             "neutral": 0,
             "commence": "2026-10-31T16:45:00.000Z",
-            "apAway": 25,
+            "apAway": 23,
             "apHome": 24,
             "conf": "SEC",
             "marketSpread": {
@@ -20857,7 +20857,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-31T19:30:00.000Z",
             "apAway": null,
-            "apHome": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -20920,7 +20920,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-31T19:30:00.000Z",
             "apAway": null,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "BYU",
@@ -20950,7 +20950,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-31T19:30:00.000Z",
             "apAway": null,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -21016,7 +21016,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-31T19:30:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -21178,7 +21178,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-10-31T19:45:00.000Z",
             "apAway": null,
-            "apHome": 7,
+            "apHome": 4,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Wake Forest",
@@ -21207,7 +21207,7 @@ export const NCAAF_MODEL = {
             "home": "San Jos\u00e9 State",
             "neutral": 0,
             "commence": "2026-10-31T20:00:00.000Z",
-            "apAway": null,
+            "apAway": 25,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -21462,7 +21462,7 @@ export const NCAAF_MODEL = {
             "home": "USC",
             "neutral": 0,
             "commence": "2026-10-31T23:30:00.000Z",
-            "apAway": 20,
+            "apAway": 22,
             "apHome": 12,
             "conf": "Big Ten",
             "marketSpread": {
@@ -21495,7 +21495,7 @@ export const NCAAF_MODEL = {
             "home": "North Carolina",
             "neutral": 0,
             "commence": "2026-10-31T23:30:00.000Z",
-            "apAway": 4,
+            "apAway": 6,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -21688,7 +21688,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-01T02:00:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -22157,7 +22157,7 @@ export const NCAAF_MODEL = {
             "home": "Nevada",
             "neutral": 0,
             "commence": "2026-11-07T02:00:00.000Z",
-            "apAway": null,
+            "apAway": 25,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -22223,7 +22223,7 @@ export const NCAAF_MODEL = {
             "home": "Utah",
             "neutral": 0,
             "commence": "2026-11-07T17:00:00.000Z",
-            "apAway": 9,
+            "apAway": 10,
             "apHome": 2,
             "conf": "Big 12",
             "marketSpread": {
@@ -22545,7 +22545,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-07T17:45:00.000Z",
             "apAway": null,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Auburn",
@@ -22799,8 +22799,8 @@ export const NCAAF_MODEL = {
             "home": "Ohio State",
             "neutral": 0,
             "commence": "2026-11-07T20:30:00.000Z",
-            "apAway": 21,
-            "apHome": 20,
+            "apAway": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -23022,7 +23022,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-07T20:30:00.000Z",
             "apAway": null,
-            "apHome": 7,
+            "apHome": 4,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Wake Forest",
@@ -23309,7 +23309,7 @@ export const NCAAF_MODEL = {
             "home": "Colorado State",
             "neutral": 0,
             "commence": "2026-11-07T23:00:00.000Z",
-            "apAway": 23,
+            "apAway": 21,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -23343,7 +23343,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-07T23:15:00.000Z",
             "apAway": null,
-            "apHome": 6,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Tennessee",
@@ -23408,7 +23408,7 @@ export const NCAAF_MODEL = {
             "home": "Notre Dame",
             "neutral": 0,
             "commence": "2026-11-08T00:30:00.000Z",
-            "apAway": 4,
+            "apAway": 6,
             "apHome": 3,
             "conf": "FBS Independents",
             "marketSpread": {
@@ -23669,7 +23669,7 @@ export const NCAAF_MODEL = {
             "home": "New Mexico State",
             "neutral": 0,
             "commence": "2026-11-08T01:00:00.000Z",
-            "apAway": 22,
+            "apAway": null,
             "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
@@ -23703,7 +23703,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-08T02:30:00.000Z",
             "apAway": null,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -24301,7 +24301,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-14T17:00:00.000Z",
             "apAway": null,
-            "apHome": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -24334,7 +24334,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-14T17:00:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -24366,7 +24366,7 @@ export const NCAAF_MODEL = {
             "home": "SMU",
             "neutral": 0,
             "commence": "2026-11-14T17:00:00.000Z",
-            "apAway": 7,
+            "apAway": 4,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -24777,7 +24777,7 @@ export const NCAAF_MODEL = {
             "home": "Texas A&M",
             "neutral": 0,
             "commence": "2026-11-14T20:00:00.000Z",
-            "apAway": 6,
+            "apAway": 7,
             "apHome": null,
             "conf": "SEC",
             "marketSpread": {
@@ -24874,7 +24874,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-14T20:30:00.000Z",
             "apAway": 12,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -24934,7 +24934,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-14T20:30:00.000Z",
             "apAway": null,
-            "apHome": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -25063,7 +25063,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-14T20:30:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -25227,7 +25227,7 @@ export const NCAAF_MODEL = {
             "home": "Mississippi State",
             "neutral": 0,
             "commence": "2026-11-14T21:15:00.000Z",
-            "apAway": 25,
+            "apAway": 23,
             "apHome": null,
             "conf": "SEC",
             "marketSpread": {
@@ -25384,7 +25384,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-14T23:00:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -25480,7 +25480,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-15T00:00:00.000Z",
             "apAway": null,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "BYU",
@@ -25741,7 +25741,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-15T00:30:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -25869,7 +25869,7 @@ export const NCAAF_MODEL = {
             "home": "Oklahoma State",
             "neutral": 0,
             "commence": "2026-11-15T02:30:00.000Z",
-            "apAway": 8,
+            "apAway": 9,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -26496,7 +26496,7 @@ export const NCAAF_MODEL = {
             "home": "Michigan State",
             "neutral": 0,
             "commence": "2026-11-21T01:00:00.000Z",
-            "apAway": 21,
+            "apAway": 20,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -26562,7 +26562,7 @@ export const NCAAF_MODEL = {
             "home": "Wyoming",
             "neutral": 0,
             "commence": "2026-11-21T02:00:00.000Z",
-            "apAway": null,
+            "apAway": 25,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -26595,7 +26595,7 @@ export const NCAAF_MODEL = {
             "home": "Nebraska",
             "neutral": 0,
             "commence": "2026-11-21T17:00:00.000Z",
-            "apAway": 20,
+            "apAway": 22,
             "apHome": null,
             "conf": "Big Ten",
             "marketSpread": {
@@ -26628,7 +26628,7 @@ export const NCAAF_MODEL = {
             "home": "Kansas",
             "neutral": 0,
             "commence": "2026-11-21T17:00:00.000Z",
-            "apAway": 9,
+            "apAway": 10,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -26949,7 +26949,7 @@ export const NCAAF_MODEL = {
             "home": "Georgia Tech",
             "neutral": 0,
             "commence": "2026-11-21T17:00:00.000Z",
-            "apAway": 7,
+            "apAway": 4,
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
@@ -27049,7 +27049,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-21T18:00:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -27433,7 +27433,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-21T20:30:00.000Z",
             "apAway": null,
-            "apHome": 6,
+            "apHome": 7,
             "conf": "SEC",
             "marketSpread": {
               "fav": "LSU",
@@ -27465,7 +27465,7 @@ export const NCAAF_MODEL = {
             "home": "Baylor",
             "neutral": 0,
             "commence": "2026-11-21T20:30:00.000Z",
-            "apAway": 8,
+            "apAway": 9,
             "apHome": null,
             "conf": "Big 12",
             "marketSpread": {
@@ -27498,7 +27498,7 @@ export const NCAAF_MODEL = {
             "home": "Washington",
             "neutral": 0,
             "commence": "2026-11-21T20:30:00.000Z",
-            "apAway": 10,
+            "apAway": 8,
             "apHome": 19,
             "conf": "Big Ten",
             "marketSpread": {
@@ -27697,7 +27697,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-21T20:30:00.000Z",
             "apAway": null,
-            "apHome": 25,
+            "apHome": 23,
             "conf": "SEC",
             "marketSpread": {
               "fav": "Auburn",
@@ -27955,7 +27955,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-22T00:00:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -28345,7 +28345,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-22T02:30:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -28571,7 +28571,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-27T01:00:00.000Z",
             "apAway": null,
-            "apHome": 8,
+            "apHome": 9,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Texas Tech",
@@ -28892,7 +28892,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-27T21:30:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -29057,7 +29057,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-28T17:00:00.000Z",
             "apAway": null,
-            "apHome": 20,
+            "apHome": 22,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Ohio State",
@@ -29120,7 +29120,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-28T17:00:00.000Z",
             "apAway": null,
-            "apHome": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -29623,7 +29623,7 @@ export const NCAAF_MODEL = {
             "home": "Missouri State",
             "neutral": 0,
             "commence": "2026-11-28T19:00:00.000Z",
-            "apAway": 22,
+            "apAway": null,
             "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
@@ -29870,7 +29870,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-28T20:30:00.000Z",
             "apAway": null,
-            "apHome": 9,
+            "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "BYU",
@@ -30032,7 +30032,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-28T20:30:00.000Z",
             "apAway": null,
-            "apHome": 7,
+            "apHome": 4,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Wake Forest",
@@ -30256,7 +30256,7 @@ export const NCAAF_MODEL = {
             "home": "Colorado State",
             "neutral": 0,
             "commence": "2026-11-28T23:00:00.000Z",
-            "apAway": 23,
+            "apAway": 21,
             "apHome": null,
             "conf": "Mountain West",
             "marketSpread": {
@@ -30355,7 +30355,7 @@ export const NCAAF_MODEL = {
             "home": "Vanderbilt",
             "neutral": 0,
             "commence": "2026-11-29T00:00:00.000Z",
-            "apAway": 6,
+            "apAway": 7,
             "apHome": null,
             "conf": "SEC",
             "marketSpread": {
@@ -30389,7 +30389,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-29T00:00:00.000Z",
             "apAway": null,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -30421,7 +30421,7 @@ export const NCAAF_MODEL = {
             "home": "Alabama",
             "neutral": 0,
             "commence": "2026-11-29T00:30:00.000Z",
-            "apAway": 25,
+            "apAway": 23,
             "apHome": 13,
             "conf": "SEC",
             "marketSpread": {
@@ -30455,7 +30455,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-11-29T00:30:00.000Z",
             "apAway": 19,
-            "apHome": 21,
+            "apHome": 20,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oregon",
@@ -30784,7 +30784,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-12-04T23:00:00.000Z",
             "apAway": null,
-            "apHome": 22,
+            "apHome": null,
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Liberty",
@@ -30793,7 +30793,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.5,
             "projSpread": {
               "fav": "Liberty",
-              "num": -14.4
+              "num": -15.0
             },
             "projTotal": 49.8,
             "homeRiser": 56,
@@ -30823,7 +30823,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.5,
             "projSpread": {
               "fav": "Georgia Southern",
-              "num": -9.0
+              "num": -9.6
             },
             "projTotal": 51.2,
             "homeRiser": 45,
@@ -30843,28 +30843,28 @@ export const NCAAF_MODEL = {
             "home": "Utah",
             "neutral": 1,
             "commence": "2026-12-05T01:00:00.000Z",
-            "apAway": 8,
+            "apAway": 9,
             "apHome": 2,
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Utah",
-              "num": -1.2
+              "num": -2.5
             },
-            "marketTotal": 62.8,
+            "marketTotal": 59.5,
             "projSpread": {
               "fav": "Utah",
-              "num": -2.8
+              "num": -3.4
             },
             "projTotal": 50.6,
             "homeRiser": 1,
             "awayRiser": 0,
             "pick": {
               "side": "Utah",
-              "num": -1.2
+              "num": -2.5
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 62.8
+              "num": 59.5
             },
             "off": false,
             "rated": true,
@@ -30877,7 +30877,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-12-05T01:00:00.000Z",
             "apAway": null,
-            "apHome": 23,
+            "apHome": 21,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Boise State",
@@ -30886,7 +30886,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Boise State",
-              "num": -21.5
+              "num": -22.1
             },
             "projTotal": 44.3,
             "homeRiser": 14,
@@ -30910,7 +30910,7 @@ export const NCAAF_MODEL = {
             "neutral": 0,
             "commence": "2026-12-05T02:00:00.000Z",
             "apAway": null,
-            "apHome": null,
+            "apHome": 25,
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "New Mexico",
@@ -30919,7 +30919,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 37.5,
             "projSpread": {
               "fav": "New Mexico",
-              "num": -7.9
+              "num": -8.6
             },
             "projTotal": 47.3,
             "homeRiser": 35,
@@ -30942,8 +30942,8 @@ export const NCAAF_MODEL = {
             "home": "Miami",
             "neutral": 1,
             "commence": "2026-12-05T17:00:00.000Z",
-            "apAway": 7,
-            "apHome": 4,
+            "apAway": 4,
+            "apHome": 6,
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
@@ -30952,7 +30952,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 58.5,
             "projSpread": {
               "fav": "Miami",
-              "num": -0.1
+              "num": -0.7
             },
             "projTotal": 44.5,
             "homeRiser": 1,
@@ -30985,7 +30985,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.2,
             "projSpread": {
               "fav": "Toledo",
-              "num": -4.4
+              "num": -5.0
             },
             "projTotal": 42.2,
             "homeRiser": 14,
@@ -31018,7 +31018,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 43.8,
             "projSpread": {
               "fav": "Georgia",
-              "num": -10.0
+              "num": -10.6
             },
             "projTotal": 47.4,
             "homeRiser": 4,
@@ -31042,7 +31042,7 @@ export const NCAAF_MODEL = {
             "neutral": 1,
             "commence": "2026-12-06T01:00:00.000Z",
             "apAway": 15,
-            "apHome": 10,
+            "apHome": 8,
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Indiana",
@@ -31051,7 +31051,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 40.8,
             "projSpread": {
               "fav": "Indiana",
-              "num": -7.1
+              "num": -7.7
             },
             "projTotal": 48.3,
             "homeRiser": 0,
@@ -31084,7 +31084,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 57.5,
             "projSpread": {
               "fav": "UTSA",
-              "num": -0.4
+              "num": -1.1
             },
             "projTotal": 63.6,
             "homeRiser": 0,
