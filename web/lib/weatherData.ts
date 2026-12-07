@@ -7,8 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 13;
-export const WEATHER_UPDATED = "2026-12-07T00:55Z";
+export const WEATHER_UPDATED = "2026-12-07T08:45Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "26bf8e165d2d273ed0772a355f07ab16", "game": "HOU @ PIT", "home": "PIT", "away": "HOU", "commence": "2026-12-07T01:20:00+00:00", "neutral": false, "venue": "Acrisure Stadium", "city": "Pittsburgh", "state": "PA", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 57, "windMph": 16, "gustMph": 38, "precipPct": 94, "conditions": "Heavy rain", "windFlag": true},
-  {"eventId": "0db4646c964ecdff19957373fe707546", "game": "DAL @ SEA", "home": "SEA", "away": "DAL", "commence": "2026-12-08T01:15:00+00:00", "neutral": false, "venue": "Lumen Field", "city": "Seattle", "state": "WA", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 48, "windMph": 11, "gustMph": 29, "precipPct": 20, "conditions": "Overcast", "windFlag": true},
+  {"eventId": "0db4646c964ecdff19957373fe707546", "game": "DAL @ SEA", "home": "SEA", "away": "DAL", "commence": "2026-12-08T01:15:00+00:00", "neutral": false, "venue": "Lumen Field", "city": "Seattle", "state": "WA", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 48, "windMph": 10, "gustMph": 28, "precipPct": 30, "conditions": "Overcast", "windFlag": true},
 ];
