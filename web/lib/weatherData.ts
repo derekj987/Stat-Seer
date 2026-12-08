@@ -7,7 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 13;
-export const WEATHER_UPDATED = "2026-12-07T16:45Z";
+export const WEATHER_UPDATED = "2026-12-08T00:52Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "0db4646c964ecdff19957373fe707546", "game": "DAL @ SEA", "home": "SEA", "away": "DAL", "commence": "2026-12-08T01:15:00+00:00", "neutral": false, "venue": "Lumen Field", "city": "Seattle", "state": "WA", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 48, "windMph": 13, "gustMph": 32, "precipPct": 31, "conditions": "Overcast", "windFlag": true},
+  {"eventId": "0db4646c964ecdff19957373fe707546", "game": "DAL @ SEA", "home": "SEA", "away": "DAL", "commence": "2026-12-08T01:15:00+00:00", "neutral": false, "venue": "Lumen Field", "city": "Seattle", "state": "WA", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 49, "windMph": 13, "gustMph": 32, "precipPct": 18, "conditions": "Overcast", "windFlag": true},
 ];
