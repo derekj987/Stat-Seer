@@ -5,7 +5,7 @@
 // It does NOT beat the closing total — over 2,111 games the over/under record against the
 // close is a coin flip at every setting — so the board shows the number beside the
 // market's and no longer calls a side. See docs/EMPIRICAL_REFERENCE.md §3.
-// 192 games of 2026 folded in at generation time; regenerate weekly.
+// 193 games of 2026 folded in at generation time; regenerate weekly.
 export const MODEL_TOTALS: Record<string, number> = {
   "1-ARI-LAC": 45.7,
   "1-ATL-PIT": 45.4,
@@ -211,7 +211,7 @@ export const MODEL_TOTALS: Record<string, number> = {
   "14-LAC-LV": 45.3,
   "14-MIN-NE": 43.2,
   "14-NO-CAR": 46.1,
-  "14-NYG-SEA": 44.9,
+  "14-NYG-SEA": 45.0,
   "14-PIT-JAX": 44.5,
   "14-TB-BAL": 46.5,
   "14-TEN-DET": 48.8,
@@ -220,7 +220,7 @@ export const MODEL_TOTALS: Record<string, number> = {
   "15-CHI-BUF": 48.3,
   "15-CIN-CAR": 48.3,
   "15-CLE-NYG": 43.9,
-  "15-DAL-LA": 50.7,
+  "15-DAL-LA": 50.5,
   "15-DEN-LV": 45.7,
   "15-DET-MIN": 45.0,
   "15-IND-TEN": 47.8,
@@ -238,8 +238,8 @@ export const MODEL_TOTALS: Record<string, number> = {
   "16-CLE-BAL": 44.4,
   "16-GB-CHI": 46.4,
   "16-HOU-PHI": 44.9,
-  "16-JAX-DAL": 51.2,
-  "16-LA-SEA": 44.1,
+  "16-JAX-DAL": 51.0,
+  "16-LA-SEA": 44.2,
   "16-LAC-MIA": 43.3,
   "16-NE-NYJ": 46.2,
   "16-NYG-DET": 48.6,
@@ -258,7 +258,7 @@ export const MODEL_TOTALS: Record<string, number> = {
   "17-LV-ARI": 47.9,
   "17-MIN-NYJ": 42.7,
   "17-NO-ATL": 44.7,
-  "17-NYG-DAL": 51.5,
+  "17-NYG-DAL": 51.3,
   "17-PHI-SF": 47.0,
   "17-PIT-TEN": 45.0,
   "17-SEA-CAR": 45.3,
@@ -266,7 +266,7 @@ export const MODEL_TOTALS: Record<string, number> = {
   "18-ATL-CAR": 46.2,
   "18-CHI-MIN": 43.8,
   "18-CLE-CIN": 45.0,
-  "18-DAL-WAS": 51.3,
+  "18-DAL-WAS": 51.0,
   "18-DET-GB": 47.6,
   "18-JAX-IND": 47.3,
   "18-LAC-DEN": 43.6,
@@ -275,7 +275,7 @@ export const MODEL_TOTALS: Record<string, number> = {
   "18-NYJ-BUF": 47.2,
   "18-PHI-NYG": 46.0,
   "18-PIT-BAL": 45.4,
-  "18-SEA-LA": 44.1,
+  "18-SEA-LA": 44.2,
   "18-SF-ARI": 48.6,
   "18-TB-NO": 44.8,
   "18-TEN-HOU": 46.0,
