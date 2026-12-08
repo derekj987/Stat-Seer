@@ -4776,7 +4776,7 @@ export const NCAAF_MODEL = {
           "fav": "Georgia Southern",
           "num": -7.5
         },
-        "marketTotal": 51.5,
+        "marketTotal": 50.5,
         "projSpread": {
           "fav": "Georgia Southern",
           "num": -6.3
@@ -5319,7 +5319,7 @@ export const NCAAF_MODEL = {
           "fav": "Oregon",
           "num": -3.5
         },
-        "marketTotal": 55.5,
+        "marketTotal": 56.5,
         "projSpread": {
           "fav": "Oregon",
           "num": -5.8
@@ -5331,7 +5331,10 @@ export const NCAAF_MODEL = {
           "side": "Oregon",
           "num": -3.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "UNDER",
+          "num": 56.5
+        },
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -5536,7 +5539,7 @@ export const NCAAF_MODEL = {
         "conf": "Big Ten",
         "marketSpread": {
           "fav": "Oklahoma",
-          "num": -6.5
+          "num": -5.5
         },
         "marketTotal": 37.5,
         "projSpread": {
@@ -5548,7 +5551,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Wisconsin",
-          "num": 6.5
+          "num": 5.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -5735,9 +5738,9 @@ export const NCAAF_MODEL = {
       {
         "dog": "Wisconsin",
         "matchup": "vs Oklahoma",
-        "spread": "+6.5",
+        "spread": "+5.5",
         "modelPct": 51,
-        "marketPct": 36,
+        "marketPct": 38,
         "byPoints": 0.5
       },
       {
@@ -9344,7 +9347,7 @@ export const NCAAF_MODEL = {
               "fav": "Georgia Southern",
               "num": -7.5
             },
-            "marketTotal": 51.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "Georgia Southern",
               "num": -6.3
@@ -9887,7 +9890,7 @@ export const NCAAF_MODEL = {
               "fav": "Oregon",
               "num": -3.5
             },
-            "marketTotal": 55.5,
+            "marketTotal": 56.5,
             "projSpread": {
               "fav": "Oregon",
               "num": -5.8
@@ -9899,7 +9902,10 @@ export const NCAAF_MODEL = {
               "side": "Oregon",
               "num": -3.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "UNDER",
+              "num": 56.5
+            },
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -10104,7 +10110,7 @@ export const NCAAF_MODEL = {
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Oklahoma",
-              "num": -6.5
+              "num": -5.5
             },
             "marketTotal": 37.5,
             "projSpread": {
@@ -10116,7 +10122,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Wisconsin",
-              "num": 6.5
+              "num": 5.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -10303,9 +10309,9 @@ export const NCAAF_MODEL = {
           {
             "dog": "Wisconsin",
             "matchup": "vs Oklahoma",
-            "spread": "+6.5",
+            "spread": "+5.5",
             "modelPct": 51,
-            "marketPct": 36,
+            "marketPct": 38,
             "byPoints": 0.5
           },
           {
