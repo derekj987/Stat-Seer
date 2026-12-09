@@ -5352,7 +5352,7 @@ export const NCAAF_MODEL = {
           "fav": "Auburn",
           "num": -7.5
         },
-        "marketTotal": 48.5,
+        "marketTotal": 49.5,
         "projSpread": {
           "fav": "Louisville",
           "num": -4.7
@@ -5475,7 +5475,7 @@ export const NCAAF_MODEL = {
         "apHome": 9,
         "conf": "SEC",
         "marketSpread": {
-          "fav": "USC",
+          "fav": "Ole Miss",
           "num": -1.5
         },
         "marketTotal": 58.5,
@@ -5488,10 +5488,10 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Ole Miss",
-          "num": 1.5
+          "num": -1.5
         },
         "totalLean": null,
-        "off": true,
+        "off": false,
         "rated": true,
         "crossDiv": false,
         "featured": true
@@ -5798,14 +5798,6 @@ export const NCAAF_MODEL = {
         "modelPct": 55,
         "marketPct": 47,
         "byPoints": 2.0
-      },
-      {
-        "dog": "Ole Miss",
-        "matchup": "vs USC",
-        "spread": "+1.5",
-        "modelPct": 55,
-        "marketPct": 47,
-        "byPoints": 2.3
       },
       {
         "dog": "Indiana",
@@ -9947,7 +9939,7 @@ export const NCAAF_MODEL = {
               "fav": "Auburn",
               "num": -7.5
             },
-            "marketTotal": 48.5,
+            "marketTotal": 49.5,
             "projSpread": {
               "fav": "Louisville",
               "num": -4.7
@@ -10070,7 +10062,7 @@ export const NCAAF_MODEL = {
             "apHome": 9,
             "conf": "SEC",
             "marketSpread": {
-              "fav": "USC",
+              "fav": "Ole Miss",
               "num": -1.5
             },
             "marketTotal": 58.5,
@@ -10083,10 +10075,10 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Ole Miss",
-              "num": 1.5
+              "num": -1.5
             },
             "totalLean": null,
-            "off": true,
+            "off": false,
             "rated": true,
             "crossDiv": false,
             "featured": true
@@ -10393,14 +10385,6 @@ export const NCAAF_MODEL = {
             "modelPct": 55,
             "marketPct": 47,
             "byPoints": 2.0
-          },
-          {
-            "dog": "Ole Miss",
-            "matchup": "vs USC",
-            "spread": "+1.5",
-            "modelPct": 55,
-            "marketPct": 47,
-            "byPoints": 2.3
           },
           {
             "dog": "Indiana",
@@ -37067,19 +37051,19 @@ export const NCAAF_MODEL = {
             "conf": "American Athletic",
             "marketSpread": {
               "fav": "Navy",
-              "num": -1.5
+              "num": -2.5
             },
             "marketTotal": 37.5,
             "projSpread": {
               "fav": "Army",
-              "num": -1.5
+              "num": -2.5
             },
             "projTotal": 37.5,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
               "side": "Army",
-              "num": 1.5
+              "num": 2.5
             },
             "totalLean": null,
             "off": true,
@@ -37092,10 +37076,10 @@ export const NCAAF_MODEL = {
           {
             "dog": "Army",
             "matchup": "vs Navy",
-            "spread": "+1.5",
-            "modelPct": 53,
-            "marketPct": 47,
-            "byPoints": 1.5
+            "spread": "+2.5",
+            "modelPct": 56,
+            "marketPct": 44,
+            "byPoints": 2.5
           }
         ]
       }
