@@ -4408,33 +4408,30 @@ export const NCAAF_MODEL = {
         "featured": false
       },
       {
-        "away": "North Texas",
-        "home": "Buffalo",
+        "away": "Buffalo",
+        "home": "North Texas",
         "neutral": 1,
         "commence": "2026-12-16T02:00:00.000Z",
         "apAway": null,
         "apHome": null,
-        "conf": "Mid-American",
+        "conf": "American Athletic",
         "marketSpread": {
           "fav": "North Texas",
-          "num": -11.5
+          "num": -11.8
         },
-        "marketTotal": 57.5,
+        "marketTotal": 58.0,
         "projSpread": {
           "fav": "North Texas",
           "num": -8.1
         },
         "projTotal": 59.9,
-        "homeRiser": 14,
-        "awayRiser": 0,
+        "homeRiser": 0,
+        "awayRiser": 14,
         "pick": {
           "side": "Buffalo",
-          "num": 11.5
+          "num": 11.8
         },
-        "totalLean": {
-          "dir": "OVER",
-          "num": 57.5
-        },
+        "totalLean": null,
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -8995,33 +8992,30 @@ export const NCAAF_MODEL = {
             "featured": false
           },
           {
-            "away": "North Texas",
-            "home": "Buffalo",
+            "away": "Buffalo",
+            "home": "North Texas",
             "neutral": 1,
             "commence": "2026-12-16T02:00:00.000Z",
             "apAway": null,
             "apHome": null,
-            "conf": "Mid-American",
+            "conf": "American Athletic",
             "marketSpread": {
               "fav": "North Texas",
-              "num": -11.5
+              "num": -11.8
             },
-            "marketTotal": 57.5,
+            "marketTotal": 58.0,
             "projSpread": {
               "fav": "North Texas",
               "num": -8.1
             },
             "projTotal": 59.9,
-            "homeRiser": 14,
-            "awayRiser": 0,
+            "homeRiser": 0,
+            "awayRiser": 14,
             "pick": {
               "side": "Buffalo",
-              "num": 11.5
+              "num": 11.8
             },
-            "totalLean": {
-              "dir": "OVER",
-              "num": 57.5
-            },
+            "totalLean": null,
             "off": false,
             "rated": true,
             "crossDiv": false,
