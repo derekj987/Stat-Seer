@@ -8,7 +8,7 @@ export interface CfbGameWeather { game: string; home: string; away: string;
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const CFB_WEATHER_SEASON = 2026;
 export const CFB_WEATHER_WEEK = 15;
-export const CFB_WEATHER_UPDATED = "2026-12-09T11:48Z";
+export const CFB_WEATHER_UPDATED = "2026-12-10T11:48Z";
 export const CFB_GAME_WEATHER: CfbGameWeather[] = [
-  {"game": "Navy @ Army", "home": "Army", "away": "Navy", "commence": "2026-12-12T20:00:00.000Z", "neutral": true, "venue": "MetLife Stadium", "city": "East Rutherford", "state": "NJ", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 47, "windMph": 10, "gustMph": 18, "precipPct": 0, "conditions": "Clear", "windFlag": false},
+  {"game": "Navy @ Army", "home": "Army", "away": "Navy", "commence": "2026-12-12T20:00:00.000Z", "neutral": true, "venue": "MetLife Stadium", "city": "East Rutherford", "state": "NJ", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 48, "windMph": 9, "gustMph": 14, "precipPct": 0, "conditions": "Clear", "windFlag": false},
 ];
