@@ -5530,9 +5530,9 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "Missouri",
-          "num": -1.5
+          "num": -3.5
         },
-        "marketTotal": 43.5,
+        "marketTotal": 42.5,
         "projSpread": {
           "fav": "Missouri",
           "num": -1.0
@@ -5542,11 +5542,11 @@ export const NCAAF_MODEL = {
         "awayRiser": 23,
         "pick": {
           "side": "Baylor",
-          "num": 1.5
+          "num": 3.5
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 43.5
+          "num": 42.5
         },
         "off": false,
         "rated": true,
@@ -10141,9 +10141,9 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "Missouri",
-              "num": -1.5
+              "num": -3.5
             },
-            "marketTotal": 43.5,
+            "marketTotal": 42.5,
             "projSpread": {
               "fav": "Missouri",
               "num": -1.0
@@ -10153,11 +10153,11 @@ export const NCAAF_MODEL = {
             "awayRiser": 23,
             "pick": {
               "side": "Baylor",
-              "num": 1.5
+              "num": 3.5
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 43.5
+              "num": 42.5
             },
             "off": false,
             "rated": true,
@@ -37132,7 +37132,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "Montana State",
-              "num": -14.5
+              "num": -15.5
             },
             "marketTotal": 53.5,
             "projSpread": {
@@ -37144,7 +37144,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Montana State",
-              "num": -14.5
+              "num": -15.5
             },
             "totalLean": {
               "dir": "OVER",
