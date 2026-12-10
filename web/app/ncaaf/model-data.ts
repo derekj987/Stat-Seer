@@ -37134,7 +37134,7 @@ export const NCAAF_MODEL = {
               "fav": "Montana State",
               "num": -14.5
             },
-            "marketTotal": 52.5,
+            "marketTotal": 53.5,
             "projSpread": {
               "fav": "Montana State",
               "num": -17.5
@@ -37148,7 +37148,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 52.5
+              "num": 53.5
             },
             "off": false,
             "rated": true,
