@@ -9,7 +9,7 @@
 // the ACTUAL MARGIN, which is a different and weaker claim: beating a naive baseline
 // says the rating carries information, beating the market says it carries information
 // the market has not already priced. /nba/model says so on its face.
-// Generated 2026-12-09T07:42:00+00:00
+// Generated 2026-12-10T07:42:53+00:00
 
 export interface NbaModelGame {
   commence: string; away: string; home: string; awayName: string; homeName: string;
@@ -80,4 +80,7 @@ export const NBA_MODEL: NbaModelGame[] = [
   {"commence": "2026-12-17T01:00Z", "away": "SAC", "home": "OKC", "awayName": "Sacramento Kings", "homeName": "Oklahoma City Thunder", "margin": 18.1, "favored": "OKC", "spread": "OKC -18.1", "total": 225.2},
   {"commence": "2026-12-17T01:30Z", "away": "MIL", "home": "HOU", "awayName": "Milwaukee Bucks", "homeName": "Houston Rockets", "margin": 15.4, "favored": "HOU", "spread": "HOU -15.4", "total": 228.9},
   {"commence": "2026-12-17T02:30Z", "away": "LAL", "home": "MIN", "awayName": "Los Angeles Lakers", "homeName": "Minnesota Timberwolves", "margin": 3.8, "favored": "MIN", "spread": "MIN -3.8", "total": 228.3},
+  {"commence": "2026-12-18T00:00Z", "away": "POR", "home": "IND", "awayName": "Portland Trail Blazers", "homeName": "Indiana Pacers", "margin": -6.5, "favored": "POR", "spread": "POR -6.5", "total": 229.2},
+  {"commence": "2026-12-18T00:00Z", "away": "DAL", "home": "PHI", "awayName": "Dallas Mavericks", "homeName": "Philadelphia 76ers", "margin": 4.5, "favored": "PHI", "spread": "PHI -4.5", "total": 227.7},
+  {"commence": "2026-12-18T02:00Z", "away": "ATL", "home": "DEN", "awayName": "Atlanta Hawks", "homeName": "Denver Nuggets", "margin": 1.9, "favored": "DEN", "spread": "DEN -1.9", "total": 234.2},
 ];
