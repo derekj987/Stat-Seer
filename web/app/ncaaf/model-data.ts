@@ -14796,7 +14796,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "South Dakota State",
-              "num": -13.5
+              "num": -12.5
             },
             "marketTotal": 61.5,
             "projSpread": {
@@ -14808,7 +14808,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Youngstown State",
-              "num": 13.5
+              "num": 12.5
             },
             "totalLean": {
               "dir": "UNDER",
@@ -37126,7 +37126,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "Montana State",
-              "num": -17.5
+              "num": -16.5
             },
             "marketTotal": 54.5,
             "projSpread": {
@@ -37138,7 +37138,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Montana State",
-              "num": -17.5
+              "num": -16.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -37159,7 +37159,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "South Dakota State",
-              "num": -13.5
+              "num": -12.5
             },
             "marketTotal": 61.5,
             "projSpread": {
@@ -37171,7 +37171,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Youngstown State",
-              "num": 13.5
+              "num": 12.5
             },
             "totalLean": null,
             "off": false,
