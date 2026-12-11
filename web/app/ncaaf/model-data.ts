@@ -4702,7 +4702,7 @@ export const NCAAF_MODEL = {
         "conf": "Conference USA",
         "marketSpread": {
           "fav": "App State",
-          "num": -2.5
+          "num": -3.5
         },
         "marketTotal": 52.5,
         "projSpread": {
@@ -4714,7 +4714,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 15,
         "pick": {
           "side": "Middle Tennessee",
-          "num": 2.5
+          "num": 3.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -5805,6 +5805,14 @@ export const NCAAF_MODEL = {
         "byPoints": 3.5
       },
       {
+        "dog": "Middle Tennessee",
+        "matchup": "vs App State",
+        "spread": "+3.5",
+        "modelPct": 51,
+        "marketPct": 42,
+        "byPoints": 0.3
+      },
+      {
         "dog": "Penn State",
         "matchup": "at Kentucky",
         "spread": "+2.5",
@@ -5819,14 +5827,6 @@ export const NCAAF_MODEL = {
         "modelPct": 55,
         "marketPct": 47,
         "byPoints": 2.0
-      },
-      {
-        "dog": "Middle Tennessee",
-        "matchup": "vs App State",
-        "spread": "+2.5",
-        "modelPct": 51,
-        "marketPct": 44,
-        "byPoints": 0.3
       },
       {
         "dog": "Indiana",
@@ -9310,7 +9310,7 @@ export const NCAAF_MODEL = {
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "App State",
-              "num": -2.5
+              "num": -3.5
             },
             "marketTotal": 52.5,
             "projSpread": {
@@ -9322,7 +9322,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 15,
             "pick": {
               "side": "Middle Tennessee",
-              "num": 2.5
+              "num": 3.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -10413,6 +10413,14 @@ export const NCAAF_MODEL = {
             "byPoints": 3.5
           },
           {
+            "dog": "Middle Tennessee",
+            "matchup": "vs App State",
+            "spread": "+3.5",
+            "modelPct": 51,
+            "marketPct": 42,
+            "byPoints": 0.3
+          },
+          {
             "dog": "Penn State",
             "matchup": "at Kentucky",
             "spread": "+2.5",
@@ -10427,14 +10435,6 @@ export const NCAAF_MODEL = {
             "modelPct": 55,
             "marketPct": 47,
             "byPoints": 2.0
-          },
-          {
-            "dog": "Middle Tennessee",
-            "matchup": "vs App State",
-            "spread": "+2.5",
-            "modelPct": 51,
-            "marketPct": 44,
-            "byPoints": 0.3
           },
           {
             "dog": "Indiana",
@@ -14798,7 +14798,7 @@ export const NCAAF_MODEL = {
               "fav": "South Dakota State",
               "num": -12.5
             },
-            "marketTotal": 61.5,
+            "marketTotal": 60.5,
             "projSpread": {
               "fav": "South Dakota State",
               "num": -7.8
@@ -14812,7 +14812,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 61.5
+              "num": 60.5
             },
             "off": false,
             "rated": true,
@@ -37161,7 +37161,7 @@ export const NCAAF_MODEL = {
               "fav": "South Dakota State",
               "num": -12.5
             },
-            "marketTotal": 61.5,
+            "marketTotal": 60.5,
             "projSpread": {
               "fav": "South Dakota State",
               "num": -10.6
@@ -37252,7 +37252,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "Tarleton State",
-              "num": -6.5
+              "num": -7.5
             },
             "marketTotal": 61.5,
             "projSpread": {
@@ -37264,7 +37264,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Tarleton State",
-              "num": -6.5
+              "num": -7.5
             },
             "totalLean": null,
             "off": false,
