@@ -4,7 +4,7 @@
 //
 // Resolution lives in lib/nbaTeamTag.ts, NOT here — a helper added to a generated file is
 // wiped by the next refresh, which has taken this project's build down before.
-// Generated 2026-12-09T11:55:56+00:00 — 30 teams, 529 players.
+// Generated 2026-12-11T11:56:22+00:00 — 30 teams, 529 players.
 
 /** Team name as the ODDS FEED spells it, keyed on letters+digits only, to its
  *  abbreviation. Keyed rather than literal so a feed that writes 'LA Clippers' for
@@ -80,7 +80,7 @@ export const NBA_TEAM_NAME: Record<string, string> = {
  *  nba_rosters.py — nbaTeamTag.ts must normalise identically). */
 export const NBA_ROSTER: Record<string, string[]> = {
   "ATL": ["aaron wiggins", "asa newell", "cj mccollum", "corey kispert", "dorian finney smith", "dyson daniels", "henri veesaar", "jalen johnson", "jalen wilson", "jock landale", "kingston flemings", "luguentz dort", "mouhamed gueye", "nickeil alexander walker", "onyeka okongwu", "rafael castro", "rayj dennis", "zuby ejiofor"],
-  "BKN": ["ben saraf", "chaney johnson", "danny wolf", "dayron sharpe", "drake powell", "egor demin", "grant nelson", "josh minott", "joshua jefferson", "julius randle", "keon ellis", "michael porter", "mikel brown", "moritz wagner", "noah clowney", "nolan traore", "terance mann", "tyler bilodeau"],
+  "BKN": ["ben saraf", "chaney johnson", "danny wolf", "dayron sharpe", "drake powell", "egor demin", "grant nelson", "jordan poole", "josh minott", "joshua jefferson", "julius randle", "keon ellis", "mikel brown", "moritz wagner", "noah clowney", "nolan traore", "trey murphy", "tyler bilodeau"],
   "BOS": ["amari williams", "baylor scheierman", "chris cenac", "derrick white", "devin carter", "dillon mitchell", "hugo gonzalez", "jayson tatum", "jordan walsh", "luka garza", "mike conley", "mitchell robinson", "neemias queta", "paul george", "payton pritchard", "ron harper", "sam hauser"],
   "CHA": ["brandon miller", "christian anderson", "coby white", "dennis schroder", "grant williams", "grayson allen", "hannes steinbach", "kon knueppel", "kylan boswell", "liam mcneeley", "michael ajayi", "moussa diabate", "naz reid", "pj hall", "royce oneale", "ryan kalkbrenner", "sion james", "tidjane salaun"],
   "CHI": ["buddy hield", "caleb wilson", "dailyn swain", "isaac okoro", "jalen smith", "jaylin sellers", "jordan hawkins", "josh giddey", "leonard miller", "matas buzelis", "nic claxton", "noa essengue", "norman powell", "orlando robinson", "patrick williams", "tobe awaka", "tre jones", "zach collins"],
@@ -97,7 +97,7 @@ export const NBA_ROSTER: Record<string, string[]> = {
   "MIA": ["andrew wiggins", "bam adebayo", "bobby portis", "davion mitchell", "dru smith", "giannis antetokounmpo", "keshad johnson", "klay thompson", "myron gardner", "nick richards", "nikola jovic", "pelle larsson", "ryan conwell", "simone fontecchio", "tim hardaway", "tre donaldson", "vladislav goldin"],
   "MIL": ["aj green", "bogoljub markovic", "brayden burries", "caris levert", "cormac ryan", "gary trent", "jaime jaquez", "jericho sims", "kam jones", "kasparas jakucionis", "kelel ware", "kyle kuzma", "myles turner", "nate ament", "ousmane dieng", "pete nance", "ryan rollins", "tyler herro"],
   "MIN": ["anthony edwards", "ayo dosunmu", "bones hyland", "cody williams", "donte divincenzo", "isaiah evans", "jaden mcdaniels", "jaylen clark", "joan beringer", "johni broome", "jonathan kuminga", "lamelo ball", "rocco zikarsky", "rudy gobert", "terrence shannon", "trey lyles", "zyon pullin"],
-  "NO": ["aj johnson", "bennedict mathurin", "bryce mcgowens", "deandre jordan", "derik queen", "herbert jones", "jalen green", "jaron pierre", "jeremiah fears", "jordan poole", "julian reese", "karlo matkovic", "malik dia", "saddiq bey", "trendon watford", "trey murphy", "yves missi", "zion williamson"],
+  "NO": ["aj johnson", "bennedict mathurin", "bryce mcgowens", "deandre jordan", "derik queen", "herbert jones", "jalen green", "jaron pierre", "jeremiah fears", "julian reese", "karlo matkovic", "malik dia", "michael porter", "saddiq bey", "terance mann", "trendon watford", "yves missi", "zion williamson"],
   "NY": ["andre drummond", "dalton knecht", "jaden akins", "jalen brunson", "james wiseman", "jordan clarkson", "jose alvarado", "josh hart", "karl anthony towns", "landry shamet", "mikal bridges", "miles mcbride", "mohamed diawara", "og anunoby", "pacome dadiet", "tyler kolek", "tyler nickel"],
   "OKC": ["aday mara", "ajay mitchell", "alex caruso", "bennett stirtz", "brooks barnhizer", "cason wallace", "chet holmgren", "isaiah hartenstein", "jalen williams", "jared mccain", "jaylin williams", "josh dix", "kenrich williams", "micah peavy", "nikola topic", "nique clifford", "shai gilgeous alexander", "thomas sorber"],
   "ORL": ["alex morales", "anthony black", "colin castleton", "desmond bane", "franz wagner", "goga bitadze", "izaiyah nelson", "jalen suggs", "jamal cain", "jase richardson", "jevon carter", "jonathan isaac", "kevin porter", "nikola vucevic", "noah penda", "paolo banchero", "tristan da silva", "wendell carter"],
