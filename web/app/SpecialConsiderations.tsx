@@ -78,7 +78,11 @@ function RefereeCell({ crew }: { crew: { referee: string; tendency: string; pen:
                 </span>
               ))}
           </span>
-          <span className="impspec__note">his last {s.games} games — history, not a tendency that carries</span>
+          {/* The sample size, and nothing else. It read "his last 82 games — history, not a
+              tendency that carries": the longest line in the block, spent telling a reader what
+              the figures are NOT. The numbers above are already labelled as his record, and the
+              house rule is to keep the published figure and drop the disclaimer. */}
+          <span className="impspec__note">last {s.games} games</span>
         </span>
       )}
     </>

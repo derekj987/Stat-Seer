@@ -5195,18 +5195,38 @@ body:has(.lp-hero) .snav:not(.snav--solid) .snav__link.active{background:rgba(25
 .impsec--first{margin-top:10px}
 .impspec .impsec{margin-left:0;margin-right:0}
 .impspec__k{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.09em;color:var(--mkt)}
-/* The game column is content-sized and the two team columns split what is left equally, so the
-   injuries sit right rather than bunching in the middle. 1px rules divide them. */
-.impspec__cols{display:grid;grid-template-columns:minmax(380px,1.55fr) minmax(0,1fr) minmax(0,1fr);
-  gap:0;align-items:stretch}
-/* The game column keeps its blocks stacked. Side by side was tried and measured: the block is
-   ~360px wide in practice, the scoring table needs ~190 and the weather line ~230, so pairing them
-   only moved the wrapping from the referee to the weather. The width went into the column itself
-   instead — which is what pushes the injuries right — and into the referee strip below. */
+/* 🚨 THE SHORTEST COLUMN HAD THE WIDEST TRACK. The game facts sat in a 1.55fr column beside two
+   injury lists, so a card was as tall as the longest injury list while its widest column stopped
+   at about 40% of that height — measured on ATL @ CLE: the left column ended at 360px of a 700px
+   card, ~340px of dead space, and Derek: "there's too much text and dead space".
+   The arrangement that fixes it was already in the stylesheet, as the <=860px rule: the game facts
+   span the full width as a STRIP, and the two injury lists sit under them at half each. It is
+   strictly better at every width, so it is the default now and the 860px override is gone.
+   The second win is a knock-on. The injury rows had to be TWO lines because the injury column was
+   only ~210px and the row needs ~242 (see .impspec__inj li) -- a constraint created entirely by
+   the 1.55fr game column. At half of a ~1100px card the column is ~530px, so the rows fit on one
+   line again, and each list is half as tall as it was. */
+.impspec__cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;align-items:start}
 .impspec__col{min-width:0;display:flex;flex-direction:column;gap:14px;padding:0 20px}
 .impspec__col:first-child{padding-left:0}
 .impspec__col:last-child{padding-right:0}
-.impspec__col + .impspec__col{border-left:1px solid var(--line)}
+.impspec__col:nth-child(2){padding-left:0}
+.impspec__col:nth-child(3){border-left:1px solid var(--line)}
+/* The facts strip: scoring is content-sized, the rest share what is left, each on its own track
+   with a rule between. Wraps rather than squeezes when the card is narrow. */
+.impspec__col--game{grid-column:1 / -1;flex-direction:row;flex-wrap:wrap;align-items:flex-start;
+  gap:0;padding:0 0 10px;border-bottom:1px solid var(--line)}
+/* EVERY block gets the same basis, the first one included. flex-wrap breaks lines on BASE sizes,
+   before any growing, so leaving the first at `0 1 auto` let it claim its max-content 297px and
+   pushed the third block onto a row of its own -- on the NCAAF card, which is only ~644px wide
+   between its two rails, that cost 26px of height to say "SEC", on all 191 cards. Equal bases:
+   297+190+190=677 over budget becomes 190*3=570 under it. */
+.impspec__col--game > .impspec__blk{flex:1 1 190px;padding:0 20px}
+.impspec__col--game > .impspec__blk:first-child{padding-left:0}
+.impspec__col--game > .impspec__blk:last-child{padding-right:0}
+.impspec__col--game > .impspec__blk + .impspec__blk{border-left:1px solid var(--line)}
+/* The referee block carries a five-figure stat row, so it takes the largest share of the strip. */
+.impspec__col--game > .impspec__blk--ref{flex:2 1 330px}
 .impspec__blk{display:flex;flex-direction:column;gap:5px;min-width:0}
 /* Section headings: bigger, inked, and sitting on their own rule so each block reads as a unit. */
 .impspec__bh,.impspec__colt{display:flex;align-items:baseline;gap:8px;font-size:11px;font-weight:800;
@@ -5237,20 +5257,36 @@ body:has(.lp-hero) .snav:not(.snav--solid) .snav__link.active{background:rgba(25
   border-bottom:1px solid var(--line);padding-bottom:3px}
 .impspec__coln{font-size:10px;color:var(--muted);white-space:nowrap}
 .impspec__inj{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
-/* 🚨 THREE THINGS DO NOT FIT ON ONE 170px LINE. This row carries a 52px status pill, a player
-   name and an injury detail inside a 210px column, and as a single line it needed 242 -- so the
-   Special Considerations block overflowed its card on /model (confirmed by restoring the old rule
-   at the true 949px width: the overflow comes back).
-   Truncating the detail instead was the first fix and it was WRONG: it cleared the overflow and
-   produced 7 clipped-text findings in its place, cutting "knee - mcl" to 21px of its 49. Trading an
-   overflow for shredded text is not a fix.
-   The detail gets its own line under the name, with the pill spanning both. Nothing is cut, the
-   card holds, and the status/name columns still line up down the list. */
+/* 🚨 ONE LINE ONLY BECAUSE THE COLUMN IS WIDE ENOUGH NOW. Read the history before changing it:
+   this row carries a 52px status pill, a player name and an injury detail, and it needs ~242px.
+   It was two lines because the column was 210px -- one line overflowed the card on /model, and
+   truncating the detail instead produced 7 clipped-text findings, cutting "knee - mcl" to 21px of
+   its 49. Trading an overflow for shredded text is not a fix.
+   What changed is the column, not the row: dropping the 1.55fr game column (see .impspec__cols)
+   put the injury lists at half a card each, ~530px on desktop and ~340px on a 375px phone, both
+   comfortably past 242. The name takes the slack and the detail still ellipsizes as the backstop.
+   If the game column ever comes back, these rows must go back to two lines with it.
+   TWO LINES IS STILL THE DEFAULT, and one line is an enhancement gated on real width. The feed's
+   actual worst case is longer than it looks -- measured over the live tables, names run to 24
+   characters ("Marquez Valdes-Scantling") and details to 36 ("Not injury related - personal
+   matter"), about 434px with the pill and gaps. That fits a 566px column on a full-width card and
+   does NOT fit the ~260px column a 575px viewport gives, so below 1000px the rows stay stacked. */
 .impspec__inj li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:1px 8px;
   align-items:center;line-height:1.4;padding:3px 0;border-bottom:1px dotted var(--line)}
 .impspec__inj li .impspec__st{grid-column:1;grid-row:1 / span 2;align-self:center}
 .impspec__inj li .impspec__p{grid-column:2;grid-row:1}
 .impspec__inj li .impspec__det{grid-column:2;grid-row:2}
+/* Wide enough for the measured worst case: one line per player, which halves the list's height.
+   The NAME holds a floor and the DETAIL is the track that gives way -- with `minmax(0,1fr) auto`
+   the detail won, squeezing a long name to 50px while "left shoulder - subluxation" kept all 121
+   of its own. The player is what is being looked up, so it keeps 110px. */
+@media (min-width:1000px){
+  .impspec__inj li{grid-template-columns:52px minmax(110px,1fr) minmax(0,auto);gap:0 8px;
+    align-items:baseline;line-height:1.5}
+  .impspec__inj li .impspec__st{grid-row:auto}
+  .impspec__inj li .impspec__p{grid-row:auto}
+  .impspec__inj li .impspec__det{grid-column:3;grid-row:auto;text-align:right}
+}
 .impspec__inj li:last-child{border-bottom:0}
 .impspec__p{color:var(--ink);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* Its own line now (see .impspec__inj li), so it has the width to be read in full. The ellipsis
@@ -5304,24 +5340,23 @@ body:has(.lp-hero) .snav:not(.snav--solid) .snav__link.active{background:rgba(25
   display:flex;flex-direction:column;gap:3px}
 .impspec__backh{font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;
   color:var(--accent)}
-.impspec__backl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+/* Inline and wrapped, not one name per line. A team getting four players back spent four lines
+   saying so next to an injury list that is the real content of the column. */
+.impspec__backl{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 10px}
 .impspec__backl li{font-size:12px;line-height:1.4;color:var(--ink);min-width:0}
+.impspec__backl li + li{border-left:1px solid var(--line);padding-left:10px}
 .impspec__backl b{font-weight:600}
 .impspec__foot{font-size:10.5px;color:var(--muted);line-height:1.4;
   border-top:1px solid var(--line);padding-top:6px}
-@media (max-width:860px){
-  .impspec__cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .impspec__col--game{grid-column:1 / -1;padding:0 0 9px;border-bottom:1px solid var(--line)}
-  .impspec__col + .impspec__col{border-left:0}
-  .impspec__col:nth-child(3){border-left:1px solid var(--line)}
-  .impspec__col:nth-child(2){padding-left:0}
-}
+/* The <=860px override that used to live here IS the default now — see .impspec__cols. */
 @media (max-width:560px){
   .impspec__cols{grid-template-columns:1fr}
-  .impspec__col--game{grid-column:auto}
   .impspec__col{padding:0}
   .impspec__col:nth-child(3){border-left:0;border-top:1px solid var(--line);padding-top:9px}
-  .impspec__det{text-align:left}
+  /* One column, so the facts strip stacks again: no side rules, no side padding. */
+  .impspec__col--game{grid-column:auto;flex-direction:column}
+  .impspec__col--game > .impspec__blk,
+  .impspec__col--game > .impspec__blk:first-child{flex:0 1 auto;padding:0;border-left:0}
 }
 
 /* ---- Upset Meter, at the head of each game's Special Considerations block --------------------
