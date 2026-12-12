@@ -149,26 +149,69 @@ def check_coverage(card):
             warn("no CFBD_API_KEY, so the schedule cannot be checked independently")
             say()
             return
-        st, games = cc.cfbd_get("/games", {"year": card["season"], "week": card["week"],
-                                           "seasonType": "regular"}, key)
+        # BOTH season types, and the slate is then chosen BY KICKOFF DATE rather than taken from
+        # the card. Asking CFBD for `week=card["week"], seasonType=regular` made this check an
+        # ECHO: when the board's pointer was wrong the check fetched the same wrong slate and
+        # agreed with it. The board said week 1 all December — the opener merged with the entire
+        # bowl slate, 140 games — and this check reported coverage fine, because it had gone to
+        # look at August too. Deriving the slate independently is what lets it disagree.
+        sr, reg = cc.cfbd_get("/games", {"year": card["season"], "seasonType": "regular"}, key)
+        sp, post = cc.cfbd_get("/games", {"year": card["season"],
+                                          "seasonType": "postseason"}, key)
     except Exception as e:  # noqa: BLE001
         warn(f"CFBD could not be reached ({e})")
         say()
         return
-    if st != 200 or not games:
-        warn(f"CFBD returned {st} with {len(games or [])} games")
+    if sr != 200 or not reg:
+        warn(f"CFBD returned {sr} with {len(reg or [])} regular-season games")
         say()
         return
+    if sp != 200:
+        post = []
 
     def nm(g, side):
         return g.get(f"{side}Team") or g.get(f"{side}_team")
 
+    def kick(g):
+        s = str(g.get("startDate") or g.get("start_date") or "").replace("Z", "+00:00")
+        try:
+            return dt.datetime.fromisoformat(s)
+        except ValueError:
+            return None
+
+    def scored(g):
+        return (g.get("homePoints") if "homePoints" in g else g.get("home_points")) is not None
+
+    # CFBD restarts week numbering at 1 for the postseason; map both onto the board's single
+    # timeline the same way cfb_export does (cfbd_client.board_week).
+    reg_max = max((int(g.get("week") or 0) for g in reg), default=cc.REG_WEEKS_FALLBACK)
+    tagged = ([(cc.board_week("regular", g.get("week"), reg_max), g) for g in reg]
+              + [(cc.board_week("postseason", g.get("week"), reg_max), g) for g in post])
+
+    now = dt.datetime.now(dt.timezone.utc)
+    future = sorted(((w, g) for w, g in tagged
+                     if not scored(g) and kick(g) and kick(g) > now),
+                    key=lambda wg: kick(wg[1]))
+    if not future:
+        ok("CFBD has no unplayed FBS games left this season — nothing left to cover")
+        say()
+        return
+    slate, nxt = future[0]
+    if slate != card["week"]:
+        fail(f"the board's current week is {card['week']}, but CFBD's next kickoff "
+             f"({nm(nxt, 'away')} @ {nm(nxt, 'home')}, {kick(nxt):%Y-%m-%d}) belongs to board "
+             f"week {slate} — the board is pointing at the wrong slate")
+    else:
+        ok(f"the board's current week {slate} is the one holding the next kickoff "
+           f"({nm(nxt, 'away')} @ {nm(nxt, 'home')}, {kick(nxt):%Y-%m-%d})")
+
+    games = [g for w, g in tagged if w == slate]
     fbs = [g for g in games
            if (g.get("homeClassification") or g.get("home_division")) == "fbs"
            or (g.get("awayClassification") or g.get("away_division")) == "fbs"]
-    wk = next((w for w in card.get("weeks", []) if w["week"] == card["week"]), None)
+    wk = next((w for w in card.get("weeks", []) if w["week"] == slate), None)
     if not wk:
-        fail(f"the board has no games at all for its own current week ({card['week']})")
+        fail(f"the board has no games at all for board week {slate}, the slate CFBD says is next")
         say()
         return
     ours = {(g["away"], g["home"]) for g in wk["games"]}

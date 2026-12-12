@@ -9,6 +9,7 @@ Writes web/app/ncaaf/model-data.ts. Re-run whenever the backfill refreshes.
 
 Stdlib + numpy; reuses cfb_power / cfb_ats.
 """
+import datetime as dt
 import json
 import math
 import sqlite3
@@ -260,12 +261,13 @@ def load_fbs_fcs_games(db, start, end):
     sit on its own arbitrary scale and be useless next to an FBS rating."""
     conn = sqlite3.connect(db)
     rows = conn.execute(
-        """SELECT season, week, home_team, away_team, home_points, away_points, neutral_site
-             FROM games
-            WHERE home_class IN ('fbs','fcs') AND away_class IN ('fbs','fcs')
-              AND home_points IS NOT NULL AND away_points IS NOT NULL
-              AND season BETWEEN ? AND ?
-            ORDER BY season, week""", (start, end)).fetchall()
+        f"""SELECT g.season, {cc.board_week_expr('g')} AS bw, g.home_team, g.away_team,
+                  g.home_points, g.away_points, g.neutral_site
+             FROM games g
+            WHERE g.home_class IN ('fbs','fcs') AND g.away_class IN ('fbs','fcs')
+              AND g.home_points IS NOT NULL AND g.away_points IS NOT NULL
+              AND g.season BETWEEN ? AND ?
+            ORDER BY g.season, bw""", (start, end)).fetchall()
     conn.close()
     return [{"season": s, "week": w or 0, "home": h, "away": a,
              "margin": hp - ap, "neutral": 1 if neu else 0}
@@ -329,22 +331,33 @@ def load_completed(db, season):
     in-season rating fit."""
     conn = sqlite3.connect(db)
     rows = conn.execute(
-        """SELECT week, home_team, away_team, home_points, away_points, neutral_site
-             FROM games WHERE season=? AND home_class='fbs' AND away_class='fbs'
-               AND home_points IS NOT NULL AND away_points IS NOT NULL""", (season,)).fetchall()
+        f"""SELECT {cc.board_week_expr('g')} AS bw, g.home_team, g.away_team,
+                   g.home_points, g.away_points, g.neutral_site
+             FROM games g WHERE g.season=? AND g.home_class='fbs' AND g.away_class='fbs'
+               AND g.home_points IS NOT NULL AND g.away_points IS NOT NULL""",
+        (season,)).fetchall()
     conn.close()
     return [{"season": season, "week": w or 0, "home": h, "away": a,
              "margin": hp - ap, "neutral": 1 if neu else 0} for w, h, a, hp, ap, neu in rows]
 
 
-def detect_upcoming_week(db, season, fallback):
-    """Earliest week of `season` that still has an unplayed FBS-vs-FBS game."""
+def detect_upcoming_week(db, season, fallback, now=None):
+    """The board week holding the soonest KICKOFF still to come.
+
+    🚨 Selected by DATE, not by MIN(week). MIN(week) is wrong twice over: CFBD files bowl games as
+    postseason WEEK 1, so from the day the bowls were posted the minimum was 1 and the "current"
+    board was the August opener merged with the whole bowl slate (140 games, four months) — and a
+    regular-season game that is cancelled and never scored would pin the board to its week forever.
+    The soonest unplayed kickoff cannot do either."""
     conn = sqlite3.connect(db)
+    when = now or dt.datetime.now(dt.timezone.utc).isoformat()
     r = conn.execute(
-        """SELECT MIN(week) FROM games WHERE season=? AND home_class='fbs'
-             AND away_class='fbs' AND home_points IS NULL""", (season,)).fetchone()
+        f"""SELECT {cc.board_week_expr('g')} AS bw FROM games g
+             WHERE g.season=? AND g.home_class='fbs' AND g.away_class='fbs'
+               AND g.home_points IS NULL AND g.start_date > ?
+             ORDER BY g.start_date LIMIT 1""", (season, when)).fetchone()
     conn.close()
-    return r[0] or fallback
+    return r[0] if r and r[0] else fallback
 
 
 # CFBD's school name vs the sportsbook feed's nickname, where they share no leading words so no
@@ -511,9 +524,9 @@ def db_lines(db, season, week):
     doesn't carry. Same sign convention as the feed: negative = home favored."""
     conn = sqlite3.connect(db)
     rows = conn.execute(
-        """SELECT l.game_id, l.spread, l.over_under FROM lines l
+        f"""SELECT l.game_id, l.spread, l.over_under FROM lines l
              JOIN games g ON g.id = l.game_id
-            WHERE g.season=? AND g.week=?""", (season, week)).fetchall()
+            WHERE g.season=? AND {cc.board_week_expr('g')}=?""", (season, week)).fetchall()
     conn.close()
     sp, tot = {}, {}
     for gid, s, t in rows:
@@ -614,10 +627,11 @@ def build_card(db, ratings, hfa, season, week, top_set, scoring, odds, confs=Non
     # members can actually bet) and it keeps D-II/D-III out without naming them, since no book
     # prices those. Requires the FCS sport key; see NCAAF_SPORTS.
     rows = conn.execute(
-        """SELECT away_team, home_team, neutral_site, start_date, id,
-                  home_class, away_class FROM games
-             WHERE season=? AND week=? AND (home_class='fbs' OR away_class='fbs'
-                                            OR (home_class='fcs' AND away_class='fcs'))""",
+        f"""SELECT g.away_team, g.home_team, g.neutral_site, g.start_date, g.id,
+                  g.home_class, g.away_class FROM games g
+             WHERE g.season=? AND {cc.board_week_expr('g')}=?
+               AND (g.home_class='fbs' OR g.away_class='fbs'
+                    OR (g.home_class='fcs' AND g.away_class='fcs'))""",
         (season, week)).fetchall()
     conn.close()
     rows = [r for r in rows
@@ -1026,8 +1040,8 @@ def main():
     # the current AP poll across weeks (the best available ranking for forward matchups).
     conn = sqlite3.connect(DB)
     all_weeks = [w for (w,) in conn.execute(
-        "SELECT DISTINCT week FROM games WHERE season=? AND home_class='fbs' AND away_class='fbs' "
-        "ORDER BY week", (CARD_SEASON,))]
+        f"SELECT DISTINCT {cc.board_week_expr('g')} AS bw FROM games g WHERE g.season=? "
+        f"AND g.home_class='fbs' AND g.away_class='fbs' ORDER BY bw", (CARD_SEASON,))]
     conn.close()
     weeks_data = []
     for wk in all_weeks:

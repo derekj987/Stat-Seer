@@ -69,6 +69,57 @@ def fetch_games(api_key, year, season_type="regular", week=None):
     return cfbd_get("/games", params, api_key)
 
 
+# ---------------------------------------------------------------------------
+# 🚨 CFBD RESTARTS WEEK NUMBERING AT 1 FOR THE POSTSEASON
+#
+# A bowl game is `seasonType=postseason, week=1`, which collides head-on with the season opener.
+# `games.week` alone is therefore NOT a timeline: it is a (season_type, week) pair flattened badly.
+# Every reader that treats it as one merges two slates four months apart.
+#
+# Measured 2026-12-12, on the live board: `/ncaaf` week 1 carried **140 games spanning August,
+# September, December AND January** -- the openers plus the entire bowl + CFP slate -- and
+# `detect_upcoming_week`'s MIN(week) made that merged board the CURRENT slate all December. The
+# same omission in `cfb_power.load_games` meant the published WALK-FORWARD validation trained on
+# bowl results to predict week 2, in every season since 2020.
+#
+# The fix is to map the postseason onto a CONTINUING number: bowls become the week after the
+# regular season ends (16/17 rather than 1). That keeps one monotone timeline, needs no second
+# namespace, and reads naturally in the `Week {n}` labels the site already renders.
+#
+# Use `board_week_expr()` in SQL and `board_week()` in Python. Never select a bare `week`.
+# ---------------------------------------------------------------------------
+
+# Used only when a season has no regular-season rows at all (a fresh DB mid-backfill). 2020-2026
+# all run to 15 or 16, so this cannot collide downward.
+REG_WEEKS_FALLBACK = 16
+
+
+def board_week_expr(alias="g"):
+    """SQL for the board week of a row of `games` aliased `alias` -- postseason weeks continue on
+    from the end of that season's regular schedule. The outer table MUST be aliased, because the
+    subquery reads `games` too."""
+    return (f"CASE WHEN {alias}.season_type='postseason' THEN {alias}.week + "
+            f"(SELECT COALESCE(MAX(week), {REG_WEEKS_FALLBACK}) FROM games "
+            f"WHERE season={alias}.season AND season_type='regular') "
+            f"ELSE {alias}.week END")
+
+
+def board_week(season_type, week, reg_max=REG_WEEKS_FALLBACK):
+    """The Python twin of `board_week_expr`, for callers holding CFBD JSON rather than our DB.
+
+    >>> board_week("regular", 3, 16)
+    3
+    >>> board_week("postseason", 1, 16)
+    17
+    >>> board_week("postseason", 2, 15)
+    17
+    >>> board_week(None, 4, 16)
+    4
+    """
+    w = int(week or 0)
+    return w + int(reg_max) if (season_type or "").lower() == "postseason" else w
+
+
 def _g(g, *keys):
     """First present key (handles v2 camelCase and any v1 snake_case fallbacks)."""
     for k in keys:
