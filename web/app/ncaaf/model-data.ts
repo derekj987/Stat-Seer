@@ -4825,7 +4825,7 @@ export const NCAAF_MODEL = {
         "conf": "Big Ten",
         "marketSpread": {
           "fav": "Washington",
-          "num": -4.5
+          "num": -5.5
         },
         "marketTotal": 50.5,
         "projSpread": {
@@ -4837,7 +4837,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Washington",
-          "num": -4.5
+          "num": -5.5
         },
         "totalLean": null,
         "off": false,
@@ -9425,7 +9425,7 @@ export const NCAAF_MODEL = {
             "conf": "Big Ten",
             "marketSpread": {
               "fav": "Washington",
-              "num": -4.5
+              "num": -5.5
             },
             "marketTotal": 50.5,
             "projSpread": {
@@ -9437,7 +9437,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Washington",
-              "num": -4.5
+              "num": -5.5
             },
             "totalLean": null,
             "off": false,
@@ -14782,7 +14782,7 @@ export const NCAAF_MODEL = {
               "fav": "South Dakota State",
               "num": -13.5
             },
-            "marketTotal": 60.5,
+            "marketTotal": 61.5,
             "projSpread": {
               "fav": "South Dakota State",
               "num": -7.8
@@ -14796,7 +14796,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 60.5
+              "num": 61.5
             },
             "off": false,
             "rated": true,
@@ -37101,39 +37101,6 @@ export const NCAAF_MODEL = {
         "week": 15,
         "games": [
           {
-            "away": "Mercer",
-            "home": "Montana State",
-            "neutral": 0,
-            "commence": "2026-12-12T02:00:00.000Z",
-            "apAway": null,
-            "apHome": null,
-            "conf": "Other",
-            "marketSpread": {
-              "fav": "Montana State",
-              "num": -26.5
-            },
-            "marketTotal": 51.5,
-            "projSpread": {
-              "fav": "Montana State",
-              "num": -26.5
-            },
-            "projTotal": 60.5,
-            "homeRiser": 0,
-            "awayRiser": 0,
-            "pick": {
-              "side": "Montana State",
-              "num": -26.5
-            },
-            "totalLean": {
-              "dir": "OVER",
-              "num": 51.5
-            },
-            "off": false,
-            "rated": true,
-            "crossDiv": true,
-            "featured": false
-          },
-          {
             "away": "Youngstown State",
             "home": "South Dakota State",
             "neutral": 0,
@@ -37145,12 +37112,12 @@ export const NCAAF_MODEL = {
               "fav": "South Dakota State",
               "num": -13.5
             },
-            "marketTotal": 60.5,
+            "marketTotal": 61.5,
             "projSpread": {
               "fav": "South Dakota State",
               "num": -11.3
             },
-            "projTotal": 60.5,
+            "projTotal": 61.0,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -37175,12 +37142,12 @@ export const NCAAF_MODEL = {
               "fav": "Navy",
               "num": -3.0
             },
-            "marketTotal": 37.2,
+            "marketTotal": 36.8,
             "projSpread": {
               "fav": "Army",
               "num": -3.2
             },
-            "projTotal": 58.7,
+            "projTotal": 59.2,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -37189,7 +37156,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 37.2
+              "num": 36.8
             },
             "off": true,
             "rated": true,
@@ -37213,7 +37180,7 @@ export const NCAAF_MODEL = {
               "fav": "Stephen F. Austin",
               "num": -10.3
             },
-            "projTotal": 60.5,
+            "projTotal": 61.0,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -37243,7 +37210,7 @@ export const NCAAF_MODEL = {
               "fav": "Tarleton State",
               "num": -13.2
             },
-            "projTotal": 60.5,
+            "projTotal": 61.0,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
