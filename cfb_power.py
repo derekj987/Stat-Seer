@@ -28,19 +28,24 @@ import sys
 
 import numpy as np
 
+import cfbd_client as cc
+
 
 def load_games(db, start, end):
     """FBS-vs-FBS completed games with a pregame Elo, oldest first."""
     conn = sqlite3.connect(db)
     rows = conn.execute(
-        """SELECT season, week, home_team, away_team, home_points, away_points,
-                  neutral_site, home_pregame_elo, away_pregame_elo
-             FROM games
-            WHERE home_class='fbs' AND away_class='fbs'
-              AND home_points IS NOT NULL AND away_points IS NOT NULL
-              AND home_pregame_elo IS NOT NULL AND away_pregame_elo IS NOT NULL
-              AND season BETWEEN ? AND ?
-            ORDER BY season, week""", (start, end)).fetchall()
+        # board week, NOT g.week -- a bowl game is CFBD "postseason week 1", so a bare week made
+        # the walk-forward train on bowl results to predict week 2. See cfbd_client.board_week_expr.
+        f"""SELECT g.season, {cc.board_week_expr('g')} AS bw, g.home_team, g.away_team,
+                  g.home_points, g.away_points,
+                  g.neutral_site, g.home_pregame_elo, g.away_pregame_elo
+             FROM games g
+            WHERE g.home_class='fbs' AND g.away_class='fbs'
+              AND g.home_points IS NOT NULL AND g.away_points IS NOT NULL
+              AND g.home_pregame_elo IS NOT NULL AND g.away_pregame_elo IS NOT NULL
+              AND g.season BETWEEN ? AND ?
+            ORDER BY g.season, bw""", (start, end)).fetchall()
     conn.close()
     games = []
     for s, w, h, a, hp, ap, neu, he, ae in rows:

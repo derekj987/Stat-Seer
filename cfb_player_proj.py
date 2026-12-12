@@ -1384,23 +1384,31 @@ def week_games(db, season, week):
     return games, gw
 
 
-def upcoming_games(db, season):
-    """The soonest not-yet-played week's FBS-vs-FBS games (away, home, start_date). Already-played
-    games are excluded — the player model is forward-looking."""
+def upcoming_games(db, season, now=None):
+    """The board week of the soonest KICKOFF still to come, and that week's unplayed FBS-vs-FBS
+    games (away, home, start_date). Already-played games are excluded — the player model is
+    forward-looking.
+
+    🚨 The week is chosen by DATE. MIN(week) picked the bowl slate, because CFBD files bowls as
+    postseason WEEK 1: every December run built a 40-game "upcoming week 1", matched almost none of
+    the props the books had actually posted, and its own props-are-being-LOST guard then correctly
+    refused to publish — 16 failed runs before anyone traced it. See cfbd_client.board_week_expr."""
     if not os.path.exists(db):
         return None, []
     conn = sqlite3.connect(db)
+    when = now or dt.datetime.now(dt.timezone.utc).isoformat()
     row = conn.execute(
-        "SELECT MIN(week) FROM games WHERE season=? AND home_class='fbs' AND away_class='fbs' "
-        "AND home_points IS NULL", (season,)).fetchone()
+        f"SELECT {cc.board_week_expr('g')} AS bw FROM games g WHERE g.season=? "
+        "AND g.home_class='fbs' AND g.away_class='fbs' AND g.home_points IS NULL "
+        "AND g.start_date > ? ORDER BY g.start_date LIMIT 1", (season, when)).fetchone()
     wk = row[0] if row else None
     if wk is None:
         conn.close()
         return None, []
     games = conn.execute(
-        "SELECT away_team, home_team, start_date FROM games WHERE season=? AND week=? "
-        "AND home_class='fbs' AND away_class='fbs' AND home_points IS NULL ORDER BY start_date",
-        (season, wk)).fetchall()
+        f"SELECT g.away_team, g.home_team, g.start_date FROM games g WHERE g.season=? "
+        f"AND {cc.board_week_expr('g')}=? AND g.home_class='fbs' AND g.away_class='fbs' "
+        "AND g.home_points IS NULL ORDER BY g.start_date", (season, wk)).fetchall()
     conn.close()
     return wk, games
 
