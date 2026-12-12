@@ -52,6 +52,7 @@ are filed), so the model degrades to its uninjured self rather than to something
 """
 import os
 import sys
+import time
 import urllib.request
 
 import numpy as np
@@ -79,6 +80,9 @@ ROSTER_LOCAL = os.path.join(_ROOT, "data", "roster_%d.csv")
 # The season the news feed is allowed to apply to; older weeks stay on the official report.
 CUR_SEASON = 2026
 INJ_LOCAL = os.path.join(_ROOT, "data", "inj_%d.csv")
+# How long a cached CURRENT-season injury file may be trusted. Reports move on practice days, so
+# this is deliberately shorter than a day; a completed season never re-fetches at all.
+MAX_CACHE_H = 12
 # "Doubtful" is included: historically it plays like Out far more often than like Questionable.
 OUT_STATUS = ("Out", "Doubtful")
 
@@ -89,17 +93,42 @@ def load_injuries(season, refresh=False):
     Returns None rather than raising: a preseason run, or a week before reports are filed, is a
     normal state and must leave the model unadjusted rather than fail."""
     path = INJ_LOCAL % season
-    if refresh or not os.path.exists(path):
+    # 🚨 A CACHED FILE FOR THE CURRENT SEASON IS STALE WITHIN THE WEEK. The condition used to be
+    # `not os.path.exists(path)`, so once the file existed it was never fetched again. CI never saw
+    # it -- a fresh runner has no file and always downloads -- but on a developer's machine the
+    # injury report froze on the day it was first pulled and then said nothing about it.
+    #
+    # Measured 2026-12-12: `data/inj_2026.csv` was still the 1 October copy, carrying weeks 1-4 in
+    # week 14. Every team's adjustment was therefore computed from the same ten-week-old report,
+    # `weekly_flags` section 2 printed `change +0.00` for all 32 teams, and that reads exactly like
+    # the model having stopped responding to news. With the real file (991 rows, weeks 10-14) 26
+    # teams move. An hour of chasing a model bug that was a cache.
+    #
+    # Same family as the `ensure_stats` download-only-if-absent bug, and the same fix: a current
+    # season re-fetches on age.
+    fresh_h = (time.time() - os.path.getmtime(path)) / 3600 if os.path.exists(path) else None
+    stale = season >= CUR_SEASON and fresh_h is not None and fresh_h > MAX_CACHE_H
+    if refresh or stale or not os.path.exists(path):
         try:
+            # OUTSIDE the network try. `import odds_client` resolves against sys.path, not against
+            # this module, so running any script from analysis/ raised ImportError here -- which the
+            # blanket `except` then swallowed as though the download had failed, silently serving
+            # the stale file. A path problem must not masquerade as a network problem.
             import odds_client as oc
             oc.ensure_ssl_certs()
+        except Exception:                       # noqa: BLE001 — certs are best-effort
+            pass
+        try:
             data = urllib.request.urlopen(INJ_URL % season, timeout=120).read()
             os.makedirs(os.path.join(_ROOT, "data"), exist_ok=True)
             with open(path, "wb") as f:
                 f.write(data)
-        except Exception:                       # noqa: BLE001 — absence is a valid state
+        except Exception as e:                  # noqa: BLE001 — absence is a valid state
             if not os.path.exists(path):
                 return None
+            # Falling back to a cached copy is correct; doing it SILENTLY is what cost the hour.
+            print(f"injury_adj: could not refresh {os.path.basename(path)} ({type(e).__name__}); "
+                  f"using the cached copy, {fresh_h:.0f}h old", file=sys.stderr)
     try:
         d = pd.read_csv(path, low_memory=False)
     except Exception:                           # noqa: BLE001
