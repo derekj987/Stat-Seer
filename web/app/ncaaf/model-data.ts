@@ -32464,60 +32464,33 @@ export const NCAAF_MODEL = {
             },
             "marketTotal": 40.5,
             "projSpread": {
-              "fav": "Navy",
-              "num": -1.6
+              "fav": "Army",
+              "num": -3.0
             },
-            "projTotal": 47.1,
+            "projTotal": 40.5,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
               "side": "Army",
               "num": 3.0
             },
-            "totalLean": {
-              "dir": "OVER",
-              "num": 40.5
-            },
-            "off": false,
+            "totalLean": null,
+            "off": true,
             "rated": true,
             "crossDiv": false,
             "featured": false
-          },
-          {
-            "away": "South Dakota",
-            "home": "Tarleton State",
-            "neutral": 0,
-            "commence": "2026-12-13T00:45:00.000Z",
-            "apAway": null,
-            "apHome": null,
-            "conf": "Other",
-            "marketSpread": {
-              "fav": "Tarleton State",
-              "num": -3.5
-            },
-            "marketTotal": 55.5,
-            "projSpread": {
-              "fav": "Tarleton State",
-              "num": -8.1
-            },
-            "projTotal": 48.9,
-            "homeRiser": 0,
-            "awayRiser": 0,
-            "pick": {
-              "side": "Tarleton State",
-              "num": -3.5
-            },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 55.5
-            },
-            "off": false,
-            "rated": true,
-            "crossDiv": true,
-            "featured": false
           }
         ],
-        "upsets": []
+        "upsets": [
+          {
+            "dog": "Army",
+            "matchup": "vs Navy",
+            "spread": "+3.0",
+            "modelPct": 57,
+            "marketPct": 43,
+            "byPoints": 3.0
+          }
+        ]
       },
       {
         "week": 16,
