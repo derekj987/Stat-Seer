@@ -1437,7 +1437,7 @@ export const NCAAF_MODEL = {
           "fav": "Tennessee",
           "num": -4.5
         },
-        "marketTotal": 37.5,
+        "marketTotal": 36.5,
         "projSpread": {
           "fav": "Tennessee",
           "num": -7.1
@@ -1451,7 +1451,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 37.5
+          "num": 36.5
         },
         "off": false,
         "rated": true,
@@ -1468,19 +1468,19 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "Texas",
-          "num": -20.5
+          "num": -18.5
         },
         "marketTotal": 51.5,
         "projSpread": {
           "fav": "Texas",
-          "num": -20.5
+          "num": -18.5
         },
         "projTotal": 51.2,
         "homeRiser": 6,
         "awayRiser": 14,
         "pick": {
           "side": "Texas",
-          "num": -20.5
+          "num": -18.5
         },
         "totalLean": null,
         "off": false,
@@ -32699,7 +32699,7 @@ export const NCAAF_MODEL = {
               "fav": "Tennessee",
               "num": -4.5
             },
-            "marketTotal": 37.5,
+            "marketTotal": 36.5,
             "projSpread": {
               "fav": "Tennessee",
               "num": -7.1
@@ -32713,7 +32713,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 37.5
+              "num": 36.5
             },
             "off": false,
             "rated": true,
@@ -32730,19 +32730,19 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "Texas",
-              "num": -20.5
+              "num": -18.5
             },
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Texas",
-              "num": -20.5
+              "num": -18.5
             },
             "projTotal": 51.2,
             "homeRiser": 6,
             "awayRiser": 14,
             "pick": {
               "side": "Texas",
-              "num": -20.5
+              "num": -18.5
             },
             "totalLean": null,
             "off": false,
