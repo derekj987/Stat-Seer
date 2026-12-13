@@ -1275,7 +1275,7 @@ export const NCAAF_MODEL = {
           "fav": "North Texas",
           "num": -11.8
         },
-        "marketTotal": 57.5,
+        "marketTotal": 58.0,
         "projSpread": {
           "fav": "North Texas",
           "num": -8.5
@@ -32537,7 +32537,7 @@ export const NCAAF_MODEL = {
               "fav": "North Texas",
               "num": -11.8
             },
-            "marketTotal": 57.5,
+            "marketTotal": 58.0,
             "projSpread": {
               "fav": "North Texas",
               "num": -8.5
