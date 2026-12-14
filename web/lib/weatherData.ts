@@ -7,7 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 14;
-export const WEATHER_UPDATED = "2026-12-14T08:49Z";
+export const WEATHER_UPDATED = "2026-12-14T16:45Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "690e2ee2ed5f0875f7cbaecdc51373f5", "game": "PIT @ JAX", "home": "JAX", "away": "PIT", "commence": "2026-12-15T01:15:00+00:00", "neutral": false, "venue": "EverBank Stadium", "city": "Jacksonville", "state": "FL", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 65, "windMph": 2, "gustMph": 3, "precipPct": 73, "conditions": "Light rain", "windFlag": false},
+  {"eventId": "690e2ee2ed5f0875f7cbaecdc51373f5", "game": "PIT @ JAX", "home": "JAX", "away": "PIT", "commence": "2026-12-15T01:15:00+00:00", "neutral": false, "venue": "EverBank Stadium", "city": "Jacksonville", "state": "FL", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 67, "windMph": 6, "gustMph": 10, "precipPct": 45, "conditions": "Overcast", "windFlag": false},
 ];
