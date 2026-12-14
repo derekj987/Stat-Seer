@@ -7,8 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 14;
-export const WEATHER_UPDATED = "2026-12-14T01:04Z";
+export const WEATHER_UPDATED = "2026-12-14T08:49Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "c4877c048defcb80e0ab37c0688f37f6", "game": "BUF @ GB", "home": "GB", "away": "BUF", "commence": "2026-12-14T01:20:00+00:00", "neutral": false, "venue": "Lambeau Field", "city": "Green Bay", "state": "WI", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 31, "windMph": 5, "gustMph": 12, "precipPct": 0, "conditions": "Clear", "windFlag": false},
-  {"eventId": "690e2ee2ed5f0875f7cbaecdc51373f5", "game": "PIT @ JAX", "home": "JAX", "away": "PIT", "commence": "2026-12-15T01:15:00+00:00", "neutral": false, "venue": "EverBank Stadium", "city": "Jacksonville", "state": "FL", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 65, "windMph": 4, "gustMph": 7, "precipPct": 85, "conditions": "Light rain", "windFlag": false},
+  {"eventId": "690e2ee2ed5f0875f7cbaecdc51373f5", "game": "PIT @ JAX", "home": "JAX", "away": "PIT", "commence": "2026-12-15T01:15:00+00:00", "neutral": false, "venue": "EverBank Stadium", "city": "Jacksonville", "state": "FL", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 65, "windMph": 2, "gustMph": 3, "precipPct": 73, "conditions": "Light rain", "windFlag": false},
 ];
