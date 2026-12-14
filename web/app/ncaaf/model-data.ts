@@ -1303,9 +1303,9 @@ export const NCAAF_MODEL = {
         "conf": "Mountain West",
         "marketSpread": {
           "fav": "Fresno State",
-          "num": -3.5
+          "num": -4.0
         },
-        "marketTotal": 55.5,
+        "marketTotal": 55.8,
         "projSpread": {
           "fav": "Fresno State",
           "num": -8.5
@@ -1315,11 +1315,11 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Fresno State",
-          "num": -3.5
+          "num": -4.0
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 55.5
+          "num": 55.8
         },
         "off": false,
         "rated": true,
@@ -32565,9 +32565,9 @@ export const NCAAF_MODEL = {
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Fresno State",
-              "num": -3.5
+              "num": -4.0
             },
-            "marketTotal": 55.5,
+            "marketTotal": 55.8,
             "projSpread": {
               "fav": "Fresno State",
               "num": -8.5
@@ -32577,11 +32577,11 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Fresno State",
-              "num": -3.5
+              "num": -4.0
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 55.5
+              "num": 55.8
             },
             "off": false,
             "rated": true,
