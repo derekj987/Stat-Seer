@@ -1309,9 +1309,9 @@ export const NCAAF_MODEL = {
         "conf": "Mountain West",
         "marketSpread": {
           "fav": "Fresno State",
-          "num": -4.0
+          "num": -3.5
         },
-        "marketTotal": 55.5,
+        "marketTotal": 55.0,
         "projSpread": {
           "fav": "Fresno State",
           "num": -8.8
@@ -1321,11 +1321,11 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Fresno State",
-          "num": -4.0
+          "num": -3.5
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 55.5
+          "num": 55.0
         },
         "off": false,
         "rated": true,
@@ -1698,7 +1698,7 @@ export const NCAAF_MODEL = {
           "fav": "Georgia Southern",
           "num": -7.5
         },
-        "marketTotal": 54.5,
+        "marketTotal": 53.5,
         "projSpread": {
           "fav": "Georgia Southern",
           "num": -7.3
@@ -1712,7 +1712,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 54.5
+          "num": 53.5
         },
         "off": false,
         "rated": true,
@@ -32665,9 +32665,9 @@ export const NCAAF_MODEL = {
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Fresno State",
-              "num": -4.0
+              "num": -3.5
             },
-            "marketTotal": 55.5,
+            "marketTotal": 55.0,
             "projSpread": {
               "fav": "Fresno State",
               "num": -8.8
@@ -32677,11 +32677,11 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Fresno State",
-              "num": -4.0
+              "num": -3.5
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 55.5
+              "num": 55.0
             },
             "off": false,
             "rated": true,
@@ -33054,7 +33054,7 @@ export const NCAAF_MODEL = {
               "fav": "Georgia Southern",
               "num": -7.5
             },
-            "marketTotal": 54.5,
+            "marketTotal": 53.5,
             "projSpread": {
               "fav": "Georgia Southern",
               "num": -7.3
@@ -33068,7 +33068,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 54.5
+              "num": 53.5
             },
             "off": false,
             "rated": true,
