@@ -1309,9 +1309,9 @@ export const NCAAF_MODEL = {
         "conf": "Mountain West",
         "marketSpread": {
           "fav": "Fresno State",
-          "num": -3.5
+          "num": -3.2
         },
-        "marketTotal": 55.0,
+        "marketTotal": 55.5,
         "projSpread": {
           "fav": "Fresno State",
           "num": -8.8
@@ -1321,11 +1321,11 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Fresno State",
-          "num": -3.5
+          "num": -3.2
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 55.0
+          "num": 55.5
         },
         "off": false,
         "rated": true,
@@ -1375,7 +1375,7 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "Alabama",
-          "num": -13.5
+          "num": -14.5
         },
         "marketTotal": 54.5,
         "projSpread": {
@@ -1387,7 +1387,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Alabama",
-          "num": -13.5
+          "num": -14.5
         },
         "totalLean": {
           "dir": "UNDER",
@@ -1603,7 +1603,7 @@ export const NCAAF_MODEL = {
         "conf": "Conference USA",
         "marketSpread": {
           "fav": "App State",
-          "num": -5.5
+          "num": -6.5
         },
         "marketTotal": 52.5,
         "projSpread": {
@@ -1615,7 +1615,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 15,
         "pick": {
           "side": "Middle Tennessee",
-          "num": 5.5
+          "num": 6.5
         },
         "totalLean": null,
         "off": true,
@@ -1633,7 +1633,7 @@ export const NCAAF_MODEL = {
         "conf": "Sun Belt",
         "marketSpread": {
           "fav": "Texas State",
-          "num": -12.5
+          "num": -13.5
         },
         "marketTotal": 55.5,
         "projSpread": {
@@ -1645,7 +1645,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 4,
         "pick": {
           "side": "Western Michigan",
-          "num": 12.5
+          "num": 13.5
         },
         "totalLean": null,
         "off": false,
@@ -1696,9 +1696,9 @@ export const NCAAF_MODEL = {
         "conf": "Sun Belt",
         "marketSpread": {
           "fav": "Georgia Southern",
-          "num": -7.5
+          "num": -10.5
         },
-        "marketTotal": 53.5,
+        "marketTotal": 52.5,
         "projSpread": {
           "fav": "Georgia Southern",
           "num": -7.3
@@ -1708,12 +1708,9 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Toledo",
-          "num": 7.5
+          "num": 10.5
         },
-        "totalLean": {
-          "dir": "UNDER",
-          "num": 53.5
-        },
+        "totalLean": null,
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -2621,20 +2618,20 @@ export const NCAAF_MODEL = {
         "byPoints": 5.1
       },
       {
+        "dog": "Middle Tennessee",
+        "matchup": "vs App State",
+        "spread": "+6.5",
+        "modelPct": 52,
+        "marketPct": 36,
+        "byPoints": 0.8
+      },
+      {
         "dog": "Central Michigan",
         "matchup": "vs Marshall",
         "spread": "+3.5",
         "modelPct": 58,
         "marketPct": 42,
         "byPoints": 3.4
-      },
-      {
-        "dog": "Middle Tennessee",
-        "matchup": "vs App State",
-        "spread": "+5.5",
-        "modelPct": 52,
-        "marketPct": 38,
-        "byPoints": 0.8
       },
       {
         "dog": "Army",
@@ -32665,9 +32662,9 @@ export const NCAAF_MODEL = {
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Fresno State",
-              "num": -3.5
+              "num": -3.2
             },
-            "marketTotal": 55.0,
+            "marketTotal": 55.5,
             "projSpread": {
               "fav": "Fresno State",
               "num": -8.8
@@ -32677,11 +32674,11 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Fresno State",
-              "num": -3.5
+              "num": -3.2
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 55.0
+              "num": 55.5
             },
             "off": false,
             "rated": true,
@@ -32731,7 +32728,7 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "Alabama",
-              "num": -13.5
+              "num": -14.5
             },
             "marketTotal": 54.5,
             "projSpread": {
@@ -32743,7 +32740,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Alabama",
-              "num": -13.5
+              "num": -14.5
             },
             "totalLean": {
               "dir": "UNDER",
@@ -32959,7 +32956,7 @@ export const NCAAF_MODEL = {
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "App State",
-              "num": -5.5
+              "num": -6.5
             },
             "marketTotal": 52.5,
             "projSpread": {
@@ -32971,7 +32968,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 15,
             "pick": {
               "side": "Middle Tennessee",
-              "num": 5.5
+              "num": 6.5
             },
             "totalLean": null,
             "off": true,
@@ -32989,7 +32986,7 @@ export const NCAAF_MODEL = {
             "conf": "Sun Belt",
             "marketSpread": {
               "fav": "Texas State",
-              "num": -12.5
+              "num": -13.5
             },
             "marketTotal": 55.5,
             "projSpread": {
@@ -33001,7 +32998,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 4,
             "pick": {
               "side": "Western Michigan",
-              "num": 12.5
+              "num": 13.5
             },
             "totalLean": null,
             "off": false,
@@ -33052,9 +33049,9 @@ export const NCAAF_MODEL = {
             "conf": "Sun Belt",
             "marketSpread": {
               "fav": "Georgia Southern",
-              "num": -7.5
+              "num": -10.5
             },
-            "marketTotal": 53.5,
+            "marketTotal": 52.5,
             "projSpread": {
               "fav": "Georgia Southern",
               "num": -7.3
@@ -33064,12 +33061,9 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Toledo",
-              "num": 7.5
+              "num": 10.5
             },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 53.5
-            },
+            "totalLean": null,
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -33977,20 +33971,20 @@ export const NCAAF_MODEL = {
             "byPoints": 5.1
           },
           {
+            "dog": "Middle Tennessee",
+            "matchup": "vs App State",
+            "spread": "+6.5",
+            "modelPct": 52,
+            "marketPct": 36,
+            "byPoints": 0.8
+          },
+          {
             "dog": "Central Michigan",
             "matchup": "vs Marshall",
             "spread": "+3.5",
             "modelPct": 58,
             "marketPct": 42,
             "byPoints": 3.4
-          },
-          {
-            "dog": "Middle Tennessee",
-            "matchup": "vs App State",
-            "spread": "+5.5",
-            "modelPct": 52,
-            "marketPct": 38,
-            "byPoints": 0.8
           },
           {
             "dog": "Army",
