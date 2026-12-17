@@ -1410,7 +1410,7 @@ export const NCAAF_MODEL = {
           "fav": "Indiana",
           "num": -1.5
         },
-        "marketTotal": 44.5,
+        "marketTotal": 43.5,
         "projSpread": {
           "fav": "Indiana",
           "num": -0.5
@@ -1424,7 +1424,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 44.5
+          "num": 43.5
         },
         "off": false,
         "rated": true,
@@ -1504,7 +1504,7 @@ export const NCAAF_MODEL = {
         "conf": "Other",
         "marketSpread": {
           "fav": "South Dakota State",
-          "num": -10.5
+          "num": -11.5
         },
         "marketTotal": 55.5,
         "projSpread": {
@@ -1516,7 +1516,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "South Dakota",
-          "num": 10.5
+          "num": 11.5
         },
         "totalLean": {
           "dir": "UNDER",
@@ -22637,7 +22637,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "South Dakota State",
-              "num": -10.5
+              "num": -11.5
             },
             "marketTotal": 55.5,
             "projSpread": {
@@ -22649,7 +22649,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "South Dakota",
-              "num": 10.5
+              "num": 11.5
             },
             "totalLean": {
               "dir": "UNDER",
@@ -32747,7 +32747,7 @@ export const NCAAF_MODEL = {
               "fav": "Indiana",
               "num": -1.5
             },
-            "marketTotal": 44.5,
+            "marketTotal": 43.5,
             "projSpread": {
               "fav": "Indiana",
               "num": -0.5
@@ -32761,7 +32761,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 44.5
+              "num": 43.5
             },
             "off": false,
             "rated": true,
@@ -32841,7 +32841,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "South Dakota State",
-              "num": -10.5
+              "num": -11.5
             },
             "marketTotal": 55.5,
             "projSpread": {
@@ -32853,7 +32853,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "South Dakota",
-              "num": 10.5
+              "num": 11.5
             },
             "totalLean": {
               "dir": "UNDER",
