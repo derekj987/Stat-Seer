@@ -1309,7 +1309,7 @@ export const NCAAF_MODEL = {
         "conf": "Mountain West",
         "marketSpread": {
           "fav": "Fresno State",
-          "num": -3.2
+          "num": -3.0
         },
         "marketTotal": 55.5,
         "projSpread": {
@@ -1321,7 +1321,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Fresno State",
-          "num": -3.2
+          "num": -3.0
         },
         "totalLean": {
           "dir": "UNDER",
@@ -1537,7 +1537,7 @@ export const NCAAF_MODEL = {
         "conf": "ACC",
         "marketSpread": {
           "fav": "Miami",
-          "num": -7.5
+          "num": -8.5
         },
         "marketTotal": 62.5,
         "projSpread": {
@@ -1549,7 +1549,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Texas Tech",
-          "num": 7.5
+          "num": 8.5
         },
         "totalLean": {
           "dir": "UNDER",
@@ -2238,7 +2238,7 @@ export const NCAAF_MODEL = {
           "fav": "Oregon",
           "num": -3.5
         },
-        "marketTotal": 55.5,
+        "marketTotal": 56.5,
         "projSpread": {
           "fav": "Oregon",
           "num": -6.7
@@ -2252,7 +2252,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 55.5
+          "num": 56.5
         },
         "off": false,
         "rated": true,
@@ -32662,7 +32662,7 @@ export const NCAAF_MODEL = {
             "conf": "Mountain West",
             "marketSpread": {
               "fav": "Fresno State",
-              "num": -3.2
+              "num": -3.0
             },
             "marketTotal": 55.5,
             "projSpread": {
@@ -32674,7 +32674,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Fresno State",
-              "num": -3.2
+              "num": -3.0
             },
             "totalLean": {
               "dir": "UNDER",
@@ -32890,7 +32890,7 @@ export const NCAAF_MODEL = {
             "conf": "ACC",
             "marketSpread": {
               "fav": "Miami",
-              "num": -7.5
+              "num": -8.5
             },
             "marketTotal": 62.5,
             "projSpread": {
@@ -32902,7 +32902,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Texas Tech",
-              "num": 7.5
+              "num": 8.5
             },
             "totalLean": {
               "dir": "UNDER",
@@ -33591,7 +33591,7 @@ export const NCAAF_MODEL = {
               "fav": "Oregon",
               "num": -3.5
             },
-            "marketTotal": 55.5,
+            "marketTotal": 56.5,
             "projSpread": {
               "fav": "Oregon",
               "num": -6.7
@@ -33605,7 +33605,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 55.5
+              "num": 56.5
             },
             "off": false,
             "rated": true,
