@@ -229,11 +229,11 @@ export const NCAAF_MODEL = {
     ],
     "scoring": {
       "Alabama": {
-        "off": 34.6,
-        "def": 19.9,
-        "g": 11,
-        "offRank": 18,
-        "defRank": 21
+        "off": 34.8,
+        "def": 20.5,
+        "g": 12,
+        "offRank": 17,
+        "defRank": 23
       },
       "East Carolina": {
         "off": 19.4,
@@ -565,9 +565,9 @@ export const NCAAF_MODEL = {
         "defRank": 100
       },
       "Cincinnati": {
-        "off": 26.6,
-        "def": 33.3,
-        "g": 11,
+        "off": 26.7,
+        "def": 33.6,
+        "g": 12,
         "offRank": 59,
         "defRank": 122
       },
@@ -702,7 +702,7 @@ export const NCAAF_MODEL = {
         "def": 20.1,
         "g": 11,
         "offRank": 49,
-        "defRank": 23
+        "defRank": 22
       },
       "Miami (OH)": {
         "off": 25.8,
@@ -989,7 +989,7 @@ export const NCAAF_MODEL = {
         "def": 19.9,
         "g": 12,
         "offRank": 36,
-        "defRank": 22
+        "defRank": 21
       },
       "Marshall": {
         "off": 21.5,
@@ -1184,7 +1184,7 @@ export const NCAAF_MODEL = {
         "off": 34.8,
         "def": 15.4,
         "g": 12,
-        "offRank": 17,
+        "offRank": 18,
         "defRank": 6
       },
       "Louisiana Tech": {
@@ -1199,7 +1199,7 @@ export const NCAAF_MODEL = {
     "scoringIsPrior": false
   },
   "value": {
-    "games": 5257,
+    "games": 5258,
     "keyNumbers": [
       {
         "margin": 3,
@@ -1250,7 +1250,7 @@ export const NCAAF_MODEL = {
           "fav": "Tulsa",
           "num": -9.8
         },
-        "projTotal": 51.8,
+        "projTotal": 52.9,
         "homeRiser": 56,
         "awayRiser": 0,
         "pick": {
@@ -1283,14 +1283,17 @@ export const NCAAF_MODEL = {
           "fav": "North Texas",
           "num": -8.8
         },
-        "projTotal": 58.4,
+        "projTotal": 59.5,
         "homeRiser": 0,
         "awayRiser": 14,
         "pick": {
           "side": "Buffalo",
           "num": 13.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "OVER",
+          "num": 56.5
+        },
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -1313,7 +1316,7 @@ export const NCAAF_MODEL = {
           "fav": "Fresno State",
           "num": -12.2
         },
-        "projTotal": 48.8,
+        "projTotal": 49.9,
         "homeRiser": 3,
         "awayRiser": 0,
         "pick": {
@@ -1346,7 +1349,7 @@ export const NCAAF_MODEL = {
           "fav": "Florida Atlantic",
           "num": -0.7
         },
-        "projTotal": 61.0,
+        "projTotal": 62.1,
         "homeRiser": 47,
         "awayRiser": 4,
         "pick": {
@@ -1372,23 +1375,23 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "Alabama",
-          "num": -17.5
+          "num": -13.8
         },
-        "marketTotal": 40.5,
+        "marketTotal": 56.2,
         "projSpread": {
           "fav": "Alabama",
-          "num": -26.8
+          "num": -25.3
         },
-        "projTotal": 50.3,
+        "projTotal": 51.4,
         "homeRiser": 8,
         "awayRiser": 0,
         "pick": {
           "side": "Alabama",
-          "num": -17.5
+          "num": -13.8
         },
         "totalLean": {
-          "dir": "OVER",
-          "num": 40.5
+          "dir": "UNDER",
+          "num": 56.2
         },
         "off": false,
         "rated": true,
@@ -1404,26 +1407,26 @@ export const NCAAF_MODEL = {
         "apHome": 10,
         "conf": "Big 12",
         "marketSpread": {
-          "fav": "Indiana",
-          "num": -1.5
+          "fav": "BYU",
+          "num": -7.5
         },
-        "marketTotal": 43.5,
+        "marketTotal": 65.5,
         "projSpread": {
           "fav": "Indiana",
           "num": -0.6
         },
-        "projTotal": 49.5,
+        "projTotal": 50.6,
         "homeRiser": 2,
         "awayRiser": 0,
         "pick": {
-          "side": "BYU",
-          "num": 1.5
+          "side": "Indiana",
+          "num": 7.5
         },
         "totalLean": {
-          "dir": "OVER",
-          "num": 43.5
+          "dir": "UNDER",
+          "num": 65.5
         },
-        "off": false,
+        "off": true,
         "rated": true,
         "crossDiv": false,
         "featured": true
@@ -1443,9 +1446,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 36.5,
         "projSpread": {
           "fav": "Tennessee",
-          "num": -7.2
+          "num": -7.1
         },
-        "projTotal": 54.7,
+        "projTotal": 55.8,
         "homeRiser": 13,
         "awayRiser": 0,
         "pick": {
@@ -1478,7 +1481,7 @@ export const NCAAF_MODEL = {
           "fav": "Texas",
           "num": -12.9
         },
-        "projTotal": 50.7,
+        "projTotal": 51.8,
         "homeRiser": 6,
         "awayRiser": 14,
         "pick": {
@@ -1508,7 +1511,7 @@ export const NCAAF_MODEL = {
           "fav": "South Dakota State",
           "num": -7.9
         },
-        "projTotal": 51.1,
+        "projTotal": 52.2,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -1541,7 +1544,7 @@ export const NCAAF_MODEL = {
           "fav": "Miami",
           "num": -7.0
         },
-        "projTotal": 46.6,
+        "projTotal": 47.7,
         "homeRiser": 1,
         "awayRiser": 0,
         "pick": {
@@ -1574,7 +1577,7 @@ export const NCAAF_MODEL = {
           "fav": "Montana State",
           "num": -15.1
         },
-        "projTotal": 51.1,
+        "projTotal": 52.2,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -1607,14 +1610,17 @@ export const NCAAF_MODEL = {
           "fav": "Middle Tennessee",
           "num": -0.9
         },
-        "projTotal": 53.3,
+        "projTotal": 54.4,
         "homeRiser": 15,
         "awayRiser": 15,
         "pick": {
           "side": "Middle Tennessee",
           "num": 6.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "OVER",
+          "num": 51.5
+        },
         "off": true,
         "rated": true,
         "crossDiv": false,
@@ -1637,17 +1643,14 @@ export const NCAAF_MODEL = {
           "fav": "Texas State",
           "num": -7.9
         },
-        "projTotal": 52.7,
+        "projTotal": 53.8,
         "homeRiser": 8,
         "awayRiser": 4,
         "pick": {
           "side": "Western Michigan",
           "num": 13.5
         },
-        "totalLean": {
-          "dir": "UNDER",
-          "num": 55.5
-        },
+        "totalLean": null,
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -1668,9 +1671,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 55.5,
         "projSpread": {
           "fav": "Miami (OH)",
-          "num": -2.7
+          "num": -2.8
         },
-        "projTotal": 51.8,
+        "projTotal": 52.9,
         "homeRiser": 5,
         "awayRiser": 0,
         "pick": {
@@ -1703,7 +1706,7 @@ export const NCAAF_MODEL = {
           "fav": "Georgia Southern",
           "num": -7.3
         },
-        "projTotal": 50.3,
+        "projTotal": 51.4,
         "homeRiser": 45,
         "awayRiser": 0,
         "pick": {
@@ -1734,9 +1737,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 50.5,
         "projSpread": {
           "fav": "Washington",
-          "num": -10.2
+          "num": -10.1
         },
-        "projTotal": 49.1,
+        "projTotal": 50.2,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -1766,7 +1769,7 @@ export const NCAAF_MODEL = {
           "fav": "Louisiana",
           "num": -0.6
         },
-        "projTotal": 53.2,
+        "projTotal": 54.3,
         "homeRiser": 31,
         "awayRiser": 37,
         "pick": {
@@ -1799,7 +1802,7 @@ export const NCAAF_MODEL = {
           "fav": "UTSA",
           "num": -1.9
         },
-        "projTotal": 59.8,
+        "projTotal": 60.9,
         "homeRiser": 29,
         "awayRiser": 0,
         "pick": {
@@ -1825,23 +1828,23 @@ export const NCAAF_MODEL = {
         "conf": "Pac-12",
         "marketSpread": {
           "fav": "Oregon State",
-          "num": -2.5
+          "num": -1.5
         },
-        "marketTotal": 66.5,
+        "marketTotal": 64.5,
         "projSpread": {
           "fav": "Oregon State",
           "num": -12.1
         },
-        "projTotal": 46.7,
+        "projTotal": 47.7,
         "homeRiser": 58,
         "awayRiser": 4,
         "pick": {
           "side": "Oregon State",
-          "num": -2.5
+          "num": -1.5
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 66.5
+          "num": 64.5
         },
         "off": false,
         "rated": true,
@@ -1863,9 +1866,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 43.5,
         "projSpread": {
           "fav": "Liberty",
-          "num": -2.1
+          "num": -2.2
         },
-        "projTotal": 50.2,
+        "projTotal": 51.3,
         "homeRiser": 35,
         "awayRiser": 56,
         "pick": {
@@ -1898,7 +1901,7 @@ export const NCAAF_MODEL = {
           "fav": "Wyoming",
           "num": -1.8
         },
-        "projTotal": 43.8,
+        "projTotal": 44.9,
         "homeRiser": 0,
         "awayRiser": 21,
         "pick": {
@@ -1928,7 +1931,7 @@ export const NCAAF_MODEL = {
           "fav": "UNLV",
           "num": -4.3
         },
-        "projTotal": 50.6,
+        "projTotal": 51.7,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -1958,14 +1961,17 @@ export const NCAAF_MODEL = {
           "fav": "Northwestern",
           "num": -6.8
         },
-        "projTotal": 45.2,
+        "projTotal": 46.3,
         "homeRiser": 21,
         "awayRiser": 0,
         "pick": {
           "side": "Northwestern",
           "num": -2.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "OVER",
+          "num": 43.5
+        },
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -1988,7 +1994,7 @@ export const NCAAF_MODEL = {
           "fav": "James Madison",
           "num": -11.4
         },
-        "projTotal": 54.9,
+        "projTotal": 56.0,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -2021,7 +2027,7 @@ export const NCAAF_MODEL = {
           "fav": "North Carolina",
           "num": -2.3
         },
-        "projTotal": 47.4,
+        "projTotal": 48.5,
         "homeRiser": 39,
         "awayRiser": 0,
         "pick": {
@@ -2051,7 +2057,7 @@ export const NCAAF_MODEL = {
           "fav": "Central Michigan",
           "num": -3.6
         },
-        "projTotal": 52.3,
+        "projTotal": 53.4,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -2082,9 +2088,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 41.5,
         "projSpread": {
           "fav": "UCF",
-          "num": -4.0
+          "num": -4.1
         },
-        "projTotal": 44.4,
+        "projTotal": 45.5,
         "homeRiser": 9,
         "awayRiser": 0,
         "pick": {
@@ -2117,7 +2123,7 @@ export const NCAAF_MODEL = {
           "fav": "Army",
           "num": -2.4
         },
-        "projTotal": 47.6,
+        "projTotal": 48.6,
         "homeRiser": 16,
         "awayRiser": 0,
         "pick": {
@@ -2145,9 +2151,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 51.5,
         "projSpread": {
           "fav": "Arizona",
-          "num": -8.2
+          "num": -8.3
         },
-        "projTotal": 55.9,
+        "projTotal": 56.9,
         "homeRiser": 8,
         "awayRiser": 0,
         "pick": {
@@ -2178,16 +2184,19 @@ export const NCAAF_MODEL = {
         "marketTotal": 46.5,
         "projSpread": {
           "fav": "South Carolina",
-          "num": -14.9
+          "num": -14.8
         },
-        "projTotal": 47.6,
+        "projTotal": 48.7,
         "homeRiser": 7,
         "awayRiser": 0,
         "pick": {
           "side": "South Carolina",
           "num": -14.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "OVER",
+          "num": 46.5
+        },
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -2210,7 +2219,7 @@ export const NCAAF_MODEL = {
           "fav": "Oklahoma State",
           "num": -8.0
         },
-        "projTotal": 47.2,
+        "projTotal": 48.3,
         "homeRiser": 0,
         "awayRiser": 74,
         "pick": {
@@ -2241,9 +2250,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 56.5,
         "projSpread": {
           "fav": "Oregon",
-          "num": -6.8
+          "num": -6.7
         },
-        "projTotal": 52.4,
+        "projTotal": 53.5,
         "homeRiser": 0,
         "awayRiser": 19,
         "pick": {
@@ -2274,19 +2283,16 @@ export const NCAAF_MODEL = {
         "marketTotal": 49.5,
         "projSpread": {
           "fav": "Louisville",
-          "num": -5.2
+          "num": -5.3
         },
-        "projTotal": 46.5,
+        "projTotal": 47.6,
         "homeRiser": 11,
         "awayRiser": 2,
         "pick": {
           "side": "Louisville",
           "num": 7.5
         },
-        "totalLean": {
-          "dir": "UNDER",
-          "num": 49.5
-        },
+        "totalLean": null,
         "off": true,
         "rated": true,
         "crossDiv": false,
@@ -2307,9 +2313,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 44.5,
         "projSpread": {
           "fav": "Penn State",
-          "num": -1.9
+          "num": -2.0
         },
-        "projTotal": 49.1,
+        "projTotal": 50.2,
         "homeRiser": 18,
         "awayRiser": 0,
         "pick": {
@@ -2340,9 +2346,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 47.5,
         "projSpread": {
           "fav": "Nebraska",
-          "num": -2.7
+          "num": -2.8
         },
-        "projTotal": 47.7,
+        "projTotal": 48.8,
         "homeRiser": 29,
         "awayRiser": 19,
         "pick": {
@@ -2372,7 +2378,7 @@ export const NCAAF_MODEL = {
           "fav": "UCLA",
           "num": -8.4
         },
-        "projTotal": 50.9,
+        "projTotal": 52.0,
         "homeRiser": 51,
         "awayRiser": 0,
         "pick": {
@@ -2403,9 +2409,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 61.5,
         "projSpread": {
           "fav": "Ole Miss",
-          "num": -2.7
+          "num": -2.6
         },
-        "projTotal": 57.0,
+        "projTotal": 58.1,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -2436,9 +2442,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 41.5,
         "projSpread": {
           "fav": "Missouri",
-          "num": -1.6
+          "num": -1.5
         },
-        "projTotal": 54.6,
+        "projTotal": 55.7,
         "homeRiser": 0,
         "awayRiser": 23,
         "pick": {
@@ -2469,9 +2475,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 37.5,
         "projSpread": {
           "fav": "Wisconsin",
-          "num": -1.5
+          "num": -1.6
         },
-        "projTotal": 38.4,
+        "projTotal": 39.5,
         "homeRiser": 35,
         "awayRiser": 0,
         "pick": {
@@ -2501,7 +2507,7 @@ export const NCAAF_MODEL = {
           "fav": "Memphis",
           "num": -4.1
         },
-        "projTotal": 51.6,
+        "projTotal": 52.7,
         "homeRiser": 7,
         "awayRiser": 6,
         "pick": {
@@ -2534,7 +2540,7 @@ export const NCAAF_MODEL = {
           "fav": "North Dakota State",
           "num": -11.0
         },
-        "projTotal": 48.5,
+        "projTotal": 49.6,
         "homeRiser": 0,
         "awayRiser": 0,
         "pick": {
@@ -2565,9 +2571,9 @@ export const NCAAF_MODEL = {
         "marketTotal": 52.5,
         "projSpread": {
           "fav": "LSU",
-          "num": -18.4
+          "num": -18.3
         },
-        "projTotal": 43.2,
+        "projTotal": 44.3,
         "homeRiser": 17,
         "awayRiser": 0,
         "pick": {
@@ -2591,7 +2597,7 @@ export const NCAAF_MODEL = {
         "spread": "+7.5",
         "modelPct": 62,
         "marketPct": 34,
-        "byPoints": 5.2
+        "byPoints": 5.3
       },
       {
         "dog": "UTSA",
@@ -2608,6 +2614,14 @@ export const NCAAF_MODEL = {
         "modelPct": 67,
         "marketPct": 44,
         "byPoints": 8.0
+      },
+      {
+        "dog": "Indiana",
+        "matchup": "at BYU",
+        "spread": "+7.5",
+        "modelPct": 51,
+        "marketPct": 34,
+        "byPoints": 0.6
       },
       {
         "dog": "Middle Tennessee",
@@ -2631,7 +2645,7 @@ export const NCAAF_MODEL = {
         "spread": "+3.5",
         "modelPct": 56,
         "marketPct": 42,
-        "byPoints": 2.7
+        "byPoints": 2.8
       },
       {
         "dog": "Nebraska",
@@ -2639,7 +2653,15 @@ export const NCAAF_MODEL = {
         "spread": "+2.5",
         "modelPct": 56,
         "marketPct": 44,
-        "byPoints": 2.7
+        "byPoints": 2.8
+      },
+      {
+        "dog": "Wisconsin",
+        "matchup": "vs Oklahoma",
+        "spread": "+3.5",
+        "modelPct": 54,
+        "marketPct": 42,
+        "byPoints": 1.6
       },
       {
         "dog": "Army",
@@ -2650,20 +2672,12 @@ export const NCAAF_MODEL = {
         "byPoints": 2.4
       },
       {
-        "dog": "Wisconsin",
-        "matchup": "vs Oklahoma",
-        "spread": "+3.5",
-        "modelPct": 53,
-        "marketPct": 42,
-        "byPoints": 1.5
-      },
-      {
         "dog": "Penn State",
         "matchup": "at Kentucky",
         "spread": "+2.5",
-        "modelPct": 54,
+        "modelPct": 55,
         "marketPct": 44,
-        "byPoints": 1.9
+        "byPoints": 2.0
       },
       {
         "dog": "Ole Miss",
@@ -2671,7 +2685,7 @@ export const NCAAF_MODEL = {
         "spread": "+1.5",
         "modelPct": 56,
         "marketPct": 47,
-        "byPoints": 2.7
+        "byPoints": 2.6
       },
       {
         "dog": "Florida Atlantic",
@@ -2926,7 +2940,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Memphis",
-              "num": -3.6
+              "num": -3.5
             },
             "projTotal": 58.9,
             "homeRiser": 0,
@@ -3058,8 +3072,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
-              "side": "Delaware",
-              "num": -31.5
+              "side": "Merrimack",
+              "num": 31.5
             },
             "totalLean": null,
             "off": false,
@@ -3148,7 +3162,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.0,
             "projSpread": {
               "fav": "Colorado",
-              "num": -4.3
+              "num": -4.4
             },
             "projTotal": 54.5,
             "homeRiser": 0,
@@ -3529,7 +3543,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.5,
             "projSpread": {
               "fav": "Miami",
-              "num": -26.1
+              "num": -26.0
             },
             "projTotal": 48.1,
             "homeRiser": 4,
@@ -3625,7 +3639,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.5,
             "projSpread": {
               "fav": "Alabama",
-              "num": -30.7
+              "num": -30.5
             },
             "projTotal": 51.3,
             "homeRiser": 8,
@@ -3718,7 +3732,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.5,
             "projSpread": {
               "fav": "West Virginia",
-              "num": -14.6
+              "num": -14.7
             },
             "projTotal": 56.4,
             "homeRiser": 0,
@@ -3748,7 +3762,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.8,
             "projSpread": {
               "fav": "Tarleton State",
-              "num": -5.8
+              "num": -5.7
             },
             "projTotal": 50.3,
             "homeRiser": 0,
@@ -3970,7 +3984,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 62.0,
             "projSpread": {
               "fav": "Kentucky",
-              "num": -26.0
+              "num": -25.9
             },
             "projTotal": 51.8,
             "homeRiser": 18,
@@ -4189,7 +4203,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.8,
             "projSpread": {
               "fav": "Penn State",
-              "num": -24.8
+              "num": -24.7
             },
             "projTotal": 57.1,
             "homeRiser": 0,
@@ -4255,7 +4269,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 58.5,
             "projSpread": {
               "fav": "Auburn",
-              "num": -1.5
+              "num": -1.4
             },
             "projTotal": 55.4,
             "homeRiser": 11,
@@ -4288,7 +4302,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.2,
             "projSpread": {
               "fav": "Cincinnati",
-              "num": -9.4
+              "num": -10.1
             },
             "projTotal": 56.2,
             "homeRiser": 0,
@@ -4738,8 +4752,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
-              "side": "Abilene Christian",
-              "num": 45.0
+              "side": "Texas Tech",
+              "num": -45.0
             },
             "totalLean": {
               "dir": "UNDER",
@@ -5047,7 +5061,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.8,
             "projSpread": {
               "fav": "Middle Tennessee",
-              "num": -28.8
+              "num": -28.9
             },
             "projTotal": 53.9,
             "homeRiser": 15,
@@ -5110,7 +5124,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.2,
             "projSpread": {
               "fav": "LSU",
-              "num": -21.9
+              "num": -21.8
             },
             "projTotal": 45.7,
             "homeRiser": 17,
@@ -5338,7 +5352,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.0,
             "projSpread": {
               "fav": "Northwestern",
-              "num": -24.5
+              "num": -24.6
             },
             "projTotal": 48.9,
             "homeRiser": 21,
@@ -5749,7 +5763,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.8,
             "projSpread": {
               "fav": "Ole Miss",
-              "num": -2.7
+              "num": -2.6
             },
             "projTotal": 55.0,
             "homeRiser": 0,
@@ -5812,7 +5826,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.5,
             "projSpread": {
               "fav": "SMU",
-              "num": -1.7
+              "num": -1.8
             },
             "projTotal": 53.5,
             "homeRiser": 0,
@@ -5835,7 +5849,7 @@ export const NCAAF_MODEL = {
             "spread": "+6.5",
             "modelPct": 60,
             "marketPct": 36,
-            "byPoints": 4.3
+            "byPoints": 4.4
           },
           {
             "dog": "Nevada",
@@ -5859,7 +5873,7 @@ export const NCAAF_MODEL = {
             "spread": "+4.8",
             "modelPct": 58,
             "marketPct": 39,
-            "byPoints": 3.6
+            "byPoints": 3.5
           },
           {
             "dog": "Wyoming",
@@ -6029,7 +6043,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.5,
             "projSpread": {
               "fav": "Boston College",
-              "num": -5.3
+              "num": -5.4
             },
             "projTotal": 58.0,
             "homeRiser": 0,
@@ -6062,7 +6076,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.8,
             "projSpread": {
               "fav": "Missouri",
-              "num": -3.8
+              "num": -3.7
             },
             "projTotal": 52.0,
             "homeRiser": 3,
@@ -6131,8 +6145,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
-              "side": "Oklahoma",
-              "num": -5.0
+              "side": "Michigan",
+              "num": 5.0
             },
             "totalLean": {
               "dir": "OVER",
@@ -6158,7 +6172,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Texas A&M",
-              "num": -7.8
+              "num": -7.7
             },
             "projTotal": 53.1,
             "homeRiser": 0,
@@ -6350,7 +6364,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.2,
             "projSpread": {
               "fav": "Kansas State",
-              "num": -10.8
+              "num": -10.9
             },
             "projTotal": 50.4,
             "homeRiser": 0,
@@ -6383,7 +6397,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.8,
             "projSpread": {
               "fav": "East Carolina",
-              "num": -5.0
+              "num": -4.9
             },
             "projTotal": 54.4,
             "homeRiser": 0,
@@ -6479,7 +6493,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.2,
             "projSpread": {
               "fav": "Kent State",
-              "num": -1.9
+              "num": -2.0
             },
             "projTotal": 54.7,
             "homeRiser": 0,
@@ -6671,7 +6685,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.8,
             "projSpread": {
               "fav": "Ball State",
-              "num": -4.1
+              "num": -4.2
             },
             "projTotal": 49.3,
             "homeRiser": 4,
@@ -6734,7 +6748,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.2,
             "projSpread": {
               "fav": "Alabama",
-              "num": -12.8
+              "num": -12.1
             },
             "projTotal": 49.6,
             "homeRiser": 18,
@@ -6827,7 +6841,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Illinois",
-              "num": -0.3
+              "num": -0.2
             },
             "projTotal": 58.6,
             "homeRiser": 0,
@@ -6890,7 +6904,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.2,
             "projSpread": {
               "fav": "Pittsburgh",
-              "num": -1.1
+              "num": -1.0
             },
             "projTotal": 52.3,
             "homeRiser": 0,
@@ -6923,7 +6937,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.5,
             "projSpread": {
               "fav": "Minnesota",
-              "num": -0.9
+              "num": -1.0
             },
             "projTotal": 53.0,
             "homeRiser": 0,
@@ -7025,8 +7039,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 1,
             "awayRiser": 0,
             "pick": {
-              "side": "Eastern Michigan",
-              "num": 17.5
+              "side": "Michigan State",
+              "num": -17.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -7280,7 +7294,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.5,
             "projSpread": {
               "fav": "Troy",
-              "num": -11.2
+              "num": -11.3
             },
             "projTotal": 50.3,
             "homeRiser": 0,
@@ -7376,7 +7390,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.5,
             "projSpread": {
               "fav": "Vanderbilt",
-              "num": -12.6
+              "num": -12.5
             },
             "projTotal": 61.2,
             "homeRiser": 0,
@@ -7568,7 +7582,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Tennessee",
-              "num": -28.6
+              "num": -28.5
             },
             "projTotal": 61.2,
             "homeRiser": 0,
@@ -7727,7 +7741,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 57.2,
             "projSpread": {
               "fav": "Colorado State",
-              "num": -6.9
+              "num": -7.0
             },
             "projTotal": 52.1,
             "homeRiser": 1,
@@ -7793,7 +7807,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 61.5,
             "projSpread": {
               "fav": "Cincinnati",
-              "num": -36.2
+              "num": -36.3
             },
             "projTotal": 54.0,
             "homeRiser": 0,
@@ -7922,7 +7936,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.2,
             "projSpread": {
               "fav": "Missouri State",
-              "num": -13.1
+              "num": -13.2
             },
             "projTotal": 54.0,
             "homeRiser": 0,
@@ -8501,7 +8515,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Utah",
-              "num": -25.8
+              "num": -25.9
             },
             "projTotal": 62.7,
             "homeRiser": 1,
@@ -8534,7 +8548,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Montana State",
-              "num": -3.2
+              "num": -3.3
             },
             "projTotal": 50.1,
             "homeRiser": 25,
@@ -8685,7 +8699,7 @@ export const NCAAF_MODEL = {
             "spread": "+0.2",
             "modelPct": 52,
             "marketPct": 50,
-            "byPoints": 0.9
+            "byPoints": 1.0
           }
         ]
       },
@@ -9442,7 +9456,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.2,
             "projSpread": {
               "fav": "Alabama",
-              "num": -27.4
+              "num": -26.6
             },
             "projTotal": 50.5,
             "homeRiser": 8,
@@ -9535,7 +9549,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.2,
             "projSpread": {
               "fav": "Cincinnati",
-              "num": -3.0
+              "num": -3.8
             },
             "projTotal": 50.3,
             "homeRiser": 0,
@@ -9727,7 +9741,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.8,
             "projSpread": {
               "fav": "Iowa",
-              "num": -39.5
+              "num": -39.4
             },
             "projTotal": 49.3,
             "homeRiser": 0,
@@ -9823,7 +9837,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.2,
             "projSpread": {
               "fav": "Liberty",
-              "num": -32.1
+              "num": -32.0
             },
             "projTotal": 49.2,
             "homeRiser": 56,
@@ -9919,7 +9933,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 62.2,
             "projSpread": {
               "fav": "Florida Atlantic",
-              "num": -8.3
+              "num": -8.2
             },
             "projTotal": 61.1,
             "homeRiser": 47,
@@ -10078,7 +10092,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.2,
             "projSpread": {
               "fav": "Auburn",
-              "num": -1.0
+              "num": -0.9
             },
             "projTotal": 45.5,
             "homeRiser": 11,
@@ -10204,7 +10218,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.8,
             "projSpread": {
               "fav": "South Alabama",
-              "num": -1.9
+              "num": -1.8
             },
             "projTotal": 51.6,
             "homeRiser": 0,
@@ -10627,7 +10641,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.8,
             "projSpread": {
               "fav": "Northwestern",
-              "num": -15.2
+              "num": -15.1
             },
             "projTotal": 47.5,
             "homeRiser": 21,
@@ -10657,7 +10671,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Virginia",
-              "num": -6.1
+              "num": -6.0
             },
             "projTotal": 50.9,
             "homeRiser": 0,
@@ -10780,7 +10794,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Louisiana",
-              "num": -8.8
+              "num": -8.9
             },
             "projTotal": 58.2,
             "homeRiser": 37,
@@ -10846,7 +10860,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.8,
             "projSpread": {
               "fav": "Tulsa",
-              "num": -41.6
+              "num": -41.5
             },
             "projTotal": 52.5,
             "homeRiser": 56,
@@ -11038,7 +11052,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.8,
             "projSpread": {
               "fav": "Oregon State",
-              "num": -13.6
+              "num": -13.7
             },
             "projTotal": 49.7,
             "homeRiser": 58,
@@ -11142,7 +11156,7 @@ export const NCAAF_MODEL = {
             "spread": "+2.5",
             "modelPct": 52,
             "marketPct": 44,
-            "byPoints": 1.0
+            "byPoints": 0.9
           },
           {
             "dog": "Maryland",
@@ -11361,7 +11375,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.5,
             "projSpread": {
               "fav": "Texas",
-              "num": -3.1
+              "num": -3.2
             },
             "projTotal": 58.3,
             "homeRiser": 13,
@@ -11559,7 +11573,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 45.5,
             "projSpread": {
               "fav": "Boston College",
-              "num": -5.6
+              "num": -5.7
             },
             "projTotal": 54.3,
             "homeRiser": 0,
@@ -11718,7 +11732,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.2,
             "projSpread": {
               "fav": "Kentucky",
-              "num": -22.7
+              "num": -22.6
             },
             "projTotal": 53.0,
             "homeRiser": 18,
@@ -12075,7 +12089,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.2,
             "projSpread": {
               "fav": "UCF",
-              "num": -5.6
+              "num": -5.5
             },
             "projTotal": 50.8,
             "homeRiser": 9,
@@ -12141,7 +12155,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.2,
             "projSpread": {
               "fav": "Miami (OH)",
-              "num": -3.6
+              "num": -3.7
             },
             "projTotal": 53.6,
             "homeRiser": 5,
@@ -12333,7 +12347,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.5,
             "projSpread": {
               "fav": "Georgia Southern",
-              "num": -5.4
+              "num": -5.3
             },
             "projTotal": 56.7,
             "homeRiser": 45,
@@ -12717,7 +12731,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.5,
             "projSpread": {
               "fav": "Alabama",
-              "num": -15.1
+              "num": -14.4
             },
             "projTotal": 47.1,
             "homeRiser": 8,
@@ -12750,7 +12764,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.2,
             "projSpread": {
               "fav": "Kansas State",
-              "num": -3.1
+              "num": -2.4
             },
             "projTotal": 54.5,
             "homeRiser": 0,
@@ -13287,7 +13301,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.5,
             "projSpread": {
               "fav": "Oregon State",
-              "num": -24.7
+              "num": -24.8
             },
             "projTotal": 50.4,
             "homeRiser": 0,
@@ -13477,7 +13491,7 @@ export const NCAAF_MODEL = {
             "spread": "+3.5",
             "modelPct": 62,
             "marketPct": 42,
-            "byPoints": 5.6
+            "byPoints": 5.5
           },
           {
             "dog": "Ball State",
@@ -13769,7 +13783,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 62.0,
             "projSpread": {
               "fav": "Alabama",
-              "num": -17.3
+              "num": -16.6
             },
             "projTotal": 53.3,
             "homeRiser": 9,
@@ -13832,7 +13846,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.8,
             "projSpread": {
               "fav": "Houston",
-              "num": -10.8
+              "num": -10.9
             },
             "projTotal": 49.3,
             "homeRiser": 19,
@@ -14318,7 +14332,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Florida State",
-              "num": -2.3
+              "num": -2.2
             },
             "projTotal": 50.2,
             "homeRiser": 0,
@@ -14822,7 +14836,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.2,
             "projSpread": {
               "fav": "BYU",
-              "num": -6.1
+              "num": -6.2
             },
             "projTotal": 51.5,
             "homeRiser": 0,
@@ -14855,7 +14869,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.8,
             "projSpread": {
               "fav": "Texas A&M",
-              "num": -3.5
+              "num": -3.4
             },
             "projTotal": 59.6,
             "homeRiser": 0,
@@ -15143,7 +15157,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.0,
             "projSpread": {
               "fav": "Boise State",
-              "num": -20.9
+              "num": -20.8
             },
             "projTotal": 55.4,
             "homeRiser": 14,
@@ -15371,7 +15385,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.0,
             "projSpread": {
               "fav": "Arizona",
-              "num": -17.0
+              "num": -16.3
             },
             "projTotal": 52.0,
             "homeRiser": 8,
@@ -15494,7 +15508,7 @@ export const NCAAF_MODEL = {
             "spread": "+1.2",
             "modelPct": 55,
             "marketPct": 47,
-            "byPoints": 2.3
+            "byPoints": 2.2
           }
         ]
       },
@@ -16287,7 +16301,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.5,
             "projSpread": {
               "fav": "Miami (OH)",
-              "num": -4.7
+              "num": -4.8
             },
             "projTotal": 46.4,
             "homeRiser": 21,
@@ -16383,7 +16397,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.2,
             "projSpread": {
               "fav": "Ole Miss",
-              "num": -15.5
+              "num": -15.6
             },
             "projTotal": 58.2,
             "homeRiser": 0,
@@ -16797,7 +16811,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Tennessee",
-              "num": -18.0
+              "num": -17.9
             },
             "projTotal": 63.9,
             "homeRiser": 0,
@@ -17052,7 +17066,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.8,
             "projSpread": {
               "fav": "Georgia",
-              "num": -4.8
+              "num": -5.6
             },
             "projTotal": 48.1,
             "homeRiser": 8,
@@ -17241,7 +17255,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.5,
             "projSpread": {
               "fav": "Utah",
-              "num": -21.7
+              "num": -21.8
             },
             "projTotal": 55.0,
             "homeRiser": 1,
@@ -17371,20 +17385,20 @@ export const NCAAF_MODEL = {
             "byPoints": 9.4
           },
           {
+            "dog": "Georgia",
+            "matchup": "at Alabama",
+            "spread": "+2.5",
+            "modelPct": 62,
+            "marketPct": 44,
+            "byPoints": 5.6
+          },
+          {
             "dog": "Iowa",
             "matchup": "at Washington",
             "spread": "+3.0",
             "modelPct": 61,
             "marketPct": 43,
             "byPoints": 5.1
-          },
-          {
-            "dog": "Georgia",
-            "matchup": "at Alabama",
-            "spread": "+2.5",
-            "modelPct": 61,
-            "marketPct": 44,
-            "byPoints": 4.8
           },
           {
             "dog": "North Carolina",
@@ -17572,7 +17586,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.2,
             "projSpread": {
               "fav": "UAB",
-              "num": -0.6
+              "num": -0.7
             },
             "projTotal": 56.4,
             "homeRiser": 28,
@@ -17956,7 +17970,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Kansas State",
-              "num": -0.1
+              "num": -0.2
             },
             "projTotal": 54.4,
             "homeRiser": 0,
@@ -18016,7 +18030,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 64.0,
             "projSpread": {
               "fav": "Cincinnati",
-              "num": -0.5
+              "num": -1.2
             },
             "projTotal": 53.6,
             "homeRiser": 0,
@@ -18304,7 +18318,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.8,
             "projSpread": {
               "fav": "Alabama",
-              "num": -0.8
+              "num": -0.1
             },
             "projTotal": 56.9,
             "homeRiser": 13,
@@ -18787,7 +18801,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.8,
             "projSpread": {
               "fav": "Arkansas",
-              "num": -1.7
+              "num": -1.8
             },
             "projTotal": 63.4,
             "homeRiser": 0,
@@ -18952,7 +18966,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.2,
             "projSpread": {
               "fav": "Notre Dame",
-              "num": -3.0
+              "num": -2.9
             },
             "projTotal": 54.0,
             "homeRiser": 2,
@@ -18985,7 +18999,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.0,
             "projSpread": {
               "fav": "Oklahoma",
-              "num": -4.0
+              "num": -4.1
             },
             "projTotal": 46.2,
             "homeRiser": 0,
@@ -19081,7 +19095,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 62.2,
             "projSpread": {
               "fav": "Houston",
-              "num": -2.0
+              "num": -2.1
             },
             "projTotal": 51.4,
             "homeRiser": 19,
@@ -19442,7 +19456,7 @@ export const NCAAF_MODEL = {
             "spread": "+5.8",
             "modelPct": 54,
             "marketPct": 37,
-            "byPoints": 1.7
+            "byPoints": 1.8
           },
           {
             "dog": "Penn State",
@@ -19466,15 +19480,15 @@ export const NCAAF_MODEL = {
             "spread": "+5.2",
             "modelPct": 51,
             "marketPct": 38,
-            "byPoints": 0.6
+            "byPoints": 0.7
           },
           {
             "dog": "Cincinnati",
             "matchup": "at West Virginia",
             "spread": "+1.5",
-            "modelPct": 51,
+            "modelPct": 53,
             "marketPct": 47,
-            "byPoints": 0.5
+            "byPoints": 1.2
           }
         ]
       },
@@ -19688,7 +19702,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Memphis",
-              "num": -12.4
+              "num": -12.5
             },
             "projTotal": 51.8,
             "homeRiser": 6,
@@ -19943,7 +19957,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 57.5,
             "projSpread": {
               "fav": "Texas Tech",
-              "num": -15.1
+              "num": -14.3
             },
             "projTotal": 50.2,
             "homeRiser": 0,
@@ -20075,7 +20089,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 58.5,
             "projSpread": {
               "fav": "TCU",
-              "num": -6.2
+              "num": -6.1
             },
             "projTotal": 52.1,
             "homeRiser": 0,
@@ -20204,7 +20218,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 41.2,
             "projSpread": {
               "fav": "Central Michigan",
-              "num": -3.4
+              "num": -3.3
             },
             "projTotal": 44.1,
             "homeRiser": 0,
@@ -20333,7 +20347,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.5,
             "projSpread": {
               "fav": "Alabama",
-              "num": -18.4
+              "num": -17.7
             },
             "projTotal": 49.8,
             "homeRiser": 8,
@@ -20363,7 +20377,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 43.8,
             "projSpread": {
               "fav": "BYU",
-              "num": -10.4
+              "num": -10.5
             },
             "projTotal": 45.9,
             "homeRiser": 9,
@@ -20396,7 +20410,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.0,
             "projSpread": {
               "fav": "Oklahoma",
-              "num": -4.3
+              "num": -4.4
             },
             "projTotal": 49.4,
             "homeRiser": 9,
@@ -20648,7 +20662,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Arizona State",
-              "num": -0.8
+              "num": -0.7
             },
             "projTotal": 50.2,
             "homeRiser": 0,
@@ -21292,7 +21306,7 @@ export const NCAAF_MODEL = {
             "dog": "Boston College",
             "matchup": "at Georgia Tech",
             "spread": "+6.5",
-            "modelPct": 55,
+            "modelPct": 56,
             "marketPct": 36,
             "byPoints": 2.4
           },
@@ -21302,7 +21316,7 @@ export const NCAAF_MODEL = {
             "spread": "+3.5",
             "modelPct": 58,
             "marketPct": 42,
-            "byPoints": 3.4
+            "byPoints": 3.3
           },
           {
             "dog": "Duke",
@@ -21350,7 +21364,7 @@ export const NCAAF_MODEL = {
             "spread": "+1.5",
             "modelPct": 52,
             "marketPct": 47,
-            "byPoints": 0.8
+            "byPoints": 0.7
           }
         ]
       },
@@ -21465,7 +21479,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.2,
             "projSpread": {
               "fav": "Jacksonville State",
-              "num": -14.1
+              "num": -14.2
             },
             "projTotal": 51.0,
             "homeRiser": 0,
@@ -21528,7 +21542,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.2,
             "projSpread": {
               "fav": "James Madison",
-              "num": -28.4
+              "num": -28.5
             },
             "projTotal": 49.7,
             "homeRiser": 0,
@@ -21852,7 +21866,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.2,
             "projSpread": {
               "fav": "Duke",
-              "num": -17.0
+              "num": -16.9
             },
             "projTotal": 58.2,
             "homeRiser": 0,
@@ -21951,7 +21965,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.8,
             "projSpread": {
               "fav": "Michigan",
-              "num": -7.5
+              "num": -7.6
             },
             "projTotal": 52.1,
             "homeRiser": 0,
@@ -21984,7 +21998,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 58.5,
             "projSpread": {
               "fav": "Ole Miss",
-              "num": -8.1
+              "num": -8.2
             },
             "projTotal": 50.4,
             "homeRiser": 0,
@@ -22179,7 +22193,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.0,
             "projSpread": {
               "fav": "East Carolina",
-              "num": -5.8
+              "num": -5.7
             },
             "projTotal": 52.9,
             "homeRiser": 0,
@@ -22272,7 +22286,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.5,
             "projSpread": {
               "fav": "Georgia",
-              "num": -21.3
+              "num": -21.2
             },
             "projTotal": 46.9,
             "homeRiser": 4,
@@ -22305,7 +22319,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.5,
             "projSpread": {
               "fav": "BYU",
-              "num": -19.1
+              "num": -19.2
             },
             "projTotal": 48.2,
             "homeRiser": 2,
@@ -22533,7 +22547,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.5,
             "projSpread": {
               "fav": "Utah",
-              "num": -20.6
+              "num": -19.9
             },
             "projTotal": 55.1,
             "homeRiser": 0,
@@ -22659,7 +22673,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.2,
             "projSpread": {
               "fav": "Oklahoma",
-              "num": -5.8
+              "num": -5.9
             },
             "projTotal": 42.8,
             "homeRiser": 0,
@@ -22947,7 +22961,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.5,
             "projSpread": {
               "fav": "Texas",
-              "num": -22.8
+              "num": -22.9
             },
             "projTotal": 53.8,
             "homeRiser": 6,
@@ -23073,7 +23087,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 59.8,
             "projSpread": {
               "fav": "Memphis",
-              "num": -7.6
+              "num": -7.7
             },
             "projTotal": 48.9,
             "homeRiser": 6,
@@ -23212,7 +23226,7 @@ export const NCAAF_MODEL = {
             "dog": "Fresno State",
             "matchup": "vs Oregon State",
             "spread": "+6.0",
-            "modelPct": 52,
+            "modelPct": 51,
             "marketPct": 37,
             "byPoints": 0.7
           },
@@ -23307,7 +23321,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.8,
             "projSpread": {
               "fav": "Massachusetts",
-              "num": -4.0
+              "num": -4.1
             },
             "projTotal": 46.0,
             "homeRiser": 21,
@@ -23505,7 +23519,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 39.2,
             "projSpread": {
               "fav": "East Carolina",
-              "num": -0.8
+              "num": -0.7
             },
             "projTotal": 55.6,
             "homeRiser": 0,
@@ -23601,7 +23615,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.5,
             "projSpread": {
               "fav": "Arizona",
-              "num": -11.2
+              "num": -11.3
             },
             "projTotal": 51.7,
             "homeRiser": 8,
@@ -23829,7 +23843,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.0,
             "projSpread": {
               "fav": "Florida State",
-              "num": -1.4
+              "num": -1.3
             },
             "projTotal": 53.0,
             "homeRiser": 0,
@@ -24176,8 +24190,8 @@ export const NCAAF_MODEL = {
             },
             "marketTotal": 53.5,
             "projSpread": {
-              "fav": "LSU",
-              "num": -3.8
+              "fav": "Alabama",
+              "num": -3.5
             },
             "projTotal": 43.8,
             "homeRiser": 17,
@@ -24190,7 +24204,7 @@ export const NCAAF_MODEL = {
               "dir": "UNDER",
               "num": 53.5
             },
-            "off": false,
+            "off": true,
             "rated": true,
             "crossDiv": false,
             "featured": true
@@ -24273,7 +24287,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 61.2,
             "projSpread": {
               "fav": "Houston",
-              "num": -13.5
+              "num": -12.8
             },
             "projTotal": 52.8,
             "homeRiser": 19,
@@ -25271,6 +25285,14 @@ export const NCAAF_MODEL = {
             "byPoints": 3.4
           },
           {
+            "dog": "Alabama",
+            "matchup": "at LSU",
+            "spread": "+6.0",
+            "modelPct": 58,
+            "marketPct": 37,
+            "byPoints": 3.5
+          },
+          {
             "dog": "UConn",
             "matchup": "vs North Carolina",
             "spread": "+7.5",
@@ -25494,7 +25516,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.8,
             "projSpread": {
               "fav": "Buffalo",
-              "num": -9.5
+              "num": -9.4
             },
             "projTotal": 44.3,
             "homeRiser": 4,
@@ -25560,7 +25582,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.2,
             "projSpread": {
               "fav": "Memphis",
-              "num": -1.5
+              "num": -1.4
             },
             "projTotal": 56.4,
             "homeRiser": 0,
@@ -25593,7 +25615,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.2,
             "projSpread": {
               "fav": "Louisiana",
-              "num": -19.3
+              "num": -19.2
             },
             "projTotal": 51.0,
             "homeRiser": 1,
@@ -25686,7 +25708,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.0,
             "projSpread": {
               "fav": "Houston",
-              "num": -9.1
+              "num": -9.0
             },
             "projTotal": 50.6,
             "homeRiser": 0,
@@ -25785,7 +25807,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 60.2,
             "projSpread": {
               "fav": "Wake Forest",
-              "num": -12.1
+              "num": -12.0
             },
             "projTotal": 49.3,
             "homeRiser": 0,
@@ -25848,7 +25870,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 57.5,
             "projSpread": {
               "fav": "Iowa State",
-              "num": -5.9
+              "num": -5.2
             },
             "projTotal": 48.6,
             "homeRiser": 0,
@@ -25944,7 +25966,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.8,
             "projSpread": {
               "fav": "Clemson",
-              "num": -13.1
+              "num": -13.0
             },
             "projTotal": 49.6,
             "homeRiser": 0,
@@ -25974,7 +25996,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Nebraska",
-              "num": -18.8
+              "num": -18.7
             },
             "projTotal": 53.4,
             "homeRiser": 0,
@@ -26004,7 +26026,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.5,
             "projSpread": {
               "fav": "Alabama",
-              "num": -20.8
+              "num": -20.0
             },
             "projTotal": 52.8,
             "homeRiser": 0,
@@ -26037,7 +26059,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.8,
             "projSpread": {
               "fav": "Coastal Carolina",
-              "num": -1.9
+              "num": -1.8
             },
             "projTotal": 52.7,
             "homeRiser": 0,
@@ -26100,7 +26122,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.5,
             "projSpread": {
               "fav": "East Carolina",
-              "num": -8.4
+              "num": -8.3
             },
             "projTotal": 48.4,
             "homeRiser": 1,
@@ -26130,7 +26152,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.5,
             "projSpread": {
               "fav": "TCU",
-              "num": -7.2
+              "num": -7.1
             },
             "projTotal": 52.6,
             "homeRiser": 0,
@@ -26163,7 +26185,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.5,
             "projSpread": {
               "fav": "Kennesaw State",
-              "num": -11.2
+              "num": -11.1
             },
             "projTotal": 52.1,
             "homeRiser": 4,
@@ -26292,7 +26314,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Indiana",
-              "num": -6.1
+              "num": -6.0
             },
             "projTotal": 53.0,
             "homeRiser": 0,
@@ -26322,7 +26344,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.5,
             "projSpread": {
               "fav": "Georgia",
-              "num": -23.6
+              "num": -23.5
             },
             "projTotal": 47.4,
             "homeRiser": 4,
@@ -26352,7 +26374,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 39.8,
             "projSpread": {
               "fav": "Oregon",
-              "num": -17.7
+              "num": -17.6
             },
             "projTotal": 48.8,
             "homeRiser": 0,
@@ -26418,7 +26440,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 68.5,
             "projSpread": {
               "fav": "Kansas",
-              "num": -1.2
+              "num": -1.1
             },
             "projTotal": 51.7,
             "homeRiser": 0,
@@ -26514,7 +26536,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.8,
             "projSpread": {
               "fav": "Virginia",
-              "num": -20.4
+              "num": -20.3
             },
             "projTotal": 49.2,
             "homeRiser": 0,
@@ -26580,7 +26602,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.2,
             "projSpread": {
               "fav": "Nevada",
-              "num": -11.6
+              "num": -11.5
             },
             "projTotal": 42.8,
             "homeRiser": 0,
@@ -26646,7 +26668,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Auburn",
-              "num": -6.4
+              "num": -6.3
             },
             "projTotal": 50.4,
             "homeRiser": 9,
@@ -26706,7 +26728,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.0,
             "projSpread": {
               "fav": "Louisiana Tech",
-              "num": -20.3
+              "num": -20.2
             },
             "projTotal": 50.9,
             "homeRiser": 7,
@@ -26739,7 +26761,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 43.8,
             "projSpread": {
               "fav": "Washington",
-              "num": -6.4
+              "num": -6.3
             },
             "projTotal": 49.9,
             "homeRiser": 1,
@@ -26772,7 +26794,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.0,
             "projSpread": {
               "fav": "UCF",
-              "num": -1.5
+              "num": -1.4
             },
             "projTotal": 46.0,
             "homeRiser": 9,
@@ -26802,7 +26824,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 66.0,
             "projSpread": {
               "fav": "Boise State",
-              "num": -8.4
+              "num": -8.3
             },
             "projTotal": 48.1,
             "homeRiser": 14,
@@ -26865,7 +26887,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.8,
             "projSpread": {
               "fav": "Florida",
-              "num": -2.2
+              "num": -2.3
             },
             "projTotal": 45.5,
             "homeRiser": 18,
@@ -27030,7 +27052,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "South Alabama",
-              "num": -7.9
+              "num": -7.8
             },
             "projTotal": 49.5,
             "homeRiser": 0,
@@ -27096,7 +27118,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.5,
             "projSpread": {
               "fav": "Texas",
-              "num": -1.3
+              "num": -1.4
             },
             "projTotal": 44.3,
             "homeRiser": 17,
@@ -27225,7 +27247,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "South Carolina",
-              "num": -0.4
+              "num": -0.3
             },
             "projTotal": 53.4,
             "homeRiser": 0,
@@ -27255,7 +27277,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 76.2,
             "projSpread": {
               "fav": "North Texas",
-              "num": -1.0
+              "num": -1.1
             },
             "projTotal": 65.1,
             "homeRiser": 0,
@@ -27354,7 +27376,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 40.8,
             "projSpread": {
               "fav": "Wyoming",
-              "num": -14.8
+              "num": -14.7
             },
             "projTotal": 43.6,
             "homeRiser": 0,
@@ -27387,7 +27409,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.8,
             "projSpread": {
               "fav": "Utah",
-              "num": -2.4
+              "num": -2.3
             },
             "projTotal": 52.7,
             "homeRiser": 8,
@@ -27486,7 +27508,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.5,
             "projSpread": {
               "fav": "Ole Miss",
-              "num": -2.1
+              "num": -2.0
             },
             "projTotal": 48.5,
             "homeRiser": 0,
@@ -27509,7 +27531,7 @@ export const NCAAF_MODEL = {
             "spread": "+2.5",
             "modelPct": 75,
             "marketPct": 44,
-            "byPoints": 12.1
+            "byPoints": 12.0
           },
           {
             "dog": "Texas Tech",
@@ -27525,7 +27547,7 @@ export const NCAAF_MODEL = {
             "spread": "+5.2",
             "modelPct": 53,
             "marketPct": 38,
-            "byPoints": 1.3
+            "byPoints": 1.4
           },
           {
             "dog": "Florida",
@@ -27533,7 +27555,7 @@ export const NCAAF_MODEL = {
             "spread": "+3.0",
             "modelPct": 55,
             "marketPct": 43,
-            "byPoints": 2.2
+            "byPoints": 2.3
           },
           {
             "dog": "Tulane",
@@ -27549,7 +27571,7 @@ export const NCAAF_MODEL = {
             "spread": "+2.5",
             "modelPct": 55,
             "marketPct": 44,
-            "byPoints": 2.1
+            "byPoints": 2.0
           },
           {
             "dog": "NC State",
@@ -27581,7 +27603,15 @@ export const NCAAF_MODEL = {
             "spread": "+1.5",
             "modelPct": 53,
             "marketPct": 47,
-            "byPoints": 1.2
+            "byPoints": 1.1
+          },
+          {
+            "dog": "App State",
+            "matchup": "at Marshall",
+            "spread": "+1.2",
+            "modelPct": 51,
+            "marketPct": 47,
+            "byPoints": 0.2
           },
           {
             "dog": "Coastal Carolina",
@@ -27589,15 +27619,7 @@ export const NCAAF_MODEL = {
             "spread": "+0.2",
             "modelPct": 54,
             "marketPct": 50,
-            "byPoints": 1.9
-          },
-          {
-            "dog": "App State",
-            "matchup": "at Marshall",
-            "spread": "+1.2",
-            "modelPct": 50,
-            "marketPct": 47,
-            "byPoints": 0.2
+            "byPoints": 1.8
           }
         ]
       },
@@ -27682,7 +27704,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.2,
             "projSpread": {
               "fav": "Miami (OH)",
-              "num": -11.1
+              "num": -11.2
             },
             "projTotal": 49.2,
             "homeRiser": 0,
@@ -28039,7 +28061,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.5,
             "projSpread": {
               "fav": "BYU",
-              "num": -7.6
+              "num": -7.7
             },
             "projTotal": 50.2,
             "homeRiser": 3,
@@ -28072,7 +28094,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.5,
             "projSpread": {
               "fav": "Florida",
-              "num": -12.2
+              "num": -12.3
             },
             "projTotal": 51.7,
             "homeRiser": 19,
@@ -28170,8 +28192,8 @@ export const NCAAF_MODEL = {
             },
             "marketTotal": 56.5,
             "projSpread": {
-              "fav": "Colorado",
-              "num": 0.0
+              "fav": "Cincinnati",
+              "num": -0.7
             },
             "projTotal": 51.1,
             "homeRiser": 0,
@@ -28184,7 +28206,7 @@ export const NCAAF_MODEL = {
               "dir": "UNDER",
               "num": 56.5
             },
-            "off": true,
+            "off": false,
             "rated": true,
             "crossDiv": false,
             "featured": false
@@ -28654,7 +28676,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 42.2,
             "projSpread": {
               "fav": "Iowa",
-              "num": -8.6
+              "num": -8.7
             },
             "projTotal": 47.7,
             "homeRiser": 0,
@@ -29140,7 +29162,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 36.8,
             "projSpread": {
               "fav": "Oklahoma",
-              "num": -5.8
+              "num": -5.9
             },
             "projTotal": 47.2,
             "homeRiser": 0,
@@ -29722,7 +29744,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.2,
             "projSpread": {
               "fav": "Utah",
-              "num": -13.3
+              "num": -13.4
             },
             "projTotal": 55.0,
             "homeRiser": 0,
@@ -29880,14 +29902,6 @@ export const NCAAF_MODEL = {
             "byPoints": 2.0
           },
           {
-            "dog": "Colorado",
-            "matchup": "at Cincinnati",
-            "spread": "+3.0",
-            "modelPct": 50,
-            "marketPct": 43,
-            "byPoints": 0.0
-          },
-          {
             "dog": "Florida Atlantic",
             "matchup": "vs South Florida",
             "spread": "+2.5",
@@ -29981,7 +29995,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.8,
             "projSpread": {
               "fav": "Texas Tech",
-              "num": -16.2
+              "num": -16.3
             },
             "projTotal": 50.3,
             "homeRiser": 0,
@@ -30014,7 +30028,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.5,
             "projSpread": {
               "fav": "Ole Miss",
-              "num": -19.3
+              "num": -19.4
             },
             "projTotal": 56.8,
             "homeRiser": 0,
@@ -30044,7 +30058,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.8,
             "projSpread": {
               "fav": "UTSA",
-              "num": -0.4
+              "num": -0.5
             },
             "projTotal": 55.8,
             "homeRiser": 0,
@@ -30203,7 +30217,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 54.5,
             "projSpread": {
               "fav": "Florida",
-              "num": -3.7
+              "num": -3.8
             },
             "projTotal": 47.1,
             "homeRiser": 0,
@@ -30236,7 +30250,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 41.0,
             "projSpread": {
               "fav": "North Dakota State",
-              "num": -10.3
+              "num": -10.4
             },
             "projTotal": 50.7,
             "homeRiser": 1,
@@ -30335,7 +30349,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 41.5,
             "projSpread": {
               "fav": "Texas",
-              "num": -11.9
+              "num": -12.0
             },
             "projTotal": 50.9,
             "homeRiser": 0,
@@ -30368,7 +30382,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 36.5,
             "projSpread": {
               "fav": "Wisconsin",
-              "num": -16.3
+              "num": -16.4
             },
             "projTotal": 38.5,
             "homeRiser": 35,
@@ -30434,7 +30448,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.2,
             "projSpread": {
               "fav": "Louisville",
-              "num": -2.7
+              "num": -2.8
             },
             "projTotal": 47.6,
             "homeRiser": 18,
@@ -30467,7 +30481,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 37.5,
             "projSpread": {
               "fav": "Ohio State",
-              "num": -20.6
+              "num": -20.7
             },
             "projTotal": 42.8,
             "homeRiser": 0,
@@ -30659,7 +30673,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.8,
             "projSpread": {
               "fav": "Central Michigan",
-              "num": -4.4
+              "num": -4.5
             },
             "projTotal": 43.3,
             "homeRiser": 4,
@@ -30782,7 +30796,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 58.8,
             "projSpread": {
               "fav": "Florida Atlantic",
-              "num": -0.4
+              "num": -0.5
             },
             "projTotal": 56.0,
             "homeRiser": 0,
@@ -30848,7 +30862,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 48.8,
             "projSpread": {
               "fav": "Old Dominion",
-              "num": -0.3
+              "num": -0.4
             },
             "projTotal": 50.7,
             "homeRiser": 0,
@@ -30878,7 +30892,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.5,
             "projSpread": {
               "fav": "Marshall",
-              "num": -5.7
+              "num": -5.8
             },
             "projTotal": 53.8,
             "homeRiser": 1,
@@ -30974,7 +30988,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 45.8,
             "projSpread": {
               "fav": "UCF",
-              "num": -2.3
+              "num": -2.2
             },
             "projTotal": 46.8,
             "homeRiser": 0,
@@ -31064,7 +31078,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 45.5,
             "projSpread": {
               "fav": "Army",
-              "num": -8.2
+              "num": -8.3
             },
             "projTotal": 46.4,
             "homeRiser": 5,
@@ -31157,7 +31171,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 43.5,
             "projSpread": {
               "fav": "Clemson",
-              "num": -2.8
+              "num": -2.9
             },
             "projTotal": 44.4,
             "homeRiser": 0,
@@ -31217,7 +31231,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.2,
             "projSpread": {
               "fav": "Arkansas State",
-              "num": -4.8
+              "num": -4.9
             },
             "projTotal": 47.2,
             "homeRiser": 0,
@@ -31247,7 +31261,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 45.5,
             "projSpread": {
               "fav": "USC",
-              "num": -2.8
+              "num": -2.7
             },
             "projTotal": 52.9,
             "homeRiser": 51,
@@ -31280,7 +31294,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 53.5,
             "projSpread": {
               "fav": "BYU",
-              "num": -20.1
+              "num": -19.4
             },
             "projTotal": 49.9,
             "homeRiser": 2,
@@ -31343,7 +31357,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 59.5,
             "projSpread": {
               "fav": "SMU",
-              "num": -4.6
+              "num": -4.7
             },
             "projTotal": 48.4,
             "homeRiser": 4,
@@ -31505,7 +31519,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 39.5,
             "projSpread": {
               "fav": "Massachusetts",
-              "num": -0.7
+              "num": -0.6
             },
             "projTotal": 46.1,
             "homeRiser": 0,
@@ -31571,7 +31585,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 45.2,
             "projSpread": {
               "fav": "North Texas",
-              "num": -12.3
+              "num": -12.4
             },
             "projTotal": 64.0,
             "homeRiser": 0,
@@ -31604,7 +31618,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 42.2,
             "projSpread": {
               "fav": "Missouri",
-              "num": -0.5
+              "num": -0.6
             },
             "projTotal": 43.5,
             "homeRiser": 0,
@@ -31640,8 +31654,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 0,
             "awayRiser": 1,
             "pick": {
-              "side": "Rutgers",
-              "num": 2.5
+              "side": "Michigan State",
+              "num": -2.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -31766,7 +31780,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 42.8,
             "projSpread": {
               "fav": "Tennessee",
-              "num": -18.8
+              "num": -18.9
             },
             "projTotal": 61.3,
             "homeRiser": 0,
@@ -31832,14 +31846,14 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.5,
             "projSpread": {
               "fav": "Alabama",
-              "num": -13.2
+              "num": -12.5
             },
             "projTotal": 44.9,
             "homeRiser": 8,
             "awayRiser": 11,
             "pick": {
-              "side": "Alabama",
-              "num": -12.8
+              "side": "Auburn",
+              "num": 12.8
             },
             "totalLean": {
               "dir": "UNDER",
@@ -31895,7 +31909,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.2,
             "projSpread": {
               "fav": "Pittsburgh",
-              "num": -6.1
+              "num": -6.2
             },
             "projTotal": 53.2,
             "homeRiser": 0,
@@ -31928,7 +31942,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.2,
             "projSpread": {
               "fav": "Arizona",
-              "num": -16.8
+              "num": -16.9
             },
             "projTotal": 48.4,
             "homeRiser": 8,
@@ -31961,7 +31975,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.5,
             "projSpread": {
               "fav": "UNLV",
-              "num": -5.9
+              "num": -6.0
             },
             "projTotal": 51.6,
             "homeRiser": 0,
@@ -31994,7 +32008,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 57.2,
             "projSpread": {
               "fav": "Houston",
-              "num": -2.1
+              "num": -2.2
             },
             "projTotal": 56.6,
             "homeRiser": 19,
@@ -32057,7 +32071,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 60.0,
             "projSpread": {
               "fav": "Fresno State",
-              "num": -1.4
+              "num": -1.3
             },
             "projTotal": 43.5,
             "homeRiser": 3,
@@ -32116,7 +32130,7 @@ export const NCAAF_MODEL = {
             "spread": "+7.0",
             "modelPct": 56,
             "marketPct": 35,
-            "byPoints": 2.8
+            "byPoints": 2.9
           },
           {
             "dog": "Virginia",
@@ -32132,15 +32146,15 @@ export const NCAAF_MODEL = {
             "spread": "+2.5",
             "modelPct": 55,
             "marketPct": 44,
-            "byPoints": 2.3
+            "byPoints": 2.2
           },
           {
             "dog": "Massachusetts",
             "matchup": "at Bowling Green",
             "spread": "+3.8",
-            "modelPct": 52,
+            "modelPct": 51,
             "marketPct": 41,
-            "byPoints": 0.7
+            "byPoints": 0.6
           },
           {
             "dog": "Jacksonville State",
@@ -32156,7 +32170,7 @@ export const NCAAF_MODEL = {
             "spread": "+3.0",
             "modelPct": 51,
             "marketPct": 43,
-            "byPoints": 0.4
+            "byPoints": 0.5
           },
           {
             "dog": "UTSA",
@@ -32164,7 +32178,7 @@ export const NCAAF_MODEL = {
             "spread": "+1.2",
             "modelPct": 51,
             "marketPct": 47,
-            "byPoints": 0.4
+            "byPoints": 0.5
           },
           {
             "dog": "Missouri",
@@ -32172,7 +32186,7 @@ export const NCAAF_MODEL = {
             "spread": "+0.2",
             "modelPct": 51,
             "marketPct": 50,
-            "byPoints": 0.5
+            "byPoints": 0.6
           }
         ]
       },
@@ -32571,7 +32585,7 @@ export const NCAAF_MODEL = {
               "fav": "Tulsa",
               "num": -9.8
             },
-            "projTotal": 51.8,
+            "projTotal": 52.9,
             "homeRiser": 56,
             "awayRiser": 0,
             "pick": {
@@ -32604,14 +32618,17 @@ export const NCAAF_MODEL = {
               "fav": "North Texas",
               "num": -8.8
             },
-            "projTotal": 58.4,
+            "projTotal": 59.5,
             "homeRiser": 0,
             "awayRiser": 14,
             "pick": {
               "side": "Buffalo",
               "num": 13.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 56.5
+            },
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -32634,7 +32651,7 @@ export const NCAAF_MODEL = {
               "fav": "Fresno State",
               "num": -12.2
             },
-            "projTotal": 48.8,
+            "projTotal": 49.9,
             "homeRiser": 3,
             "awayRiser": 0,
             "pick": {
@@ -32667,7 +32684,7 @@ export const NCAAF_MODEL = {
               "fav": "Florida Atlantic",
               "num": -0.7
             },
-            "projTotal": 61.0,
+            "projTotal": 62.1,
             "homeRiser": 47,
             "awayRiser": 4,
             "pick": {
@@ -32693,23 +32710,23 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "Alabama",
-              "num": -17.5
+              "num": -13.8
             },
-            "marketTotal": 40.5,
+            "marketTotal": 56.2,
             "projSpread": {
               "fav": "Alabama",
-              "num": -26.8
+              "num": -25.3
             },
-            "projTotal": 50.3,
+            "projTotal": 51.4,
             "homeRiser": 8,
             "awayRiser": 0,
             "pick": {
               "side": "Alabama",
-              "num": -17.5
+              "num": -13.8
             },
             "totalLean": {
-              "dir": "OVER",
-              "num": 40.5
+              "dir": "UNDER",
+              "num": 56.2
             },
             "off": false,
             "rated": true,
@@ -32725,26 +32742,26 @@ export const NCAAF_MODEL = {
             "apHome": 10,
             "conf": "Big 12",
             "marketSpread": {
-              "fav": "Indiana",
-              "num": -1.5
+              "fav": "BYU",
+              "num": -7.5
             },
-            "marketTotal": 43.5,
+            "marketTotal": 65.5,
             "projSpread": {
               "fav": "Indiana",
               "num": -0.6
             },
-            "projTotal": 49.5,
+            "projTotal": 50.6,
             "homeRiser": 2,
             "awayRiser": 0,
             "pick": {
-              "side": "BYU",
-              "num": 1.5
+              "side": "Indiana",
+              "num": 7.5
             },
             "totalLean": {
-              "dir": "OVER",
-              "num": 43.5
+              "dir": "UNDER",
+              "num": 65.5
             },
-            "off": false,
+            "off": true,
             "rated": true,
             "crossDiv": false,
             "featured": true
@@ -32764,9 +32781,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 36.5,
             "projSpread": {
               "fav": "Tennessee",
-              "num": -7.2
+              "num": -7.1
             },
-            "projTotal": 54.7,
+            "projTotal": 55.8,
             "homeRiser": 13,
             "awayRiser": 0,
             "pick": {
@@ -32799,7 +32816,7 @@ export const NCAAF_MODEL = {
               "fav": "Texas",
               "num": -12.9
             },
-            "projTotal": 50.7,
+            "projTotal": 51.8,
             "homeRiser": 6,
             "awayRiser": 14,
             "pick": {
@@ -32829,7 +32846,7 @@ export const NCAAF_MODEL = {
               "fav": "South Dakota State",
               "num": -7.9
             },
-            "projTotal": 51.1,
+            "projTotal": 52.2,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -32862,7 +32879,7 @@ export const NCAAF_MODEL = {
               "fav": "Miami",
               "num": -7.0
             },
-            "projTotal": 46.6,
+            "projTotal": 47.7,
             "homeRiser": 1,
             "awayRiser": 0,
             "pick": {
@@ -32895,7 +32912,7 @@ export const NCAAF_MODEL = {
               "fav": "Montana State",
               "num": -15.1
             },
-            "projTotal": 51.1,
+            "projTotal": 52.2,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -32928,14 +32945,17 @@ export const NCAAF_MODEL = {
               "fav": "Middle Tennessee",
               "num": -0.9
             },
-            "projTotal": 53.3,
+            "projTotal": 54.4,
             "homeRiser": 15,
             "awayRiser": 15,
             "pick": {
               "side": "Middle Tennessee",
               "num": 6.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 51.5
+            },
             "off": true,
             "rated": true,
             "crossDiv": false,
@@ -32958,17 +32978,14 @@ export const NCAAF_MODEL = {
               "fav": "Texas State",
               "num": -7.9
             },
-            "projTotal": 52.7,
+            "projTotal": 53.8,
             "homeRiser": 8,
             "awayRiser": 4,
             "pick": {
               "side": "Western Michigan",
               "num": 13.5
             },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 55.5
-            },
+            "totalLean": null,
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -32989,9 +33006,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 55.5,
             "projSpread": {
               "fav": "Miami (OH)",
-              "num": -2.7
+              "num": -2.8
             },
-            "projTotal": 51.8,
+            "projTotal": 52.9,
             "homeRiser": 5,
             "awayRiser": 0,
             "pick": {
@@ -33024,7 +33041,7 @@ export const NCAAF_MODEL = {
               "fav": "Georgia Southern",
               "num": -7.3
             },
-            "projTotal": 50.3,
+            "projTotal": 51.4,
             "homeRiser": 45,
             "awayRiser": 0,
             "pick": {
@@ -33055,9 +33072,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 50.5,
             "projSpread": {
               "fav": "Washington",
-              "num": -10.2
+              "num": -10.1
             },
-            "projTotal": 49.1,
+            "projTotal": 50.2,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -33087,7 +33104,7 @@ export const NCAAF_MODEL = {
               "fav": "Louisiana",
               "num": -0.6
             },
-            "projTotal": 53.2,
+            "projTotal": 54.3,
             "homeRiser": 31,
             "awayRiser": 37,
             "pick": {
@@ -33120,7 +33137,7 @@ export const NCAAF_MODEL = {
               "fav": "UTSA",
               "num": -1.9
             },
-            "projTotal": 59.8,
+            "projTotal": 60.9,
             "homeRiser": 29,
             "awayRiser": 0,
             "pick": {
@@ -33146,23 +33163,23 @@ export const NCAAF_MODEL = {
             "conf": "Pac-12",
             "marketSpread": {
               "fav": "Oregon State",
-              "num": -2.5
+              "num": -1.5
             },
-            "marketTotal": 66.5,
+            "marketTotal": 64.5,
             "projSpread": {
               "fav": "Oregon State",
               "num": -12.1
             },
-            "projTotal": 46.7,
+            "projTotal": 47.7,
             "homeRiser": 58,
             "awayRiser": 4,
             "pick": {
               "side": "Oregon State",
-              "num": -2.5
+              "num": -1.5
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 66.5
+              "num": 64.5
             },
             "off": false,
             "rated": true,
@@ -33184,9 +33201,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 43.5,
             "projSpread": {
               "fav": "Liberty",
-              "num": -2.1
+              "num": -2.2
             },
-            "projTotal": 50.2,
+            "projTotal": 51.3,
             "homeRiser": 35,
             "awayRiser": 56,
             "pick": {
@@ -33219,7 +33236,7 @@ export const NCAAF_MODEL = {
               "fav": "Wyoming",
               "num": -1.8
             },
-            "projTotal": 43.8,
+            "projTotal": 44.9,
             "homeRiser": 0,
             "awayRiser": 21,
             "pick": {
@@ -33249,7 +33266,7 @@ export const NCAAF_MODEL = {
               "fav": "UNLV",
               "num": -4.3
             },
-            "projTotal": 50.6,
+            "projTotal": 51.7,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -33279,14 +33296,17 @@ export const NCAAF_MODEL = {
               "fav": "Northwestern",
               "num": -6.8
             },
-            "projTotal": 45.2,
+            "projTotal": 46.3,
             "homeRiser": 21,
             "awayRiser": 0,
             "pick": {
               "side": "Northwestern",
               "num": -2.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 43.5
+            },
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -33309,7 +33329,7 @@ export const NCAAF_MODEL = {
               "fav": "James Madison",
               "num": -11.4
             },
-            "projTotal": 54.9,
+            "projTotal": 56.0,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -33342,7 +33362,7 @@ export const NCAAF_MODEL = {
               "fav": "North Carolina",
               "num": -2.3
             },
-            "projTotal": 47.4,
+            "projTotal": 48.5,
             "homeRiser": 39,
             "awayRiser": 0,
             "pick": {
@@ -33372,7 +33392,7 @@ export const NCAAF_MODEL = {
               "fav": "Central Michigan",
               "num": -3.6
             },
-            "projTotal": 52.3,
+            "projTotal": 53.4,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -33403,9 +33423,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 41.5,
             "projSpread": {
               "fav": "UCF",
-              "num": -4.0
+              "num": -4.1
             },
-            "projTotal": 44.4,
+            "projTotal": 45.5,
             "homeRiser": 9,
             "awayRiser": 0,
             "pick": {
@@ -33438,7 +33458,7 @@ export const NCAAF_MODEL = {
               "fav": "Army",
               "num": -2.4
             },
-            "projTotal": 47.6,
+            "projTotal": 48.6,
             "homeRiser": 16,
             "awayRiser": 0,
             "pick": {
@@ -33466,9 +33486,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Arizona",
-              "num": -8.2
+              "num": -8.3
             },
-            "projTotal": 55.9,
+            "projTotal": 56.9,
             "homeRiser": 8,
             "awayRiser": 0,
             "pick": {
@@ -33499,16 +33519,19 @@ export const NCAAF_MODEL = {
             "marketTotal": 46.5,
             "projSpread": {
               "fav": "South Carolina",
-              "num": -14.9
+              "num": -14.8
             },
-            "projTotal": 47.6,
+            "projTotal": 48.7,
             "homeRiser": 7,
             "awayRiser": 0,
             "pick": {
               "side": "South Carolina",
               "num": -14.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 46.5
+            },
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -33531,7 +33554,7 @@ export const NCAAF_MODEL = {
               "fav": "Oklahoma State",
               "num": -8.0
             },
-            "projTotal": 47.2,
+            "projTotal": 48.3,
             "homeRiser": 0,
             "awayRiser": 74,
             "pick": {
@@ -33562,9 +33585,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 56.5,
             "projSpread": {
               "fav": "Oregon",
-              "num": -6.8
+              "num": -6.7
             },
-            "projTotal": 52.4,
+            "projTotal": 53.5,
             "homeRiser": 0,
             "awayRiser": 19,
             "pick": {
@@ -33595,19 +33618,16 @@ export const NCAAF_MODEL = {
             "marketTotal": 49.5,
             "projSpread": {
               "fav": "Louisville",
-              "num": -5.2
+              "num": -5.3
             },
-            "projTotal": 46.5,
+            "projTotal": 47.6,
             "homeRiser": 11,
             "awayRiser": 2,
             "pick": {
               "side": "Louisville",
               "num": 7.5
             },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 49.5
-            },
+            "totalLean": null,
             "off": true,
             "rated": true,
             "crossDiv": false,
@@ -33628,9 +33648,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 44.5,
             "projSpread": {
               "fav": "Penn State",
-              "num": -1.9
+              "num": -2.0
             },
-            "projTotal": 49.1,
+            "projTotal": 50.2,
             "homeRiser": 18,
             "awayRiser": 0,
             "pick": {
@@ -33661,9 +33681,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 47.5,
             "projSpread": {
               "fav": "Nebraska",
-              "num": -2.7
+              "num": -2.8
             },
-            "projTotal": 47.7,
+            "projTotal": 48.8,
             "homeRiser": 29,
             "awayRiser": 19,
             "pick": {
@@ -33693,7 +33713,7 @@ export const NCAAF_MODEL = {
               "fav": "UCLA",
               "num": -8.4
             },
-            "projTotal": 50.9,
+            "projTotal": 52.0,
             "homeRiser": 51,
             "awayRiser": 0,
             "pick": {
@@ -33724,9 +33744,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 61.5,
             "projSpread": {
               "fav": "Ole Miss",
-              "num": -2.7
+              "num": -2.6
             },
-            "projTotal": 57.0,
+            "projTotal": 58.1,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -33757,9 +33777,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 41.5,
             "projSpread": {
               "fav": "Missouri",
-              "num": -1.6
+              "num": -1.5
             },
-            "projTotal": 54.6,
+            "projTotal": 55.7,
             "homeRiser": 0,
             "awayRiser": 23,
             "pick": {
@@ -33790,9 +33810,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 37.5,
             "projSpread": {
               "fav": "Wisconsin",
-              "num": -1.5
+              "num": -1.6
             },
-            "projTotal": 38.4,
+            "projTotal": 39.5,
             "homeRiser": 35,
             "awayRiser": 0,
             "pick": {
@@ -33822,7 +33842,7 @@ export const NCAAF_MODEL = {
               "fav": "Memphis",
               "num": -4.1
             },
-            "projTotal": 51.6,
+            "projTotal": 52.7,
             "homeRiser": 7,
             "awayRiser": 6,
             "pick": {
@@ -33855,7 +33875,7 @@ export const NCAAF_MODEL = {
               "fav": "North Dakota State",
               "num": -11.0
             },
-            "projTotal": 48.5,
+            "projTotal": 49.6,
             "homeRiser": 0,
             "awayRiser": 0,
             "pick": {
@@ -33886,9 +33906,9 @@ export const NCAAF_MODEL = {
             "marketTotal": 52.5,
             "projSpread": {
               "fav": "LSU",
-              "num": -18.4
+              "num": -18.3
             },
-            "projTotal": 43.2,
+            "projTotal": 44.3,
             "homeRiser": 17,
             "awayRiser": 0,
             "pick": {
@@ -33912,7 +33932,7 @@ export const NCAAF_MODEL = {
             "spread": "+7.5",
             "modelPct": 62,
             "marketPct": 34,
-            "byPoints": 5.2
+            "byPoints": 5.3
           },
           {
             "dog": "UTSA",
@@ -33929,6 +33949,14 @@ export const NCAAF_MODEL = {
             "modelPct": 67,
             "marketPct": 44,
             "byPoints": 8.0
+          },
+          {
+            "dog": "Indiana",
+            "matchup": "at BYU",
+            "spread": "+7.5",
+            "modelPct": 51,
+            "marketPct": 34,
+            "byPoints": 0.6
           },
           {
             "dog": "Middle Tennessee",
@@ -33952,7 +33980,7 @@ export const NCAAF_MODEL = {
             "spread": "+3.5",
             "modelPct": 56,
             "marketPct": 42,
-            "byPoints": 2.7
+            "byPoints": 2.8
           },
           {
             "dog": "Nebraska",
@@ -33960,7 +33988,15 @@ export const NCAAF_MODEL = {
             "spread": "+2.5",
             "modelPct": 56,
             "marketPct": 44,
-            "byPoints": 2.7
+            "byPoints": 2.8
+          },
+          {
+            "dog": "Wisconsin",
+            "matchup": "vs Oklahoma",
+            "spread": "+3.5",
+            "modelPct": 54,
+            "marketPct": 42,
+            "byPoints": 1.6
           },
           {
             "dog": "Army",
@@ -33971,20 +34007,12 @@ export const NCAAF_MODEL = {
             "byPoints": 2.4
           },
           {
-            "dog": "Wisconsin",
-            "matchup": "vs Oklahoma",
-            "spread": "+3.5",
-            "modelPct": 53,
-            "marketPct": 42,
-            "byPoints": 1.5
-          },
-          {
             "dog": "Penn State",
             "matchup": "at Kentucky",
             "spread": "+2.5",
-            "modelPct": 54,
+            "modelPct": 55,
             "marketPct": 44,
-            "byPoints": 1.9
+            "byPoints": 2.0
           },
           {
             "dog": "Ole Miss",
@@ -33992,7 +34020,7 @@ export const NCAAF_MODEL = {
             "spread": "+1.5",
             "modelPct": 56,
             "marketPct": 47,
-            "byPoints": 2.7
+            "byPoints": 2.6
           },
           {
             "dog": "Florida Atlantic",
