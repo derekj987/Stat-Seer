@@ -1632,7 +1632,7 @@ export const NCAAF_MODEL = {
           "fav": "Georgia Southern",
           "num": -10.5
         },
-        "marketTotal": 54.5,
+        "marketTotal": 53.5,
         "projSpread": {
           "fav": "Georgia Southern",
           "num": -7.4
@@ -1646,7 +1646,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 54.5
+          "num": 53.5
         },
         "off": false,
         "rated": true,
@@ -2496,7 +2496,7 @@ export const NCAAF_MODEL = {
           "fav": "Texas",
           "num": -3.5
         },
-        "marketTotal": 51.5,
+        "marketTotal": 50.5,
         "projSpread": {
           "fav": "Texas",
           "num": -1.9
@@ -2508,10 +2508,7 @@ export const NCAAF_MODEL = {
           "side": "Wake Forest",
           "num": 3.5
         },
-        "totalLean": {
-          "dir": "UNDER",
-          "num": 51.5
-        },
+        "totalLean": null,
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -33022,7 +33019,7 @@ export const NCAAF_MODEL = {
               "fav": "Georgia Southern",
               "num": -10.5
             },
-            "marketTotal": 54.5,
+            "marketTotal": 53.5,
             "projSpread": {
               "fav": "Georgia Southern",
               "num": -7.4
@@ -33036,7 +33033,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 54.5
+              "num": 53.5
             },
             "off": false,
             "rated": true,
@@ -33886,7 +33883,7 @@ export const NCAAF_MODEL = {
               "fav": "Texas",
               "num": -3.5
             },
-            "marketTotal": 51.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "Texas",
               "num": -1.9
@@ -33898,10 +33895,7 @@ export const NCAAF_MODEL = {
               "side": "Wake Forest",
               "num": 3.5
             },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 51.5
-            },
+            "totalLean": null,
             "off": false,
             "rated": true,
             "crossDiv": false,
