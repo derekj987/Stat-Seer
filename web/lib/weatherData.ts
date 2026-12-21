@@ -7,8 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 15;
-export const WEATHER_UPDATED = "2026-12-21T01:00Z";
+export const WEATHER_UPDATED = "2026-12-21T08:45Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "b34897a0368d570291d44e176c0c2331", "game": "DET @ MIN", "home": "MIN", "away": "DET", "commence": "2026-12-21T01:20:00+00:00", "neutral": false, "venue": "U.S. Bank Stadium", "city": "Minneapolis", "state": "MN", "roof": "dome", "indoor": true, "status": "indoor", "tempF": null, "windMph": null, "gustMph": null, "precipPct": null, "conditions": null, "windFlag": false},
-  {"eventId": "b2759105c27a25289ea1938f290c50fd", "game": "NE @ KC", "home": "KC", "away": "NE", "commence": "2026-12-22T01:15:00+00:00", "neutral": false, "venue": "Arrowhead Stadium", "city": "Kansas City", "state": "MO", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 56, "windMph": 20, "gustMph": 40, "precipPct": 0, "conditions": "Overcast", "windFlag": true},
+  {"eventId": "b2759105c27a25289ea1938f290c50fd", "game": "NE @ KC", "home": "KC", "away": "NE", "commence": "2026-12-22T01:15:00+00:00", "neutral": false, "venue": "Arrowhead Stadium", "city": "Kansas City", "state": "MO", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 55, "windMph": 21, "gustMph": 42, "precipPct": 0, "conditions": "Overcast", "windFlag": true},
 ];
