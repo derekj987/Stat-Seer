@@ -1534,9 +1534,9 @@ export const NCAAF_MODEL = {
         "conf": "Conference USA",
         "marketSpread": {
           "fav": "App State",
-          "num": -6.5
+          "num": -7.5
         },
-        "marketTotal": 51.5,
+        "marketTotal": 50.5,
         "projSpread": {
           "fav": "Middle Tennessee",
           "num": -1.1
@@ -1546,9 +1546,12 @@ export const NCAAF_MODEL = {
         "awayRiser": 15,
         "pick": {
           "side": "Middle Tennessee",
-          "num": 6.5
+          "num": 7.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "OVER",
+          "num": 50.5
+        },
         "off": true,
         "rated": true,
         "crossDiv": false,
@@ -1566,7 +1569,7 @@ export const NCAAF_MODEL = {
           "fav": "Texas State",
           "num": -13.5
         },
-        "marketTotal": 55.5,
+        "marketTotal": 56.5,
         "projSpread": {
           "fav": "Texas State",
           "num": -8.0
@@ -1580,7 +1583,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 55.5
+          "num": 56.5
         },
         "off": false,
         "rated": true,
@@ -2702,9 +2705,9 @@ export const NCAAF_MODEL = {
       {
         "dog": "Middle Tennessee",
         "matchup": "vs App State",
-        "spread": "+6.5",
+        "spread": "+7.5",
         "modelPct": 52,
-        "marketPct": 36,
+        "marketPct": 34,
         "byPoints": 1.1
       },
       {
@@ -32909,9 +32912,9 @@ export const NCAAF_MODEL = {
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "App State",
-              "num": -6.5
+              "num": -7.5
             },
-            "marketTotal": 51.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "Middle Tennessee",
               "num": -1.1
@@ -32921,9 +32924,12 @@ export const NCAAF_MODEL = {
             "awayRiser": 15,
             "pick": {
               "side": "Middle Tennessee",
-              "num": 6.5
+              "num": 7.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 50.5
+            },
             "off": true,
             "rated": true,
             "crossDiv": false,
@@ -32941,7 +32947,7 @@ export const NCAAF_MODEL = {
               "fav": "Texas State",
               "num": -13.5
             },
-            "marketTotal": 55.5,
+            "marketTotal": 56.5,
             "projSpread": {
               "fav": "Texas State",
               "num": -8.0
@@ -32955,7 +32961,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 55.5
+              "num": 56.5
             },
             "off": false,
             "rated": true,
@@ -34077,9 +34083,9 @@ export const NCAAF_MODEL = {
           {
             "dog": "Middle Tennessee",
             "matchup": "vs App State",
-            "spread": "+6.5",
+            "spread": "+7.5",
             "modelPct": 52,
-            "marketPct": 36,
+            "marketPct": 34,
             "byPoints": 1.1
           },
           {
