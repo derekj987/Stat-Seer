@@ -2464,7 +2464,7 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "Georgia",
-          "num": -17.5
+          "num": -16.5
         },
         "marketTotal": 49.5,
         "projSpread": {
@@ -2476,7 +2476,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 2,
         "pick": {
           "side": "BYU",
-          "num": 17.5
+          "num": 16.5
         },
         "totalLean": null,
         "off": false,
@@ -33839,7 +33839,7 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "Georgia",
-              "num": -17.5
+              "num": -16.5
             },
             "marketTotal": 49.5,
             "projSpread": {
@@ -33851,7 +33851,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 2,
             "pick": {
               "side": "BYU",
-              "num": 17.5
+              "num": 16.5
             },
             "totalLean": null,
             "off": false,
