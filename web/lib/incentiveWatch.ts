@@ -21,7 +21,7 @@ export const INCENTIVE_WATCH: IncentiveWatch[] = [
   { player: "DJ Wonnum", team: "LIONS", amount: "$250,000", requirement: "10 sacks + playoffs", currently: "9 sacks", needed: "1 sack + DET win + GB loss", pct: 90 },
   { player: "Kenneth Walker", team: "CHIEFS", amount: "$200,000", requirement: "1,350 scrimmage yards", currently: "1,219 scrimmage yards", needed: "131 scrimmage yards", pct: 90 },
   { player: "Isaiah Likely", team: "GIANTS", amount: "$250,000", requirement: "80 receptions", currently: "71 receptions", needed: "9 receptions", pct: 89 },
-  { player: "Tony Pollard", team: "TITANS", amount: "$200,000", requirement: "1,100 rushing yards", currently: "980 rushing yards", needed: "102 rushing yards", pct: 89 },
+  { player: "Tony Pollard", team: "TITANS", amount: "$200,000", requirement: "1,100 rushing yards", currently: "980 rushing yards", needed: "120 rushing yards", pct: 89 },
   { player: "Jonathan Taylor", team: "COLTS", amount: "$375,000", requirement: "1,500 scrimmage yards", currently: "1,320 scrimmage yards", needed: "180 scrimmage yards", pct: 88 },
   { player: "Justice Hill", team: "RAVENS", amount: "$250,000", requirement: "500 rushing yards", currently: "438 rushing yards", needed: "62 rushing yards", pct: 88 },
   { player: "Hunter Henry", team: "PATRIOTS", amount: "$400,000", requirement: "50 receptions", currently: "44 receptions", needed: "6 receptions", pct: 88 },
