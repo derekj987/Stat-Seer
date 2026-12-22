@@ -7,7 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 15;
-export const WEATHER_UPDATED = "2026-12-21T16:45Z";
+export const WEATHER_UPDATED = "2026-12-22T00:50Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "b2759105c27a25289ea1938f290c50fd", "game": "NE @ KC", "home": "KC", "away": "NE", "commence": "2026-12-22T01:15:00+00:00", "neutral": false, "venue": "Arrowhead Stadium", "city": "Kansas City", "state": "MO", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 56, "windMph": 22, "gustMph": 43, "precipPct": 0, "conditions": "Mostly clear", "windFlag": true},
+  {"eventId": "b2759105c27a25289ea1938f290c50fd", "game": "NE @ KC", "home": "KC", "away": "NE", "commence": "2026-12-22T01:15:00+00:00", "neutral": false, "venue": "Arrowhead Stadium", "city": "Kansas City", "state": "MO", "roof": "outdoor", "indoor": false, "status": "ok", "tempF": 56, "windMph": 20, "gustMph": 40, "precipPct": 0, "conditions": "Clear", "windFlag": true},
 ];
