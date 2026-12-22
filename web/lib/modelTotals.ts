@@ -5,7 +5,7 @@
 // It does NOT beat the closing total — over 2,111 games the over/under record against the
 // close is a coin flip at every setting — so the board shows the number beside the
 // market's and no longer calls a side. See docs/EMPIRICAL_REFERENCE.md §3.
-// 223 games of 2026 folded in at generation time; regenerate weekly.
+// 224 games of 2026 folded in at generation time; regenerate weekly.
 export const MODEL_TOTALS: Record<string, number> = {
   "1-ARI-LAC": 45.7,
   "1-ATL-PIT": 45.4,
@@ -241,7 +241,7 @@ export const MODEL_TOTALS: Record<string, number> = {
   "16-JAX-DAL": 50.3,
   "16-LA-SEA": 44.2,
   "16-LAC-MIA": 43.9,
-  "16-NE-NYJ": 45.7,
+  "16-NE-NYJ": 45.6,
   "16-NYG-DET": 48.4,
   "16-SF-KC": 45.5,
   "16-TB-ATL": 45.3,
@@ -267,11 +267,11 @@ export const MODEL_TOTALS: Record<string, number> = {
   "18-CHI-MIN": 44.0,
   "18-CLE-CIN": 45.2,
   "18-DAL-WAS": 50.8,
-  "18-DET-GB": 48.2,
+  "18-DET-GB": 48.1,
   "18-JAX-IND": 46.0,
   "18-LAC-DEN": 44.5,
-  "18-LV-KC": 45.4,
-  "18-MIA-NE": 44.6,
+  "18-LV-KC": 45.5,
+  "18-MIA-NE": 44.5,
   "18-NYJ-BUF": 48.0,
   "18-PHI-NYG": 45.4,
   "18-PIT-BAL": 44.8,
