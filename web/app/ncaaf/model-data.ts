@@ -1728,7 +1728,7 @@ export const NCAAF_MODEL = {
           "fav": "Air Force",
           "num": -9.5
         },
-        "marketTotal": 54.5,
+        "marketTotal": 53.5,
         "projSpread": {
           "fav": "UTSA",
           "num": -2.1
@@ -1742,7 +1742,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 54.5
+          "num": 53.5
         },
         "off": true,
         "rated": true,
@@ -1794,7 +1794,7 @@ export const NCAAF_MODEL = {
           "fav": "Liberty",
           "num": -3.5
         },
-        "marketTotal": 44.5,
+        "marketTotal": 45.5,
         "projSpread": {
           "fav": "Liberty",
           "num": -1.8
@@ -1808,7 +1808,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 44.5
+          "num": 45.5
         },
         "off": false,
         "rated": true,
@@ -1890,7 +1890,7 @@ export const NCAAF_MODEL = {
           "fav": "Northwestern",
           "num": -2.5
         },
-        "marketTotal": 43.5,
+        "marketTotal": 42.5,
         "projSpread": {
           "fav": "Northwestern",
           "num": -6.9
@@ -1902,7 +1902,10 @@ export const NCAAF_MODEL = {
           "side": "Northwestern",
           "num": -2.5
         },
-        "totalLean": null,
+        "totalLean": {
+          "dir": "OVER",
+          "num": 42.5
+        },
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -2241,7 +2244,7 @@ export const NCAAF_MODEL = {
           "fav": "Kentucky",
           "num": -3.5
         },
-        "marketTotal": 44.5,
+        "marketTotal": 45.5,
         "projSpread": {
           "fav": "Penn State",
           "num": -2.0
@@ -2255,7 +2258,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 44.5
+          "num": 45.5
         },
         "off": true,
         "rated": true,
@@ -2560,7 +2563,7 @@ export const NCAAF_MODEL = {
         "conf": "Conference USA",
         "marketSpread": {
           "fav": "Memphis",
-          "num": -7.5
+          "num": -8.5
         },
         "marketTotal": 55.5,
         "projSpread": {
@@ -2572,7 +2575,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 6,
         "pick": {
           "side": "Louisiana Tech",
-          "num": 7.5
+          "num": 8.5
         },
         "totalLean": {
           "dir": "UNDER",
@@ -2659,7 +2662,7 @@ export const NCAAF_MODEL = {
         "conf": "Other",
         "marketSpread": {
           "fav": "South Dakota State",
-          "num": -2.5
+          "num": -1.5
         },
         "marketTotal": 51.5,
         "projSpread": {
@@ -2671,7 +2674,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Montana State",
-          "num": 2.5
+          "num": 1.5
         },
         "totalLean": null,
         "off": true,
@@ -33112,7 +33115,7 @@ export const NCAAF_MODEL = {
               "fav": "Air Force",
               "num": -9.5
             },
-            "marketTotal": 54.5,
+            "marketTotal": 53.5,
             "projSpread": {
               "fav": "UTSA",
               "num": -2.1
@@ -33126,7 +33129,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 54.5
+              "num": 53.5
             },
             "off": true,
             "rated": true,
@@ -33178,7 +33181,7 @@ export const NCAAF_MODEL = {
               "fav": "Liberty",
               "num": -3.5
             },
-            "marketTotal": 44.5,
+            "marketTotal": 45.5,
             "projSpread": {
               "fav": "Liberty",
               "num": -1.8
@@ -33192,7 +33195,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 44.5
+              "num": 45.5
             },
             "off": false,
             "rated": true,
@@ -33274,7 +33277,7 @@ export const NCAAF_MODEL = {
               "fav": "Northwestern",
               "num": -2.5
             },
-            "marketTotal": 43.5,
+            "marketTotal": 42.5,
             "projSpread": {
               "fav": "Northwestern",
               "num": -6.9
@@ -33286,7 +33289,10 @@ export const NCAAF_MODEL = {
               "side": "Northwestern",
               "num": -2.5
             },
-            "totalLean": null,
+            "totalLean": {
+              "dir": "OVER",
+              "num": 42.5
+            },
             "off": false,
             "rated": true,
             "crossDiv": false,
@@ -33625,7 +33631,7 @@ export const NCAAF_MODEL = {
               "fav": "Kentucky",
               "num": -3.5
             },
-            "marketTotal": 44.5,
+            "marketTotal": 45.5,
             "projSpread": {
               "fav": "Penn State",
               "num": -2.0
@@ -33639,7 +33645,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 44.5
+              "num": 45.5
             },
             "off": true,
             "rated": true,
@@ -33944,7 +33950,7 @@ export const NCAAF_MODEL = {
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Memphis",
-              "num": -7.5
+              "num": -8.5
             },
             "marketTotal": 55.5,
             "projSpread": {
@@ -33956,7 +33962,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 6,
             "pick": {
               "side": "Louisiana Tech",
-              "num": 7.5
+              "num": 8.5
             },
             "totalLean": {
               "dir": "UNDER",
@@ -34043,7 +34049,7 @@ export const NCAAF_MODEL = {
             "conf": "Other",
             "marketSpread": {
               "fav": "South Dakota State",
-              "num": -2.5
+              "num": -1.5
             },
             "marketTotal": 51.5,
             "projSpread": {
@@ -34055,7 +34061,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Montana State",
-              "num": 2.5
+              "num": 1.5
             },
             "totalLean": null,
             "off": true,
