@@ -1923,7 +1923,7 @@ export const NCAAF_MODEL = {
           "fav": "James Madison",
           "num": -5.5
         },
-        "marketTotal": 51.5,
+        "marketTotal": 50.5,
         "projSpread": {
           "fav": "James Madison",
           "num": -11.0
@@ -1937,7 +1937,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 51.5
+          "num": 50.5
         },
         "off": false,
         "rated": true,
@@ -1986,7 +1986,7 @@ export const NCAAF_MODEL = {
           "fav": "Marshall",
           "num": -3.5
         },
-        "marketTotal": 45.5,
+        "marketTotal": 44.5,
         "projSpread": {
           "fav": "Central Michigan",
           "num": -3.5
@@ -2000,7 +2000,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "OVER",
-          "num": 45.5
+          "num": 44.5
         },
         "off": true,
         "rated": true,
@@ -2277,7 +2277,7 @@ export const NCAAF_MODEL = {
           "fav": "Miami",
           "num": -1.5
         },
-        "marketTotal": 60.5,
+        "marketTotal": 59.5,
         "projSpread": {
           "fav": "Utah",
           "num": -0.3
@@ -2291,7 +2291,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 60.5
+          "num": 59.5
         },
         "off": true,
         "rated": true,
@@ -33278,7 +33278,7 @@ export const NCAAF_MODEL = {
               "fav": "James Madison",
               "num": -5.5
             },
-            "marketTotal": 51.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "James Madison",
               "num": -11.0
@@ -33292,7 +33292,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 51.5
+              "num": 50.5
             },
             "off": false,
             "rated": true,
@@ -33341,7 +33341,7 @@ export const NCAAF_MODEL = {
               "fav": "Marshall",
               "num": -3.5
             },
-            "marketTotal": 45.5,
+            "marketTotal": 44.5,
             "projSpread": {
               "fav": "Central Michigan",
               "num": -3.5
@@ -33355,7 +33355,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "OVER",
-              "num": 45.5
+              "num": 44.5
             },
             "off": true,
             "rated": true,
@@ -33632,7 +33632,7 @@ export const NCAAF_MODEL = {
               "fav": "Miami",
               "num": -1.5
             },
-            "marketTotal": 60.5,
+            "marketTotal": 59.5,
             "projSpread": {
               "fav": "Utah",
               "num": -0.3
@@ -33646,7 +33646,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 60.5
+              "num": 59.5
             },
             "off": true,
             "rated": true,
