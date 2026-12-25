@@ -9,7 +9,7 @@
 // the ACTUAL MARGIN, which is a different and weaker claim: beating a naive baseline
 // says the rating carries information, beating the market says it carries information
 // the market has not already priced. /nba/model says so on its face.
-// Generated 2026-12-24T07:38:31+00:00
+// Generated 2026-12-25T07:37:57+00:00
 
 export interface NbaModelGame {
   commence: string; away: string; home: string; awayName: string; homeName: string;
@@ -79,4 +79,10 @@ export const NBA_MODEL: NbaModelGame[] = [
   {"commence": "2027-01-01T01:00Z", "away": "LAL", "home": "NO", "awayName": "Los Angeles Lakers", "homeName": "New Orleans Pelicans", "margin": -7.3, "favored": "LAL", "spread": "LAL -7.3", "total": 235.6},
   {"commence": "2027-01-01T01:00Z", "away": "MIA", "home": "OKC", "awayName": "Miami Heat", "homeName": "Oklahoma City Thunder", "margin": 6.0, "favored": "OKC", "spread": "OKC -6.0", "total": 234.7},
   {"commence": "2027-01-01T02:00Z", "away": "NY", "home": "PHX", "awayName": "New York Knicks", "homeName": "Phoenix Suns", "margin": -2.0, "favored": "NY", "spread": "NY -2.0", "total": 217.8},
+  {"commence": "2027-01-01T22:00Z", "away": "SA", "home": "WSH", "awayName": "San Antonio Spurs", "homeName": "Washington Wizards", "margin": -15.0, "favored": "SA", "spread": "SA -15.0", "total": 224.3},
+  {"commence": "2027-01-02T00:30Z", "away": "ORL", "home": "DET", "awayName": "Orlando Magic", "homeName": "Detroit Pistons", "margin": 6.6, "favored": "DET", "spread": "DET -6.6", "total": 217.5},
+  {"commence": "2027-01-02T00:30Z", "away": "LAC", "home": "TOR", "awayName": "LA Clippers", "homeName": "Toronto Raptors", "margin": 4.6, "favored": "TOR", "spread": "TOR -4.6", "total": 222.6},
+  {"commence": "2027-01-02T01:00Z", "away": "PHI", "home": "MIL", "awayName": "Philadelphia 76ers", "homeName": "Milwaukee Bucks", "margin": -5.4, "favored": "PHI", "spread": "PHI -5.4", "total": 227.4},
+  {"commence": "2027-01-02T01:30Z", "away": "DAL", "home": "HOU", "awayName": "Dallas Mavericks", "homeName": "Houston Rockets", "margin": 9.6, "favored": "HOU", "spread": "HOU -9.6", "total": 228.4},
+  {"commence": "2027-01-02T02:30Z", "away": "BOS", "home": "UTAH", "awayName": "Boston Celtics", "homeName": "Utah Jazz", "margin": -12.6, "favored": "BOS", "spread": "BOS -12.6", "total": 224.5},
 ];
