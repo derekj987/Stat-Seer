@@ -4,7 +4,7 @@
 //
 // Resolution lives in lib/nhlTeamTag.ts, NOT here — a helper added to a generated file is
 // wiped by the next refresh, which has taken this project's build down before.
-// Generated 2026-12-24T11:52:02+00:00 — 32 clubs, 796 players.
+// Generated 2026-12-26T11:52:21+00:00 — 32 clubs, 798 players.
 
 /** Team name as the ODDS FEED spells it, keyed on letters+digits only, to its abbreviation.
  *  The key form matters: the feed writes 'St Louis Blues', the NHL writes 'St. Louis Blues'. */
@@ -111,6 +111,6 @@ export const NHL_ROSTER: Record<string, string[]> = {
   "UTA": ["anders lee", "andrew peeke", "barrett hayton", "clayton keller", "dmitri simashev", "dylan guenther", "jack mcbain", "john marino", "kailer yamamoto", "karel vejmelka", "kevin stenlund", "lawson crouse", "liam obrien", "logan cooley", "mackenzie weegar", "maveric lamoureux", "michael carcone", "mikhail sergachev", "nate schmidt", "nick desimone", "nick schmaltz", "sebastian cossa", "vincent trocheck", "yegor borikov", "zac jones"],
   "VAN": ["arshdeep bains", "brendan gallagher", "brock boeser", "cameron crotty", "chase wouters", "cole reinhardt", "drew oconnor", "elias pettersson", "filip chytil", "filip hronek", "guillaume brisebois", "jacob quillan", "jake debrusk", "jamie oleksiak", "jonathan lekkerimaki", "kevin lankinen", "kirill kudryavtsev", "leevi merilainen", "liam ohgren", "linus karlsson", "luke schenn", "marco rossi", "paul cotter", "thatcher demko", "tom willander", "ty mueller", "zeev buium"],
   "VGK": ["adin hill", "braeden bowman", "brayden mcnabb", "brett howden", "carter hart", "dylan coghlan", "ivan barbashev", "jack eichel", "jeremy lauzon", "jonas rondbjerg", "marc gatcomb", "mark stone", "mitch marner", "nic dowd", "noah hanifin", "parker wotherspoon", "raphael lavoie", "rasmus andersson", "shea theodore", "tomas hertl", "trevor connelly", "victor olofsson", "william karlsson"],
-  "WPG": ["adam lowry", "alex iafallo", "cole koepke", "cole perfetti", "dawson mercer", "domenic divincentiis", "dylan demelo", "dylan samberg", "elias salomonsson", "gabriel vilardi", "haydn fleury", "henry thrun", "isak rosen", "josh morrissey", "kyle connor", "mario ferraro", "mark scheifele", "morgan barron", "neal pionk", "nico daws", "stuart skinner", "viggo bjorck", "vladislav namestnikov"],
+  "WPG": ["adam lowry", "alex iafallo", "cole koepke", "cole perfetti", "dawson mercer", "domenic divincentiis", "dylan demelo", "dylan samberg", "elias salomonsson", "gabriel vilardi", "haydn fleury", "henry thrun", "isak rosen", "josh morrissey", "kyle connor", "mario ferraro", "mark scheifele", "morgan barron", "neal pionk", "nico daws", "noah gregor", "stuart skinner", "tyrel bauer", "viggo bjorck", "vladislav namestnikov"],
   "WSH": ["alex ovechkin", "alex tuch", "aliaksei protas", "anthony beauvillier", "boone jenner", "charlie lindgren", "cole hutson", "dylan strome", "ethen frank", "ilya protas", "ivan miroshnichenko", "jack st ivany", "jakob chychrun", "jordan kyrou", "justin sourdif", "logan thompson", "martin fehervary", "matt roy", "pierre luc dubois", "rasmus sandin", "ryan leonard", "timothy liljegren", "tom wilson", "vincent desharnais"],
 };
