@@ -4,7 +4,7 @@
 //
 // Resolution lives in lib/nbaTeamTag.ts, NOT here — a helper added to a generated file is
 // wiped by the next refresh, which has taken this project's build down before.
-// Generated 2026-12-21T11:55:39+00:00 — 30 teams, 530 players.
+// Generated 2026-12-26T11:55:34+00:00 — 30 teams, 529 players.
 
 /** Team name as the ODDS FEED spells it, keyed on letters+digits only, to its
  *  abbreviation. Keyed rather than literal so a feed that writes 'LA Clippers' for
@@ -95,7 +95,7 @@ export const NBA_ROSTER: Record<string, string[]> = {
   "LAL": ["adou thiero", "ak okereke", "arthur kaluma", "austin reaves", "bronny james", "cameron carr", "carson cooper", "chris manon", "collin sexton", "jaden hardy", "jake laravia", "jarred vanderbilt", "kevon looney", "luka doncic", "matisse thybulle", "quentin grimes", "sandro mamukelashvili", "walker kessler", "ziaire williams"],
   "MEM": ["cam spencer", "cameron boozer", "cedric coward", "gg jackson", "isaiah stewart", "jahmai mashack", "javon small", "jaylen wells", "jerami grant", "karim lopez", "kris murray", "lawson lovering", "olivier maxence prosper", "quinten post", "richie saunders", "scotty pippen", "taylor hendricks", "ty jerome", "zach edey"],
   "MIA": ["andrew wiggins", "bam adebayo", "bobby portis", "davion mitchell", "dru smith", "giannis antetokounmpo", "keshad johnson", "klay thompson", "myron gardner", "nick richards", "nikola jovic", "pelle larsson", "ryan conwell", "simone fontecchio", "tim hardaway", "tre donaldson", "vladislav goldin"],
-  "MIL": ["aj green", "bogoljub markovic", "brayden burries", "caris levert", "cormac ryan", "gary trent", "jaime jaquez", "jericho sims", "kam jones", "kasparas jakucionis", "kelel ware", "kyle kuzma", "myles turner", "nate ament", "ousmane dieng", "pete nance", "ryan rollins", "tyler herro"],
+  "MIL": ["aj green", "bogoljub markovic", "brayden burries", "caris levert", "cormac ryan", "jaime jaquez", "jericho sims", "kam jones", "kasparas jakucionis", "kelel ware", "kyle kuzma", "myles turner", "nate ament", "ousmane dieng", "pete nance", "ryan rollins", "tyler herro"],
   "MIN": ["anthony edwards", "ayo dosunmu", "bones hyland", "cody williams", "donte divincenzo", "isaiah evans", "jaden mcdaniels", "jaylen clark", "joan beringer", "johni broome", "jonathan kuminga", "lamelo ball", "rocco zikarsky", "rudy gobert", "terrence shannon", "trey lyles", "zyon pullin"],
   "NO": ["aj johnson", "bennedict mathurin", "bryce mcgowens", "deandre jordan", "derik queen", "herbert jones", "jalen green", "jaron pierre", "jeremiah fears", "julian reese", "karlo matkovic", "malik dia", "michael porter", "saddiq bey", "terance mann", "trendon watford", "yves missi", "zion williamson"],
   "NY": ["andre drummond", "dalton knecht", "jaden akins", "jalen brunson", "james wiseman", "jordan clarkson", "jose alvarado", "josh hart", "karl anthony towns", "landry shamet", "mikal bridges", "miles mcbride", "mohamed diawara", "og anunoby", "pacome dadiet", "tyler kolek", "tyler nickel"],
