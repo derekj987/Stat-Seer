@@ -1921,7 +1921,7 @@ export const NCAAF_MODEL = {
         "conf": "ACC",
         "marketSpread": {
           "fav": "James Madison",
-          "num": -5.5
+          "num": -7.5
         },
         "marketTotal": 50.5,
         "projSpread": {
@@ -1933,7 +1933,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "James Madison",
-          "num": -5.5
+          "num": -7.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -33273,7 +33273,7 @@ export const NCAAF_MODEL = {
             "conf": "ACC",
             "marketSpread": {
               "fav": "James Madison",
-              "num": -5.5
+              "num": -7.5
             },
             "marketTotal": 50.5,
             "projSpread": {
@@ -33285,7 +33285,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "James Madison",
-              "num": -5.5
+              "num": -7.5
             },
             "totalLean": {
               "dir": "OVER",
