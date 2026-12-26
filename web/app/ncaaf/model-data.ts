@@ -2502,7 +2502,7 @@ export const NCAAF_MODEL = {
           "fav": "Texas",
           "num": -3.5
         },
-        "marketTotal": 51.5,
+        "marketTotal": 50.5,
         "projSpread": {
           "fav": "Texas",
           "num": -1.3
@@ -2514,10 +2514,7 @@ export const NCAAF_MODEL = {
           "side": "Wake Forest",
           "num": 3.5
         },
-        "totalLean": {
-          "dir": "UNDER",
-          "num": 51.5
-        },
+        "totalLean": null,
         "off": false,
         "rated": true,
         "crossDiv": false,
@@ -33857,7 +33854,7 @@ export const NCAAF_MODEL = {
               "fav": "Texas",
               "num": -3.5
             },
-            "marketTotal": 51.5,
+            "marketTotal": 50.5,
             "projSpread": {
               "fav": "Texas",
               "num": -1.3
@@ -33869,10 +33866,7 @@ export const NCAAF_MODEL = {
               "side": "Wake Forest",
               "num": 3.5
             },
-            "totalLean": {
-              "dir": "UNDER",
-              "num": 51.5
-            },
+            "totalLean": null,
             "off": false,
             "rated": true,
             "crossDiv": false,
