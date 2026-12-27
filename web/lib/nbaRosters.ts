@@ -4,7 +4,7 @@
 //
 // Resolution lives in lib/nbaTeamTag.ts, NOT here — a helper added to a generated file is
 // wiped by the next refresh, which has taken this project's build down before.
-// Generated 2026-12-26T11:55:34+00:00 — 30 teams, 529 players.
+// Generated 2026-12-27T11:55:58+00:00 — 30 teams, 530 players.
 
 /** Team name as the ODDS FEED spells it, keyed on letters+digits only, to its
  *  abbreviation. Keyed rather than literal so a feed that writes 'LA Clippers' for
@@ -103,7 +103,7 @@ export const NBA_ROSTER: Record<string, string[]> = {
   "ORL": ["alex morales", "anthony black", "colin castleton", "desmond bane", "franz wagner", "goga bitadze", "izaiyah nelson", "jalen suggs", "jamal cain", "jase richardson", "jevon carter", "jonathan isaac", "kevin porter", "nikola vucevic", "noah penda", "paolo banchero", "tristan da silva", "wendell carter"],
   "PHI": ["adem bona", "anfernee simons", "ariel hukporti", "caleb love", "dean wade", "dominick barlow", "jabari walker", "jaylen brown", "joel embiid", "justin edwards", "kentavious caldwell pope", "labaron philon", "lebron james", "rayan rupert", "tacko fall", "tyrese maxey", "vj edgecombe"],
   "PHX": ["collin gillespie", "dejounte murray", "devin booker", "dillon brooks", "drew timme", "duop reath", "jamaree bouyea", "jordan goodwin", "khaman maluach", "koa peat", "luke kennard", "mark williams", "miles bridges", "oso ighodaro", "pat spencer", "rasheer fleming", "ryan dunn"],
-  "POR": ["branden carlson", "chris youngblood", "damian lillard", "deni avdija", "donovan clingan", "ja morant", "jayson kent", "john tonje", "jrue holiday", "micah potter", "robert williams", "scoot henderson", "shaedon sharpe", "sidy cissoko", "toumani camara", "vit krejci", "yang hansen"],
+  "POR": ["branden carlson", "chris youngblood", "damian lillard", "deni avdija", "donovan clingan", "gary trent", "ja morant", "jayson kent", "john tonje", "jrue holiday", "micah potter", "robert williams", "scoot henderson", "shaedon sharpe", "sidy cissoko", "toumani camara", "vit krejci", "yang hansen"],
   "SA": ["carter bryant", "david jones garcia", "deaaron fox", "devin vassell", "dylan harper", "harrison barnes", "jakobi gillespie", "jayden quaintance", "jordan mclaughlin", "julian champagnie", "keldon johnson", "luke kornet", "maliq brown", "stephon castle", "tarris reed", "tobias harris", "victor wembanyama"],
   "SAC": ["alex karaban", "ben simmons", "daeqwon plowden", "darius acuff", "deandre hunter", "domantas sabonis", "dylan cardwell", "emanuel sharp", "gabe vincent", "jonathan mogbo", "keegan murray", "leaky black", "malik monk", "maxime raynaud", "precious achiuwa", "sean pedulla", "zach lavine"],
   "TOR": ["alijah martin", "allen graves", "collin murray boyles", "immanuel quickley", "jaden bradley", "jakob poeltl", "jakobe walter", "jamal shead", "jamison battle", "kawhi leonard", "kevin mccullar", "kyle anderson", "malachi smith", "nate bittle", "rj barrett", "scottie barnes", "trayce jackson davis", "tyreke key"],
