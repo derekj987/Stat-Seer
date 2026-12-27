@@ -2049,10 +2049,10 @@ export const NCAAF_MODEL = {
         "apHome": null,
         "conf": "ACC",
         "marketSpread": {
-          "fav": "Virginia Tech",
+          "fav": "Army",
           "num": -1.5
         },
-        "marketTotal": 46.5,
+        "marketTotal": 45.5,
         "projSpread": {
           "fav": "Army",
           "num": -2.3
@@ -2062,10 +2062,10 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Army",
-          "num": 1.5
+          "num": -1.5
         },
         "totalLean": null,
-        "off": true,
+        "off": false,
         "rated": true,
         "crossDiv": false,
         "featured": false
@@ -2080,7 +2080,7 @@ export const NCAAF_MODEL = {
         "conf": "Big 12",
         "marketSpread": {
           "fav": "Arizona",
-          "num": -6.5
+          "num": -7.5
         },
         "marketTotal": 51.5,
         "projSpread": {
@@ -2092,7 +2092,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Arizona",
-          "num": -6.5
+          "num": -7.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -2744,14 +2744,6 @@ export const NCAAF_MODEL = {
         "modelPct": 56,
         "marketPct": 44,
         "byPoints": 2.6
-      },
-      {
-        "dog": "Army",
-        "matchup": "at Virginia Tech",
-        "spread": "+1.5",
-        "modelPct": 55,
-        "marketPct": 47,
-        "byPoints": 2.3
       },
       {
         "dog": "Ole Miss",
@@ -33418,10 +33410,10 @@ export const NCAAF_MODEL = {
             "apHome": null,
             "conf": "ACC",
             "marketSpread": {
-              "fav": "Virginia Tech",
+              "fav": "Army",
               "num": -1.5
             },
-            "marketTotal": 46.5,
+            "marketTotal": 45.5,
             "projSpread": {
               "fav": "Army",
               "num": -2.3
@@ -33431,10 +33423,10 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Army",
-              "num": 1.5
+              "num": -1.5
             },
             "totalLean": null,
-            "off": true,
+            "off": false,
             "rated": true,
             "crossDiv": false,
             "featured": false
@@ -33449,7 +33441,7 @@ export const NCAAF_MODEL = {
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Arizona",
-              "num": -6.5
+              "num": -7.5
             },
             "marketTotal": 51.5,
             "projSpread": {
@@ -33461,7 +33453,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Arizona",
-              "num": -6.5
+              "num": -7.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -34113,14 +34105,6 @@ export const NCAAF_MODEL = {
             "modelPct": 56,
             "marketPct": 44,
             "byPoints": 2.6
-          },
-          {
-            "dog": "Army",
-            "matchup": "at Virginia Tech",
-            "spread": "+1.5",
-            "modelPct": 55,
-            "marketPct": 47,
-            "byPoints": 2.3
           },
           {
             "dog": "Ole Miss",
