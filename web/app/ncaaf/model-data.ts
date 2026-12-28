@@ -2050,7 +2050,7 @@ export const NCAAF_MODEL = {
         "conf": "ACC",
         "marketSpread": {
           "fav": "Army",
-          "num": -2.5
+          "num": -3.5
         },
         "marketTotal": 44.5,
         "projSpread": {
@@ -2061,8 +2061,8 @@ export const NCAAF_MODEL = {
         "homeRiser": 15,
         "awayRiser": 0,
         "pick": {
-          "side": "Army",
-          "num": -2.5
+          "side": "Virginia Tech",
+          "num": 3.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -2116,7 +2116,7 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "South Carolina",
-          "num": -15.5
+          "num": -14.5
         },
         "marketTotal": 47.5,
         "projSpread": {
@@ -2127,8 +2127,8 @@ export const NCAAF_MODEL = {
         "homeRiser": 7,
         "awayRiser": 0,
         "pick": {
-          "side": "East Carolina",
-          "num": 15.5
+          "side": "South Carolina",
+          "num": -14.5
         },
         "totalLean": null,
         "off": false,
@@ -2376,7 +2376,7 @@ export const NCAAF_MODEL = {
           "fav": "USC",
           "num": -1.5
         },
-        "marketTotal": 63.5,
+        "marketTotal": 64.5,
         "projSpread": {
           "fav": "Ole Miss",
           "num": -2.8
@@ -2390,7 +2390,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 63.5
+          "num": 64.5
         },
         "off": true,
         "rated": true,
@@ -2667,7 +2667,7 @@ export const NCAAF_MODEL = {
         "marketTotal": 51.5,
         "projSpread": {
           "fav": "Montana State",
-          "num": -9.7
+          "num": -9.6
         },
         "projTotal": 51.0,
         "homeRiser": 0,
@@ -33414,7 +33414,7 @@ export const NCAAF_MODEL = {
             "conf": "ACC",
             "marketSpread": {
               "fav": "Army",
-              "num": -2.5
+              "num": -3.5
             },
             "marketTotal": 44.5,
             "projSpread": {
@@ -33425,8 +33425,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 15,
             "awayRiser": 0,
             "pick": {
-              "side": "Army",
-              "num": -2.5
+              "side": "Virginia Tech",
+              "num": 3.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -33480,7 +33480,7 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "South Carolina",
-              "num": -15.5
+              "num": -14.5
             },
             "marketTotal": 47.5,
             "projSpread": {
@@ -33491,8 +33491,8 @@ export const NCAAF_MODEL = {
             "homeRiser": 7,
             "awayRiser": 0,
             "pick": {
-              "side": "East Carolina",
-              "num": 15.5
+              "side": "South Carolina",
+              "num": -14.5
             },
             "totalLean": null,
             "off": false,
@@ -33740,7 +33740,7 @@ export const NCAAF_MODEL = {
               "fav": "USC",
               "num": -1.5
             },
-            "marketTotal": 63.5,
+            "marketTotal": 64.5,
             "projSpread": {
               "fav": "Ole Miss",
               "num": -2.8
@@ -33754,7 +33754,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 63.5
+              "num": 64.5
             },
             "off": true,
             "rated": true,
@@ -34031,7 +34031,7 @@ export const NCAAF_MODEL = {
             "marketTotal": 51.5,
             "projSpread": {
               "fav": "Montana State",
-              "num": -9.7
+              "num": -9.6
             },
             "projTotal": 51.0,
             "homeRiser": 0,
