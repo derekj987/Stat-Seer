@@ -7,8 +7,7 @@ export interface GameWeather { eventId: string; game: string; home: string; away
   gustMph: number|null; precipPct: number|null; conditions: string|null; windFlag: boolean }
 export const WEATHER_SEASON = 2026;
 export const WEATHER_WEEK = 16;
-export const WEATHER_UPDATED = "2026-12-28T00:54Z";
+export const WEATHER_UPDATED = "2026-12-28T08:45Z";
 export const GAME_WEATHER: GameWeather[] = [
-  {"eventId": "b1c4ec04c3398a9efa25492000858384", "game": "JAX @ DAL", "home": "DAL", "away": "JAX", "commence": "2026-12-28T01:20:00+00:00", "neutral": false, "venue": "AT&T Stadium", "city": "Arlington", "state": "TX", "roof": "retractable", "indoor": true, "status": "indoor", "tempF": null, "windMph": null, "gustMph": null, "precipPct": null, "conditions": null, "windFlag": false},
   {"eventId": "ca92c191ebf7361ea56f9bbc09a5f51b", "game": "NYG @ DET", "home": "DET", "away": "NYG", "commence": "2026-12-29T01:15:00+00:00", "neutral": false, "venue": "Ford Field", "city": "Detroit", "state": "MI", "roof": "dome", "indoor": true, "status": "indoor", "tempF": null, "windMph": null, "gustMph": null, "precipPct": null, "conditions": null, "windFlag": false},
 ];
