@@ -2083,7 +2083,7 @@ export const NCAAF_MODEL = {
         "conf": "Big 12",
         "marketSpread": {
           "fav": "Arizona",
-          "num": -9.5
+          "num": -10.5
         },
         "marketTotal": 50.5,
         "projSpread": {
@@ -2095,7 +2095,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "Duke",
-          "num": 9.5
+          "num": 10.5
         },
         "totalLean": {
           "dir": "OVER",
@@ -2116,7 +2116,7 @@ export const NCAAF_MODEL = {
         "conf": "SEC",
         "marketSpread": {
           "fav": "South Carolina",
-          "num": -14.5
+          "num": -13.5
         },
         "marketTotal": 47.5,
         "projSpread": {
@@ -2128,7 +2128,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 0,
         "pick": {
           "side": "South Carolina",
-          "num": -14.5
+          "num": -13.5
         },
         "totalLean": null,
         "off": false,
@@ -2376,7 +2376,7 @@ export const NCAAF_MODEL = {
           "fav": "USC",
           "num": -1.5
         },
-        "marketTotal": 64.5,
+        "marketTotal": 65.5,
         "projSpread": {
           "fav": "Ole Miss",
           "num": -2.8
@@ -2390,7 +2390,7 @@ export const NCAAF_MODEL = {
         },
         "totalLean": {
           "dir": "UNDER",
-          "num": 64.5
+          "num": 65.5
         },
         "off": true,
         "rated": true,
@@ -2563,7 +2563,7 @@ export const NCAAF_MODEL = {
         "conf": "Conference USA",
         "marketSpread": {
           "fav": "Memphis",
-          "num": -8.5
+          "num": -9.5
         },
         "marketTotal": 55.5,
         "projSpread": {
@@ -2575,7 +2575,7 @@ export const NCAAF_MODEL = {
         "awayRiser": 6,
         "pick": {
           "side": "Louisiana Tech",
-          "num": 8.5
+          "num": 9.5
         },
         "totalLean": {
           "dir": "UNDER",
@@ -33447,7 +33447,7 @@ export const NCAAF_MODEL = {
             "conf": "Big 12",
             "marketSpread": {
               "fav": "Arizona",
-              "num": -9.5
+              "num": -10.5
             },
             "marketTotal": 50.5,
             "projSpread": {
@@ -33459,7 +33459,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "Duke",
-              "num": 9.5
+              "num": 10.5
             },
             "totalLean": {
               "dir": "OVER",
@@ -33480,7 +33480,7 @@ export const NCAAF_MODEL = {
             "conf": "SEC",
             "marketSpread": {
               "fav": "South Carolina",
-              "num": -14.5
+              "num": -13.5
             },
             "marketTotal": 47.5,
             "projSpread": {
@@ -33492,7 +33492,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 0,
             "pick": {
               "side": "South Carolina",
-              "num": -14.5
+              "num": -13.5
             },
             "totalLean": null,
             "off": false,
@@ -33740,7 +33740,7 @@ export const NCAAF_MODEL = {
               "fav": "USC",
               "num": -1.5
             },
-            "marketTotal": 64.5,
+            "marketTotal": 65.5,
             "projSpread": {
               "fav": "Ole Miss",
               "num": -2.8
@@ -33754,7 +33754,7 @@ export const NCAAF_MODEL = {
             },
             "totalLean": {
               "dir": "UNDER",
-              "num": 64.5
+              "num": 65.5
             },
             "off": true,
             "rated": true,
@@ -33927,7 +33927,7 @@ export const NCAAF_MODEL = {
             "conf": "Conference USA",
             "marketSpread": {
               "fav": "Memphis",
-              "num": -8.5
+              "num": -9.5
             },
             "marketTotal": 55.5,
             "projSpread": {
@@ -33939,7 +33939,7 @@ export const NCAAF_MODEL = {
             "awayRiser": 6,
             "pick": {
               "side": "Louisiana Tech",
-              "num": 8.5
+              "num": 9.5
             },
             "totalLean": {
               "dir": "UNDER",
